@@ -24873,5 +24873,20 @@
     "wikipedia_link": "https://fr.wikipedia.org/wiki/L%27Aigle_bless%C3%A9",
     "image": "aigle_blese.webp",
     "createDate": "2026-11-27"
+  },
+  {
+    "id": "1317",
+    "name": "Claude-Étienne Hugau grave",
+    "date": "1820-03-12",
+    "category": "Grave site",
+    "significance": 1,
+    "location": "Évreux",
+    "country": "France",
+    "latitude": 49.023174,
+    "longitude": 1.156446,
+    "description": "Between 1800 and 1815, Claude Hugau served as an Inspector of Reviews, notably stationed at the camp of Boulogne in 1803 where Napoleon personally awarded him the Legion of Honor. After transferring to military schools in Fontainebleau and Versailles to care for his ailing wife, he rose to full inspector in Nancy with the rank of brigadier general and Officer of the Legion of Honor. Reluctantly retired by King Louis XVIII at age 74—with his pension finalized under Napoleon in 1815 after over 56 years of service—Hugau moved to Évreux following his wife's death, living there until he died in 1820.",
+    "wikipedia_link": "https://fr.wikipedia.org/wiki/Claude-%C3%89tienne_Hugau",
+    "image": "Hugau_grave.webp",
+    "createDate": "2025-11-28"
   }
 ]
