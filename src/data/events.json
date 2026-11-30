@@ -5111,10 +5111,20 @@
   {
     "id": "600",
     "siteId": 40,
-    "title": "Battlefield of Alba de Tormes 1809",
+    "title": "Battle of Alba de Tormes 1809",
     "date": "1809-11-28",
     "location": "Alba de Tormes,Salamanca, Spain",
     "description": "On November 28, 1809, a French imperial corps under the command of François Étienne de Kellermann attacked a Spanish army led by Diego de Cañas y Portocarrero, Duke del Parque.",
     "wikipedia_link": "https://es.wikipedia.org/wiki/Batalla_de_Alba_de_Tormes_(1809)"
+  },
+  {
+    "id": "601",
+    "siteId": 102,
+    "title": "Battle of Somosierra",
+    "date": "1808-11-30",
+    "location": "Somosierra, Madrid, Spain",
+    "description": "Took place on November 30th 1808, when a combined Franco-Napoleonic Spanish-Polish force under the direct command of Napoleon I forced a passage through a Spanish division stationed at the Sierra de Guadarrama, which shielded Madrid from direct French attack.",
+    "wikipedia_link": "https://es.wikipedia.org/wiki/Batalla_de_Somosierra",
+    "youtube_link": "https://youtu.be/FvyubyEzq-w?si=sYa3Ba7slK2jQAfo"
   }
 ]
