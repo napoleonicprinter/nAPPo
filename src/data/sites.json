@@ -405,19 +405,23 @@
     "relatedSites": [
       {
         "id": "102",
-        "title": "Battlefield"
+        "title": "1-Battlefield"
       },
       {
         "id": "79",
-        "title": "Engraving"
+        "title": "2-Engraving"
       },
       {
         "id": "1319",
-        "title": "Canvas by Bagieński"
+        "title": "3-Canvas by Bagieński"
       },
       {
         "id": "1320",
-        "title": "Canvas by W. Kossak and M. Wywiórski"
+        "title": "4-Canvas by W. Kossak and M. Wywiórski"
+      },
+      {
+        "id": "1322",
+        "title": "5-Canvas by H.Vernet"
       }
     ],
     "createDate": "2025-02-26"
@@ -2204,16 +2208,24 @@
     ],
     "relatedSites": [
       {
+        "id": "79",
+        "title": "1-Engraving"
+      },
+      {
         "id": "15",
-        "title": "Suchodolski's canvas"
+        "title": "2-Canvas by Suchodolski"
       },
       {
         "id": "1319",
-        "title": "Canvas by Bagieński"
+        "title": "3-Canvas by Bagieński"
       },
       {
         "id": "1320",
-        "title": "Canvas by W. Kossak and M. Wywiórski"
+        "title": "4-Canvas by W. Kossak and M. Wywiórski"
+      },
+      {
+        "id": "1322",
+        "title": "5-Canvas by H.Vernet"
       }
     ],
     "commander_Victor": [
@@ -24968,19 +24980,23 @@
     "relatedSites": [
       {
         "id": "102",
-        "title": "Battlefield"
+        "title": "1-Battlefield"
       },
       {
         "id": "79",
-        "title": "Engraving"
+        "title": "2-Engraving"
       },
       {
         "id": "15",
-        "title": "Canvas by Suchodolski"
+        "title": "3-Canvas by Suchodolski"
       },
       {
         "id": "1319",
-        "title": "Canvas by Bagieński"
+        "title": "4-Canvas by Bagieński"
+      },
+      {
+        "id": "1322",
+        "title": "5-Canvas by H.Vernet"
       }
     ],
     "createDate": "2026-11-30"
@@ -24998,6 +25014,44 @@
     "longitude": 22.771786,
     "image": "Somosierra_canvas3.webp",
     "site_link": "https://mnzp.pl/",
+    "createDate": "2026-11-30"
+  },
+  {
+    "id": "1322",
+    "name": "Battle of Somosierra",
+    "category": "Artwork",
+    "year": "1816",
+    "significance": 2,
+    "location": "National Museum, Warsaw",
+    "country": "Poland",
+    "description": "The Battle of Somosierra, painted in 1816 by French artist Horace Vernet, depicts the aftermath of the famous charge of the Polish Light Cavalry during the Peninsular War on November 30, 1808. Commissioned by Polish General Wincenty Krasiński, the dramatic oil painting shows victorious Polish officers on horseback surveying captured Spanish artillery and prisoners in the rugged Guadarrama mountains north of Madrid.",
+    "latitude": 52.23167,
+    "longitude": 21.02472,
+    "image": "Somosierra_canvas4.webp",
+    "site_link": "https://cyfrowe.mnw.art.pl/en/home",
+    "more_info_link": "https://cyfrowe.mnw.art.pl/en/catalog/446701",
+    "relatedSites": [
+      {
+        "id": "102",
+        "title": "1-Battlefield"
+      },
+      {
+        "id": "79",
+        "title": "2-Engraving"
+      },
+      {
+        "id": "15",
+        "title": "3-Canvas by Suchodolski"
+      },
+      {
+        "id": "1319",
+        "title": "4-Canvas by Bagieński"
+      },
+      {
+        "id": "1320",
+        "title": "5-Canvas by W. Kossak and M. Wywiórski"
+      }
+    ],
     "createDate": "2026-11-30"
   }
 ]
