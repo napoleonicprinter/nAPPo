@@ -414,6 +414,10 @@
       {
         "id": "1319",
         "title": "Canvas by Bagieński"
+      },
+      {
+        "id": "1320",
+        "title": "Canvas by W. Kossak and M. Wywiórski"
       }
     ],
     "createDate": "2025-02-26"
@@ -2206,6 +2210,10 @@
       {
         "id": "1319",
         "title": "Canvas by Bagieński"
+      },
+      {
+        "id": "1320",
+        "title": "Canvas by W. Kossak and M. Wywiórski"
       }
     ],
     "commander_Victor": [
@@ -24936,6 +24944,43 @@
       {
         "id": "15",
         "title": "Canvas by Suchodolski"
+      },
+      {
+        "id": "1320",
+        "title": "Canvas by W. Kossak and M. Wywiórski"
+      }
+    ],
+    "createDate": "2025-02-26"
+  },
+  {
+    "id": "1320",
+    "name": "Charge on the Spanish Batteries",
+    "category": "Artwork",
+    "year": "139",
+    "significance": 2,
+    "location": "Muzeum Narodowe Ziemi Przemyskiej, Przemyśl",
+    "country": "Poland",
+    "description": "Painted between 1899 and 1900 by Polish artists Wojciech Kossak and Michał Wywiórski, this dynamic oil painting depicts the Polish Light Cavalry charging Spanish artillery positions during the Battle of Somosierra on November 30, 1808. Amidst thick smoke and mountain terrain, the scene captures the intense clash as Napoleon’s forces fought to open the pass toward Madrid.",
+    "latitude": 49.783055,
+    "longitude": 22.771786,
+    "image": "Somosierra_canvas3.webp",
+    "site_link": "https://mnzp.pl/",
+    "relatedSites": [
+      {
+        "id": "102",
+        "title": "Battlefield"
+      },
+      {
+        "id": "79",
+        "title": "Engraving"
+      },
+      {
+        "id": "15",
+        "title": "Canvas by Suchodolski"
+      },
+      {
+        "id": "1319",
+        "title": "Canvas by Bagieński"
       }
     ],
     "createDate": "2025-02-26"
