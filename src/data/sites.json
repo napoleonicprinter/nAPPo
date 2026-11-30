@@ -410,6 +410,10 @@
       {
         "id": "79",
         "title": "Engraving"
+      },
+      {
+        "id": "1319",
+        "title": "Canvas by Bagieński"
       }
     ],
     "createDate": "2025-02-26"
@@ -2198,6 +2202,10 @@
       {
         "id": "15",
         "title": "Suchodolski's canvas"
+      },
+      {
+        "id": "1319",
+        "title": "Canvas by Bagieński"
       }
     ],
     "commander_Victor": [
@@ -24901,5 +24909,35 @@
     "longitude": 12.409789,
     "image": "Apelstein42_original.webp",
     "createDate": "2026-11-29"
+  },
+  {
+    "id": "1319",
+    "name": "Somosierra",
+    "category": "Artwork",
+    "year": "139",
+    "significance": 2,
+    "location": "National Museum, Warsaw",
+    "country": "Poland",
+    "description": "Painted in 1939 by Polish artist Stanisław Bagieński, Somosierra vividly depicts the dramatic charge of the Polish Light Cavalry during the Battle of Somosierra on November 30, 1808. Set against a rocky, smoke-filled mountain pass in Spain, the canvas captures the chaotic intensity of Napoleon's forces storming uphill to overrun Spanish artillery batteries defending the road to Madrid.",
+    "latitude": 52.23167,
+    "longitude": 21.02472,
+    "image": "Somosierra_canvas2.webp",
+    "site_link": "https://cyfrowe.mnw.art.pl/en/home",
+    "more_info_link": "https://cyfrowe.mnw.pl/en/catalog/438779",
+    "relatedSites": [
+      {
+        "id": "102",
+        "title": "Battlefield"
+      },
+      {
+        "id": "79",
+        "title": "Engraving"
+      },
+      {
+        "id": "15",
+        "title": "Canvas by Suchodolski"
+      }
+    ],
+    "createDate": "2025-02-26"
   }
 ]
