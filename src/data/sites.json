@@ -10140,7 +10140,7 @@
   {
     "id": "468",
     "name": "Apelstein Nr. 2 original remains - Battle of Wachau",
-    "category": "Battle landmark",
+    "category": "Monument",
     "significance": 2,
     "location": "Markkleeberg",
     "country": "Germany",
@@ -10263,7 +10263,7 @@
   },
   {
     "id": "477",
-    "name": "Apelstein Nr. 8 Mac Donald - Battle of Wachau",
+    "name": "Apelstein Nr. 8 Klenau - Battle of Wachau",
     "category": "Battle landmark",
     "significance": 2,
     "location": "Großpösna",
@@ -10282,7 +10282,7 @@
     "significance": 2,
     "location": "Großpösna",
     "country": "Germany",
-    "description": "Mortier, Duke of Treviso. 2 divisions of the Young Guard, 12,000 men. Erected in 1861 by Dr. Theodor Apel.",
+    "description": "Mortier, Duke of Treviso. 2 divisions of the Young Guard, 12,000 men. Erected in 1861 by Dr. Theodor Apel. During Napoleon’s afternoon counteroffensive on October 16, Marshal Mortier marched alongside Lauriston from Liebertwolkwitz toward Stormthal.",
     "latitude": 51.2847,
     "longitude": 12.46934,
     "more_info_link": "https://lebendigegeschichte-lww.de/apelsteine/#k",
@@ -11190,7 +11190,7 @@
     "significance": 2,
     "location": "Leipzig",
     "country": "Germany",
-    "description": "Marshal Mortier, 1st and 2nd Divisions of the Young Guard, 10,000 men. Erected: 1863 by Dr. Theodor Apel.",
+    "description": "Marshal Mortier, 1st and 2nd Divisions of the Young Guard, 10,000 men. Erected: 1863 by Dr. Theodor Apel. This is its position on October 18, Mortier was sent to Lindenau to relieve Bertrand's forces and hold the western road and river crossings (over the Pleisse and Elster rivers) leading toward Lützen and the Rhine. ",
     "latitude": 51.33546,
     "longitude": 12.33162,
     "more_info_link": "https://lebendigegeschichte-lww.de/apelsteine/#k",
@@ -11218,7 +11218,7 @@
     "significance": 2,
     "location": "Leipzig",
     "country": "Germany",
-    "description": "General Dombrowski 5000 men. Erected: 1863 by Dr. Theodor Apel.",
+    "description": "General Dombrowski 5000 men. Erected: 1863 by Dr. Theodor Apel. On October 18th, as Coalition forces tightened their encirclement, Dąbrowski’s battered division fought stubbornly along the Parthe River line and the northern outskirts of Leipzig, buying vital time for Napoleon to organize his army's retreat westward.",
     "latitude": 51.35182,
     "longitude": 12.37381,
     "more_info_link": "https://lebendigegeschichte-lww.de/apelsteine/#k",
@@ -11288,7 +11288,7 @@
     "significance": 2,
     "location": "Leipzig",
     "country": "Germany",
-    "description": "General BUELOW Count von Dennewitz III Prussian Corps 24,000 men. Erected: 1863 by Dr. Theodor Apel.",
+    "description": "General BUELOW Count von Dennewitz III Prussian Corps 24,000 men. Erected: 1863 by Dr. Theodor Apel. Oct. 18): Bernadotte ordered Bülow’s corps—backed by British rockets and Bennigsen's Russians—to advance on eastern Leipzig. ",
     "latitude": 51.33905,
     "longitude": 12.39975,
     "more_info_link": "https://lebendigegeschichte-lww.de/apelsteine/#k",
@@ -24888,5 +24888,18 @@
     "wikipedia_link": "https://fr.wikipedia.org/wiki/Claude-%C3%89tienne_Hugau",
     "image": "Hugau_grave.webp",
     "createDate": "2025-11-28"
+  },
+  {
+    "id": "1318",
+    "name": "Apelstein Nr. 42 Original",
+    "category": "Maonument",
+    "significance": 2,
+    "location": "Leipzig",
+    "country": "Germany",
+    "description": "The original Apelstein 42 was moved to Wilhelm-Külz-Park in the 1980s to protect its soft sandstone from severe erosion caused by weather, traffic, and air pollution at its busy street-side location. Preservationists relocated it to the sheltered park to save the fading inscriptions, placing a replica near its original site at Stephaniplatz in 1988.",
+    "latitude": 51.315238,
+    "longitude": 12.409789,
+    "image": "Apelstein42_original.webp",
+    "createDate": "2026-11-29"
   }
 ]
