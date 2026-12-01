@@ -25066,34 +25066,42 @@
     "description": "On October 16, 1813, the Battle of Wachau opened the southern front of the Battle of Leipzig, pitting Emperor Napoleon Bonaparte and Marshals Joachim Murat, Claude Victor, and Józef Poniatowski against the Sixth Coalition's Army of Bohemia under Austrian Field Marshal Prince Karl Philipp of Schwarzenberg, alongside Russian Generals Barclay de Tolly and Wittgenstein and Prussian General Friedrich von Kleist. After repelling morning Coalition assaults, Napoleon launched a massive afternoon counterattack led by Murat's cavalry that nearly broke the Allied center, though timely Coalition reserves halted the advance and forced a bloody stalemate.",
     "latitude": 51.270264,
     "longitude": 12.452917,
-    "image": "Leipzig.webp",
+    "image": "Wachau.webp",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
     "youtube_link": "https://youtu.be/8oh3lUYxKqI?si=d1F3OuEdAFZfz3qx",
-    "createDate": "2025-03-15",
+    "createDate": "2026-12-01",
     "special": [
       "6",
       "German Campaign"
     ],
-    "victor": "Coalition",
-    "defeated": "France",
-    "commander_Victor": [
-      "Gebhard von Blücher",
+    "victor": "France",
+    "defeated": "Coalition",
+    "commander_Loss": [
+      "Mijaíl Barclay de Tolly",
       "Francis I of Austria",
       "Alexander I",
-      "Jean-Baptiste Bernadotte",
-      "Frederick William III"
-    ],
-    "commander_Loss": [
       "Karl von Schwarzenberg",
+      "Frederick William III",
+      "Peter Wittgenstein",
+      "Konstantin Pavlovich"
+    ],
+    "commander_Victor": [
       "Napoleon",
       "Józef Poniatowski",
-      "Joachim Murat"
+      "Joachim Murat",
+      "Horace Sebastiani",
+      "Pierre Augereau",
+      "Jacques MacDonald",
+      "Jacques Lauriston",
+      "Antoine Drouot",
+      "Jacques Lauriston",
+      "Michal Sokolnicki"
     ],
-    "maps OFF": [
+    "maps": [
       {
-        "id": "leipzig-phase1",
+        "id": "wachau",
         "name": "Phase 1",
-        "url": "Leipzig_1.svg",
+        "url": "Wachau.svg",
         "bounds": [
           [
             51.20623,
