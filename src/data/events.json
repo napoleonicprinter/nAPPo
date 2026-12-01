@@ -535,7 +535,7 @@
     "id": 60,
     "siteId": 155,
     "title": "Battle of Leipzig",
-    "date": "1813-10-16",
+    "date": "1813-10-18",
     "location": "Leipzig, Saxony",
     "country": "Germany",
     "description": "Known as the Battle of the Nations, was the largest battle in the Napoleonic Wars. Napoleon's defeat by a coalition of Austrian, Prussian, Russian, and Swedish forces led to his first exile.",
@@ -5126,5 +5126,41 @@
     "description": "Took place on November 30th 1808, when a combined Franco-Napoleonic Spanish-Polish force under the direct command of Napoleon I forced a passage through a Spanish division stationed at the Sierra de Guadarrama, which shielded Madrid from direct French attack.",
     "wikipedia_link": "https://es.wikipedia.org/wiki/Batalla_de_Somosierra",
     "youtube_link": "https://youtu.be/FvyubyEzq-w?si=sYa3Ba7slK2jQAfo"
+  },
+  {
+    "id": "602",
+    "siteId": 1325,
+    "title": "Battle of Möckern",
+    "date": "1813-10-16",
+    "location": "Möckern, Saxony, Germany",
+    "description": "Fought on October 16, 1813, the Battle of Möckern was a fierce, bloody engagement during the opening day of the Battle of Leipzig. Prussian forces of the Army of Silesia, commanded by Field Marshal Gebhard Leberecht von Blücher and General Ludwig Yorck von Wartenburg, assaulted the northern French defenses held by Marshal Auguste de Marmont. After brutal house-to-house fighting and heavy casualties on both sides, Yorck's Prussians successfully captured the village of Möckern, breaking Napoleon's northern flank and setting the stage for the Coalition's eventual victory.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Leipzig"
+  },
+  {
+    "id": "603",
+    "siteId": 1324,
+    "title": "Battle of Liebertwolkwitz",
+    "date": "1813-10-14",
+    "location": "Liebertwolkwitz, Saxony, Germany",
+    "description": "Fought on October 14, 1813, the Battle of Liebertwolkwitz was a massive cavalry clash preceding the Battle of Leipzig. French forces under Marshal Joachim Murat faced Sixth Coalition troops led by Generals Peter Wittgenstein, Peter von der Pahlen, and Johann von Klenau. One of the largest cavalry battles in history, the fierce engagement over the village ended in a tactical stalemate before both armies withdrew for the main battle two days later.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Liebertwolkwitz"
+  },
+  {
+    "id": "604",
+    "siteId": 1323,
+    "title": "Battle of Wachau",
+    "date": "1813-10-16",
+    "location": "Wachau, Saxony, Germany",
+    "description": "On October 16, 1813, the Battle of Wachau opened the southern front of the Battle of Leipzig, pitting Emperor Napoleon Bonaparte and Marshals Joachim Murat, Claude Victor, and Józef Poniatowski against the Sixth Coalition's Army of Bohemia under Austrian Field Marshal Prince Karl Philipp of Schwarzenberg, alongside Russian Generals Barclay de Tolly and Wittgenstein and Prussian General Friedrich von Kleist. After repelling morning Coalition assaults, Napoleon launched a massive afternoon counterattack led by Murat's cavalry that nearly broke the Allied center, though timely Coalition reserves halted the advance and forced a bloody stalemate.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Leipzig"
+  },
+  {
+    "id": "605",
+    "siteId": 1326,
+    "title": "Battle of Lindenau",
+    "date": "1813-10-16",
+    "location": "Lindenau, Saxony, Germany",
+    "description": "Fought on October 16, 1813, the Battle of Lindenau was a crucial defensive action during the opening day of the Battle of Leipzig. Austrian forces commanded by General Ignaz Gyulai attempted to capture the village of Lindenau to cut off Napoleon's primary western escape route. However, French troops led by General Henri Gatien Bertrand successfully repelled the Austrian assaults, securing the vital bridges over the Elster and Luppe rivers and preserving the French army's line of retreat.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Leipzig"
   }
 ]

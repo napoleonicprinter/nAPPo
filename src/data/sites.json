@@ -3332,12 +3332,12 @@
     "category": "Battle site",
     "significance": 3,
     "year": 1813,
-    "date": "1813-10-16",
+    "date": "1813-10-18",
     "location": "Leipzig, Saxony",
     "country": "Germany",
     "description": "Known as the Battle of the Nations, was the largest battle in the Napoleonic Wars. Napoleon's defeat by a coalition of Austrian, Prussian, Russian, and Swedish forces led to his first exile.",
-    "latitude": 51.34256,
-    "longitude": 12.45153,
+    "latitude": 51.332108,
+    "longitude": 12.427769,
     "image": "Leipzig.webp",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
     "youtube_link": "https://youtu.be/8oh3lUYxKqI?si=d1F3OuEdAFZfz3qx",
@@ -3361,7 +3361,7 @@
       "Józef Poniatowski",
       "Joachim Murat"
     ],
-    "maps OFF": [
+    "maps": [
       {
         "id": "leipzig-phase1",
         "name": "Phase 1",
@@ -25120,7 +25120,7 @@
     "category": "Battle site",
     "significance": 3,
     "year": 1813,
-    "date": "1813-10-16",
+    "date": "1813-10-14",
     "location": "Wachau, Saxony",
     "country": "Germany",
     "description": "Fought on October 14, 1813, the Battle of Liebertwolkwitz was a massive cavalry clash preceding the Battle of Leipzig. French forces under Marshal Joachim Murat faced Sixth Coalition troops led by Generals Peter Wittgenstein, Peter von der Pahlen, and Johann von Klenau. One of the largest cavalry battles in history, the fierce engagement over the village ended in a tactical stalemate before both armies withdrew for the main battle two days later.",
@@ -25142,6 +25142,100 @@
       "Friedrich von Kleist",
       "Joachim Murat",
       "Claude Victor Perrin"
+    ]
+  },
+  {
+    "id": "1325",
+    "name": "Battlefield of Möckern",
+    "category": "Battle site",
+    "significance": 3,
+    "year": 1813,
+    "date": "1813-10-16",
+    "location": "Möckern, Saxony",
+    "country": "Germany",
+    "description": "Fought on October 16, 1813, the Battle of Möckern was a fierce, bloody engagement during the opening day of the Battle of Leipzig. Prussian forces of the Army of Silesia, commanded by Field Marshal Gebhard Leberecht von Blücher and General Ludwig Yorck von Wartenburg, assaulted the northern French defenses held by Marshal Auguste de Marmont. After brutal house-to-house fighting and heavy casualties on both sides, Yorck's Prussians successfully captured the village of Möckern, breaking Napoleon's northern flank and setting the stage for the Coalition's eventual victory.",
+    "latitude": 51.378648,
+    "longitude": 12.329967,
+    "image": "Mockern.webp",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
+    "createDate": "2026-12-01",
+    "special": [
+      "6",
+      "German Campaign"
+    ],
+    "defeated": "France",
+    "victor": "Coalition",
+    "commander_Loss": [
+      "Auguste de Marmont",
+      "Michel Ney",
+      "Joseph Souham"
+    ],
+    "commander_Victor": [
+      "Gebhard von Blücher",
+      "Louis  Langeron",
+      "Ludwig Yorck"
+    ],
+    "maps": [
+      {
+        "id": "mockern",
+        "name": "Phase 1",
+        "url": "Mockern.svg",
+        "bounds": [
+          [
+            51.20623,
+            12.26533
+          ],
+          [
+            51.426738,
+            12.5595
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1326",
+    "name": "Battlefield of Lindenau",
+    "category": "Battle site",
+    "significance": 3,
+    "year": 1813,
+    "date": "1813-10-16",
+    "location": "Lindenau, Saxony",
+    "country": "Germany",
+    "description": "Fought on October 16, 1813, the Battle of Lindenau was a crucial defensive action during the opening day of the Battle of Leipzig. Austrian forces commanded by General Ignaz Gyulai attempted to capture the village of Lindenau to cut off Napoleon's primary western escape route. However, French troops led by General Henri Gatien Bertrand successfully repelled the Austrian assaults, securing the vital bridges over the Elster and Luppe rivers and preserving the French army's line of retreat.",
+    "latitude": 51.330818,
+    "longitude": 12.317226,
+    "image": "Lindenau.webp",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
+    "createDate": "2026-12-01",
+    "special": [
+      "6",
+      "German Campaign"
+    ],
+    "defeated": "Coalition",
+    "victor": "France",
+    "commander_Loss": [
+      "Ignaz Gyulai"
+    ],
+    "commander_Victor": [
+      "Henri Bertrand"
+    ],
+    "maps": [
+      {
+        "id": "lindenau",
+        "name": "Phase 1",
+        "url": "Lindenau.svg",
+        "bounds": [
+          [
+            51.20623,
+            12.26533
+          ],
+          [
+            51.426738,
+            12.5595
+          ]
+        ]
+      }
     ]
   }
 ]
