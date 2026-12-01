@@ -3,8 +3,8 @@
 ini_set('display_errors', '1');
 error_reporting(E_ALL);
 
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
+if (!session_id()) {
+    @session_start();
 }
 
 // ============================================================================
@@ -16,10 +16,10 @@ define('PATREON_CLIENT_SECRET', 'PASTE_YOUR_CLIENT_SECRET_HERE');
 
 // Exact URL to this script in your new Patreon folder on cPanel
 // (Make sure this exact URL is added to "Redirect URIs" in your Patreon Client settings)
-define('PATREON_REDIRECT_URI',  'https://www.regimientosdeamerica.com/YOUR_NEW_PATREON_FOLDER/patreon-gate.php');
+define('PATREON_REDIRECT_URI',  'https://www.regimientosdeamerica.com/nAPPoTrails_Patreon/patreon-gate.php');
 
 // Your public Patreon creator page (for the "Join on Patreon" link)
-define('PATREON_CREATOR_URL',   'https://www.patreon.com/YOUR_PATREON_PAGE');
+define('PATREON_CREATOR_URL',   'https://www.patreon.com/cw/nAPPoTrails');
 
 // Minimum monthly pledge in cents required for access:
 // - Set to 0 to allow BOTH Free Members (Free subscribers / followers) AND Paid Patrons.
@@ -32,7 +32,7 @@ define('SESSION_TTL_SECONDS',   86400);
 
 // Built-in Leech Protection (Anti-Account Sharing per Patreon User ID):
 // Maximum number of different IP addresses allowed per Patreon account within LEECH_WINDOW_SECONDS
-define('MAX_IPS_PER_PATRON',    4);
+define('MAX_IPS_PER_PATRON',    10);
 define('LEECH_WINDOW_SECONDS',  7200); // 2 hours (same as cPanel Leech Protect)
 define('BLOCKED_REDIRECT_URL',  'https://www.regimientosdeamerica.com/assets/blocked.png');
 // ============================================================================
