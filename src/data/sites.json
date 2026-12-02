@@ -25237,5 +25237,33 @@
         ]
       }
     ]
+  },
+  {
+    "id": "1327",
+    "name": "17th Infantry Division Memorial",
+    "category": "Monument",
+    "date": "1912-09-07",
+    "significance": 2,
+    "location": "Utitsy, Moscow Óblast",
+    "country": "Russia",
+    "description": "Erected on Utitsky Kurgan in 1912 to mark the centenary of the Battle of Borodino, this monument honors General Olsufyev's 17th Infantry Division. The white stone column, topped with an Orthodox cross, still bears scars from direct shell hits during the October 1941 Nazi offensive and is held together by metal reinforcement rings. It commemorates a division that lost over 1,600 men at Borodino before fighting across Russia and Europe, ending its campaign in Paris in 1814.",
+    "latitude": 55.489858,
+    "longitude": 35.852852,
+    "image": "17Inf_div.webp",
+    "createDate": "2026-12-02"
+  },
+  {
+    "id": "1328",
+    "name": "Pavlovsky Grenadiers' Memorial",
+    "category": "Monument",
+    "date": "1911-09-07",
+    "significance": 2,
+    "location": "Utitsy, Moscow Óblast",
+    "country": "Russia",
+    "description": "Erected on Utitsky Kurgan in 1911—a year ahead of the other 32 centenary memorials—this rough-hewn black granite monument by architect Alexei Vereshchagin honors the Pavlovsky Grenadier Regiment. Its front features a relief of the regiment's iconic tall, pointed cap, the grenadierka. Following uniform reforms in the early 19th century, Emperor Alexander I granted only this regiment the honor of keeping the distinctive headdress from Paul I's era to recognize their valor at the 1807 Battle of Friedland.",
+    "latitude": 55.489533,
+    "logitude": 35.852676,
+    "image": "Pavlovsky_Gren.webp",
+    "createDate": "2026-12-02"
   }
 ]
