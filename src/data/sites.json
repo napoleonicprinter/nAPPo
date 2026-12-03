@@ -25279,5 +25279,18 @@
     "longitude": 35.853163,
     "image": "1Grenadier_div.webp",
     "createDate": "2026-12-02"
+  },
+  {
+    "id": "1330",
+    "name": "Cavalry Regiment at Austerlitz",
+    "category": "Artwork",
+    "significance": 3,
+    "location": "Saint Petersburg",
+    "country": "Russia",
+    "description": "The Exploit of the Mounted Regiment in the Battle of Austerlitz was painted in 1884 by Russian battle artist Bogdan Willewalde. Painted with meticulous historical detail, this oil-on-canvas work depicts a dramatic clash from December 2, 1805, when the Russian Imperial Life Guard Horse Regiment seized the only French eagle standard lost at Austerlitz from Napoleon's 4th Line Infantry Regiment. Willewalde anchors the chaotic melee around a victorious Russian cavalryman holding the tattered trophy aloft amid charging infantry and mounted soldiers.",
+    "latitude": 59.95408,
+    "longitude": 30.31377,
+    "image": "ZarGuard_Eagle.webp",
+    "createDate": "2025-08-10"
   }
 ]
