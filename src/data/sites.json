@@ -2004,7 +2004,7 @@
   },
   {
     "id": "96",
-    "name": "Meeting at “Spálený mlýn",
+    "name": "Meeting at Spálený mlýn",
     "category": "Landmark",
     "significance": 3,
     "location": "Jáňův Dvůr",
@@ -2014,6 +2014,12 @@
     "longitude": 16.96264,
     "image": "Januv_Dvur.webp",
     "more_info_link": "https://www.morava-napoleonska.cz/en/localities/setkani-u-spaleneho-mlyna/",
+    "relatedSites": [
+      {
+        "id": "1333",
+        "title": "Canvas by Antoine-Jean Gros"
+      }
+    ],
     "createDate": "2025-03-15"
   },
   {
@@ -25284,6 +25290,7 @@
     "id": "1330",
     "name": "Cavalry Regiment at Austerlitz",
     "category": "Artwork",
+    "year": "1884",
     "significance": 3,
     "location": "Saint Petersburg",
     "country": "Russia",
@@ -25297,6 +25304,7 @@
     "id": "1331",
     "name": "Museo Storico di Turbigo",
     "category": "Museum",
+    "year": "2017",
     "significance": 2,
     "location": "Turbigo",
     "country": "Italy",
@@ -25305,5 +25313,40 @@
     "longitude": 8.737756,
     "image": "Turbigo.webp",
     "createDate": "2026-12-04"
+  },
+  {
+    "id": "1332",
+    "name": "Combate de Trafalgar",
+    "category": "Artwork",
+    "significance": 2,
+    "year": "1903",
+    "location": "Naval Museum, Madrid",
+    "country": "Spain",
+    "description": "Painted in 1903 by Spanish artist Ángel Cortellini Sánchez, Combate de Trafalgar depicts the fierce 1805 naval clash between the dismasted Spanish flagship Santa Ana (center) and the British warship HMS Royal Sovereign (left) amid heavy cannon smoke and rough seas.",
+    "wikipedia_link": "https://es.wikipedia.org/wiki/Museo_Naval_%28Madrid%29",
+    "latitude": 40.417761,
+    "longitude": -3.692734,
+    "image": "Trafalgar_canvas.webp",
+    "createDate": "2026-12-04"
+  },
+  {
+    "id": "1333",
+    "name": "interview Between Napoleon and Francis II",
+    "category": "Artwork",
+    "significance": 2,
+    "location": "Chateau de Versailles, Aile du Midi-Salles du Consulat et de l'Empire, Versailles",
+    "country": "France",
+    "description": "Painted in 1812 by French artist Antoine-Jean Gros, Interview Between Napoleon and Francis II after the Battle of Austerlitz captures the historic December 4, 1805 meeting where the defeated Austrian Emperor Francis II sought an armistice from Napoleon Bonaparte following France's decisive victory at Austerlitz.",
+    "latitude": 48.80346,
+    "longitude": 2.12080,
+    "image": "Napoleon_Francis.webp",
+    "more_info_link": "https://en.chateauversailles.fr/discover/estate/palace/gallery-great-battles#the-historic-galleries-also-include",
+    "relatedSites": [
+      {
+        "id": "96",
+        "title": "Meeting site"
+      }
+    ],
+    "createDate": "2025-03-15"
   }
 ]
