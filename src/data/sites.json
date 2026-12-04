@@ -25291,6 +25291,19 @@
     "latitude": 59.95408,
     "longitude": 30.31377,
     "image": "ZarGuard_Eagle.webp",
-    "createDate": "2025-08-10"
+    "createDate": "2026-12-03"
+  },
+  {
+    "id": "1331",
+    "name": "Museo Storico di Turbigo",
+    "category": "Museum",
+    "significance": 2,
+    "location": "Turbigo",
+    "country": "Italy",
+    "description": "Opened to the public in 2017, the museum showcases an extensive Napoleonic collection highlighting Turbigo's strategic role during both Napoleon Bonaparte’s 1800 crossing of the Ticino River and Napoleon III’s 1859 Battle of Turbigo. Through detailed military dioramas, period artifacts, and historical prints, the museum vividly preserves the region's Napoleonic and Risorgimento heritage.",
+    "latitude": 45.528779,
+    "longitude": 8.737756,
+    "image": "Turbigo.webp",
+    "createDate": "2026-12-04"
   }
 ]
