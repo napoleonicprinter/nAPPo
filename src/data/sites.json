@@ -11492,12 +11492,14 @@
     "id": "553",
     "name": "Birthplace of Marshal Victor",
     "category": "Birthplace",
+    "Date": "1764-12-07",
     "significance": 2,
     "location": "Lamarche",
     "country": "France",
     "description": "Claude Victor Perrin was born at this house on December 7th 1764 in Lamarche. The street got the name in his honour, Duc de Bellune.",
     "latitude": 48.06962,
     "longitude": 5.78016,
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Claude-Victor_Perrin",
     "image": "Victor_Birthplace.webp"
   },
   {
@@ -14828,6 +14830,12 @@
     "image": "Serurier_tomb.webp",
     "site_link": "https://www.appl-lachaise.net/serurier-jean-mathieux-philbert-comte-1742-1819/",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Jean-Mathieu-Philibert_S%C3%A9rurier",
+    "relatedSites": [
+      {
+        "id": "1335",
+        "title": "Grave at Saint-Louis-des-Invalides"
+      }
+    ],
     "createDate": "2025-08-19"
   },
   {
@@ -25331,7 +25339,8 @@
   },
   {
     "id": "1333",
-    "name": "interview Between Napoleon and Francis II",
+    "name": "Napoleon and Francis II Meeting",
+    "year": "1812",
     "category": "Artwork",
     "significance": 2,
     "location": "Chateau de Versailles, Aile du Midi-Salles du Consulat et de l'Empire, Versailles",
@@ -25347,6 +25356,41 @@
         "title": "Meeting site"
       }
     ],
-    "createDate": "2025-03-15"
+    "createDate": "2026-12-05"
+  },
+  {
+    "id": "1334",
+    "name": "Marshal Sérurier's birthplace",
+    "category": "Birthplace",
+    "date": "1742-12-08",
+    "significance": 2,
+    "location": "Laon",
+    "country": "France",
+    "description": "Born in Laon on December 8, 1742, Sérurier was the son of Mathieu-Guillaume Sérurier. Coming from minor provincial nobility, his father held the title Seigneur de Sort—later updated to Seigneur de Saint-Gobert after 1750—and worked as the mole-catcher for the king's stud farm. Sérurier had a solid education, a serious and level-headed nature, and became a lieutenant in the Laon militia battalion on March 25, 1755, in the unit led by his uncle.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Jean-Mathieu-Philibert_S%C3%A9rurier",
+    "latitude": 49.564735,
+    "longitude": 3.621415,
+    "image": "Serurier_birthplace.webp",
+    "createDate": "2026-12-05"
+  },
+  {
+    "id": "1335",
+    "name": "Marshal Sérurier's grave",
+    "category": "Grave site",
+    "date": "1742-12-08",
+    "significance": 2,
+    "location": "Saint-Louis des Invalides Cathedral, Paris",
+    "country": "France",
+    "description": "Marshal Jean-Mathieu-Philibert Sérurier, one of Napoleon's distinguished Marshals of the Empire, was laid to rest in the Cathedral of Saint-Louis-des-Invalides in Paris. Following his death in December 1819, he was initially interred at Père Lachaise Cemetery before his remains were permanently transferred in 1847 to the Governors' Crypt beneath the cathedral. Having served as Governor of Les Invalides from 1804 to 1815, his burial there honors his long military career and dedicated leadership of France's historic veterans' institution.",
+    "latitude": 48.855363,
+    "longitude": 2.312584,
+    "image": "Cripta_Serurier.webp",
+    "relatedSites": [
+      {
+        "id": "748",
+        "title": "Memorial at Père Lachaise Cemetery"
+      }
+    ],
+    "createDate": "2026-12-05"
   }
 ]
