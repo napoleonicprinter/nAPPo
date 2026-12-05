@@ -5167,7 +5167,7 @@
     "id": "606",
     "title": "Disaster at Kovno",
     "date": "1812-12-12",
-    "location": "Kaunas, Lithuania.",
+    "location": "Kaunas, Lithuania",
     "description": "During the catastrophic retreat from Russia (days after Napoleon had departed ahead for Paris), the surviving remnants of his Grande Armée reached Kovno, where Cossack attacks triggered widespread panic right before the troops crossed the Neman River out of Russia."
   },
   {
@@ -5175,28 +5175,28 @@
     "siteId": 353,
     "title": "4th day of fighting at the Nive",
     "date": "1813-12-12",
-    "location": "near Bayonne, France.",
+    "location": "near Bayonne, France",
     "description": "During the Peninsular War, Napoleon's southern defenses in France continued to crumble as Marshal Soult's forces clashed with the Duke of Wellington's Anglo-Allied army on the fourth day of the Battles of the Nive near Bayonne."
   },
   {
     "id": "608",
     "title": "Vetting Legislative Candidates",
     "date": "1803-12-12",
-    "location": "Paris, France.",
+    "location": "Paris, France",
     "description": "As First Consul, Napoleon ordered a comprehensive background check on the wealth, abilities, and political loyalties of candidates for the Senate and Legislature so he could block critics from holding office."
   },
   {
     "id": "609",
     "title": "Napoleon divorce Josephine",
     "date": "1809-12-16",
-    "location": "Paris, France.",
+    "location": "Paris, France",
     "description": "The marriage between Emperor Napoleon and Empress Josephine was dissolved by an act of the Senate."
   },
   {
     "id": "610",
     "title": "Departure of the Saint-Domingue expedition",
     "date": "1801-12-14",
-    "location": "Brest, France.",
+    "location": "Brest, France",
     "description": "On December 14, 1801, Admiral Villaret de Joyeuse departed Brest with a massive French fleet consisting of 21 frigates and 35 ships of the line—including a 120-gun vessel—to transport between 7,000 and 8,000 soldiers. Two smaller squadrons soon reinforced this initial deployment: Contre-amiral Ganteaume set sail from Toulon on February 14 with 4,200 troops, followed three days later on February 17 by Contre-amiral Linois, who left Cádiz carrying an additional 2,400 men.",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Saint-Domingue_expedition"
   },
@@ -5205,7 +5205,7 @@
     "siteId": 553,
     "title": "Marshal Victor's birth",
     "date": "1764-12-07",
-    "location": "Lamarche, France.",
+    "location": "Lamarche, France",
     "description": "Claude-Victor Perrin, famously known as Marshal Victor, was born on December 7, 1764, in Lamarche, France, to a royal bailiff. He enlisted in the artillery as a drummer at age 16 in 1781, serving for ten years before briefly working as a grocer in Valence. When the French Revolutionary Wars broke out, he returned to the military, quickly rising through the ranks to become one of Napoleon's top marshals.",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Claude-Victor_Perrin"
   },
@@ -5214,8 +5214,24 @@
     "siteId": 1334,
     "title": "Marshal Sérurier's birth",
     "date": "1742-12-08",
-    "location": "Laon, France.",
+    "location": "Laon, France",
     "description": "Born in Laon on December 8, 1742, Sérurier was the son of Mathieu-Guillaume Sérurier. Coming from minor provincial nobility, his father held the title Seigneur de Sort—later updated to Seigneur de Saint-Gobert after 1750—and worked as the mole-catcher for the king's stud farm. Sérurier had a solid education, a serious and level-headed nature, and became a lieutenant in the Laon militia battalion on March 25, 1755, in the unit led by his uncle.",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Jean-Mathieu-Philibert_S%C3%A9rurier"
+  },
+  {
+    "id": "613",
+    "title": "Spain Declares War on Britain",
+    "date": "1804-12-14",
+    "location": "Madrid, Spain",
+    "description": "Spain enters the War of the Third Coalition as an ally of France.",
+    "wikipedia_link": "https://es.wikipedia.org/wiki/Guerra_anglo-espa%C3%B1ola_(1804-1809)"
+  },
+  {
+    "id": "614",
+    "title": "Return of Napoleon's ashes to France",
+    "date": "1840-12-15",
+    "location": "Les Invalides, Paris, France",
+    "description": "The retour des cendres ('return of the ashes') was the 1840 repatriation of Napoleon Bonaparte's mortal remains from the remote South Atlantic island of Saint Helena to Paris, culminating in a massive state ceremony at Les Invalides on December 15, 1840. Despite the name, Napoleon was not cremated; his body was exhumed nearly 19 years after his death on May 5, 1821, fulfilling his wish to rest beside the Seine among the French people",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Retour_des_cendres"
   }
 ]

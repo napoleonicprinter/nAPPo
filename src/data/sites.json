@@ -3369,6 +3369,21 @@
     ],
     "maps": [
       {
+        "id": "leipzig_city",
+        "name": "City Map 1813",
+        "url": "Leipzig_city.svg",
+        "bounds": [
+          [
+            51.20623,
+            12.26533
+          ],
+          [
+            51.426738,
+            12.5595
+          ]
+        ]
+      },
+      {
         "id": "leipzig-phase1",
         "name": "Phase 1",
         "url": "Leipzig_1.svg",
