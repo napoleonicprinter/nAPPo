@@ -25407,5 +25407,45 @@
       }
     ],
     "createDate": "2026-12-05"
+  },
+  {
+    "id": "1336",
+    "name": "The Defense of La Haye Sainte",
+    "category": "Artwork",
+    "year": "1852",
+    "significance": 2,
+    "location": "Historisches Museum, Hannover",
+    "country": "Germany",
+    "description": "Painted by German artist Adolf Northen in 1852, depicts a dramatic moment during the Battle of Waterloo on June 18, 1815, when soldiers of the King's German Legion—fighting on the Allied side—desperately defended the strategic walled farmhouse of La Haye Sainte against assaulting French forces.",
+    "latitude": 52.371877,
+    "longitude": 9.732066,
+    "image": "Haye_Sainte_canvas.webp",
+    "relatedSites": [
+      {
+        "id": "1337",
+        "title": "La Haye Sainte farm"
+      }
+    ],
+    "createDate": "2026-12-05"
+  },
+  {
+    "id": "1337",
+    "name": "La Haye Sainte",
+    "category": "Battle landmark",
+    "date": "1815-06-18",
+    "significance": 2,
+    "location": "Lasne",
+    "country": "Belgium",
+    "description": "During the Battle of Waterloo in 1815, the walled farmhouse of La Haye Sainte was a crucial stronghold anchoring the center of the Allied defensive line. Outnumbered troops of the King’s German Legion fiercely defended the compound for hours against massive French assaults, blocking the main road to Brussels. They only surrendered after running out of ammunition around 6:00 PM, allowing Napoleon's artillery to nearly break the Allied center just before the Prussian army arrived to secure victory. (image: National Army Museum)",
+    "latitude": 50.677928,
+    "longitude": 4.412066,
+    "image": "Haye_Sainte.webp",
+    "relatedSites": [
+      {
+        "id": "1336",
+        "title": "Canvas by Adolf Northen"
+      }
+    ],
+    "createDate": "2026-12-05"
   }
 ]
