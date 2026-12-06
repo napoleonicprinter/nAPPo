@@ -25447,5 +25447,19 @@
       }
     ],
     "createDate": "2026-12-05"
+  },
+  {
+    "id": "1338",
+    "name": "Sir Thomas Bradford's birthplace",
+    "category": "Birthplace",
+    "date": "1777-12-01",
+    "significance": 2,
+    "location": "Doncaster, Yorkshire",
+    "country": "Belgium",
+    "description": "General Sir Thomas Bradford was born on December 1, 1777, in Doncaster, Yorkshire, England, to the prominent Bradford family of Woodlands Hall. Joining the British Army at fifteen, he went on to fight in major Napoleonic campaigns, including the Buenos Aires Expedition (1806–1807) and the Peninsular War (1808–1814), where he commanded Portuguese forces at key victories such as Salamanca, Vitoria, San Sebastián, and the Nive before being wounded at Bayonne.",
+    "latitude": 53.559031,
+    "longitude": -1.189342,
+    "image": "Woodland_hall.webp",
+    "createDate": "2026-12-06"
   }
 ]
