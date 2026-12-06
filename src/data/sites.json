@@ -25539,5 +25539,20 @@
     "image": "Bratislava_Napoleon.webp",
     "contributor": "Mészáros, Ádám",
     "createDate": "2026-12-06"
+  },
+  {
+    "id": "1344",
+    "name": "Schönbrunn Palace",
+    "category": "Landmark",
+    "year": "1809",
+    "significance": 2,
+    "location": "Vienna",
+    "country": "Austria",
+    "description": "During the French occupation of Vienna in 1809, Schönbrunn Palace served as Napoleon Bonaparte’s headquarters and the setting where the Treaty of Schönbrunn was signed on October 14, 1809, ending the War of the Fifth Coalition. Occupying the Habsburgs' imperial summer residence allowed Napoleon to negotiate peace from a position of dominance after Austria's defeat at the Battle of Wagram, giving its name to the agreement that imposed harsh territorial and financial terms on the Austrian Empire.",
+    "site_link": "https://www.schoenbrunn.at/en/",
+    "latitude": 48.184845,
+    "longitude": 16.312199,
+    "image": "Schonbrunn_palace.webp",
+    "createDate": "2026-12-06"
   }
-]
+]Palacio de Schönbrunn
