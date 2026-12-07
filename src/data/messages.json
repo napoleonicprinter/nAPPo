@@ -1,20 +1,11 @@
 [
   {
     "id": 1,
-    "title": "Daily events of Napoleonic history",
-    "description": "Check the 'CALENDAR' icon at the uper right corner to see the daily events of Napoleonic history! ",
+    "title": "Marshal Ney's 211th death anniversary",
+    "description": "If you want to honor Marshal Ney's memory, the bravest of the brave, at the 'Marshal Ney's grave' site's card you will find the 'Leave a flower' link. Click on it and leave a virtual flower to honor his memory!",
     "email": "",
-    "from": "2026-11-22",
-    "until": "2026-11-29",
-    "maxShows": 2
-  },
-  {
-    "id": 2,
-    "title": "New sites added daily",
-    "description": "There are thousands of sites to be added. New sites are added daily thanks to your support and contributions. Use the 'Only new sites'filter to explore the new ones! ",
-    "email": "",
-    "from": "2026-11-24",
-    "until": "2026-12-31",
-    "maxShows": 2
+    "from": "2026-12-06",
+    "until": "2026-12-07",
+    "maxShows": 1
   }
 ]
