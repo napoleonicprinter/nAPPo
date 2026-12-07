@@ -1271,58 +1271,95 @@ const ClusteredSiteMarkers = ({
 
                 const centerLat = group.lat;
                 const centerLng = group.lng;
-                const isExpanded = groupSites.some(s => expandedSiteIds.has(String(s.id).trim()));
+                const matchedExpandedSites = groupSites.filter(s => expandedSiteIds.has(String(s.id).trim()));
+                const isExpanded = matchedExpandedSites.length > 0;
+                const shouldSpiderfyWholeGroup = isExpanded && (group.isSingleCoord || currentZoom >= 18);
 
-                // If not expanded, render cluster badge
-                if (!isExpanded) {
+                // If not spiderfying the whole group, render cluster badge
+                // (and if a specific site inside a multi-location cluster is targeted for popup opening,
+                // pull out only that site's pin at its real location instead of exploding all cluster pins)
+                if (!shouldSpiderfyWholeGroup) {
+                    const remainingSites = isExpanded
+                        ? groupSites.filter(s => !expandedSiteIds.has(String(s.id).trim()))
+                        : groupSites;
+
                     return (
-                        <Marker
-                            key={`cluster-icon-${groupKey}-${groupSites.length}-${currentZoom}`}
-                            position={[centerLat, centerLng]}
-                            icon={createClusterIcon(groupSites.length)}
-                            zIndexOffset={400}
-                            eventHandlers={{
-                                click: (e) => {
-                                    if (e.originalEvent) e.originalEvent.stopPropagation();
-                                    setSelectedSite(null);
-                                    if (setCallerSite) setCallerSite(null);
+                        <React.Fragment key={`cluster-wrap-${groupKey}-${groupSites.length}-${currentZoom}`}>
+                            {remainingSites.length === 1 ? (
+                                renderSiteMarker(remainingSites[0], [remainingSites[0].latitude, remainingSites[0].longitude], false)
+                            ) : remainingSites.length > 1 ? (
+                                <Marker
+                                    key={`cluster-icon-${groupKey}-${remainingSites.length}-${currentZoom}`}
+                                    position={[centerLat, centerLng]}
+                                    icon={createClusterIcon(remainingSites.length)}
+                                    zIndexOffset={400}
+                                    eventHandlers={{
+                                        click: (e) => {
+                                            if (e.originalEvent) e.originalEvent.stopPropagation();
+                                            setSelectedSite(null);
+                                            if (setCallerSite) setCallerSite(null);
 
-                                    if (group.isSingleCoord || currentZoom >= 18) {
-                                        // Expand as spiderfy
-                                        setExpandedSiteIds(new Set(groupSites.map(s => String(s.id).trim())));
-                                    } else {
-                                        // Zoom in to cluster bounds
-                                        const bounds = L.latLngBounds(groupSites.map(s => [s.latitude, s.longitude]));
-                                        const padding = isMobileLike ? [75, 75] : [55, 55];
-                                        const calculatedZoom = map.getBoundsZoom(bounds, false, padding);
-                                        const minZoom = map.getMinZoom() ?? 2.5;
-                                        const maxZoom = map.getMaxZoom() ?? 18;
-                                        const zoomReduction = isMobileLike ? 1.0 : 0.5;
-                                        const targetZoom = Math.min(
-                                            maxZoom,
-                                            Math.max(currentZoom + 1, Math.max(minZoom, calculatedZoom - zoomReduction))
-                                        );
+                                            if (group.isSingleCoord || currentZoom >= 18) {
+                                                // Expand as spiderfy
+                                                setExpandedSiteIds(new Set(groupSites.map(s => String(s.id).trim())));
+                                            } else {
+                                                // Zoom in to cluster bounds
+                                                const bounds = L.latLngBounds(groupSites.map(s => [s.latitude, s.longitude]));
+                                                const padding = isMobileLike ? [75, 75] : [55, 55];
+                                                const calculatedZoom = map.getBoundsZoom(bounds, false, padding);
+                                                const minZoom = map.getMinZoom() ?? 2.5;
+                                                const maxZoom = map.getMaxZoom() ?? 18;
+                                                const zoomReduction = isMobileLike ? 1.0 : 0.5;
+                                                const targetZoom = Math.min(
+                                                    maxZoom,
+                                                    Math.max(currentZoom + 1, Math.max(minZoom, calculatedZoom - zoomReduction))
+                                                );
 
-                                        if (setZoomBackView) {
-                                            setZoomBackView({
-                                                originZoom: currentZoom,
-                                                originCenter: map.getCenter(),
-                                                targetZoom: null
-                                            });
+                                                if (setZoomBackView) {
+                                                    setZoomBackView({
+                                                        originZoom: currentZoom,
+                                                        originCenter: map.getCenter(),
+                                                        targetZoom: null
+                                                    });
+                                                }
+                                                map.flyTo(bounds.getCenter(), targetZoom, { duration: 0.8 });
+                                            }
                                         }
-                                        map.flyTo(bounds.getCenter(), targetZoom, { duration: 0.8 });
-                                    }
-                                }
-                            }}
-                        />
+                                    }}
+                                />
+                            ) : null}
+                            {isExpanded && matchedExpandedSites.map(site => (
+                                <React.Fragment key={`isolated-target-${site.id}`}>
+                                    {renderSiteMarker(site, [site.latitude, site.longitude], false)}
+                                </React.Fragment>
+                            ))}
+                        </React.Fragment>
                     );
                 }
 
-                // If expanded, render spiderfy legs and pins
+                // If expanded (same-coordinate group or max zoom), render spiderfy legs and pins
                 const centerLatLng = L.latLng(centerLat, centerLng);
                 const centerPt = map.latLngToLayerPoint(centerLatLng);
                 const count = groupSites.length;
                 const sortedGroup = [...groupSites].sort((a, b) => (Number(b.significance) || 1) - (Number(a.significance) || 1));
+
+                // Precompute compact Archimedean spiral points for > 8 co-located pins
+                const spiralPoints = [];
+                if (count > 8) {
+                    let legLength = 26;
+                    let angle = 0;
+                    const separation = 28;
+                    const spiralLengthFactor = 5;
+                    const twoPi = Math.PI * 2;
+                    for (let idx = 0; idx < count; idx++) {
+                        angle += separation / legLength + idx * 0.0005;
+                        spiralPoints.push(L.point(
+                            centerPt.x + legLength * Math.cos(angle),
+                            centerPt.y + legLength * Math.sin(angle)
+                        ));
+                        legLength += (twoPi * spiralLengthFactor) / angle;
+                    }
+                }
 
                 return (
                     <React.Fragment key={`spider-group-${groupKey}-${count}`}>
@@ -1353,12 +1390,7 @@ const ClusteredSiteMarkers = ({
                                     centerPt.y + legLength * Math.sin(angle)
                                 );
                             } else {
-                                const legLength = 30 + i * 4;
-                                const angle = i * (Math.PI / 3);
-                                pt = L.point(
-                                    centerPt.x + legLength * Math.cos(angle),
-                                    centerPt.y + legLength * Math.sin(angle)
-                                );
+                                pt = spiralPoints[i];
                             }
 
                             const spiderLatLng = map.layerPointToLatLng(pt);
