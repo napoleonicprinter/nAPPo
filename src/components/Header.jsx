@@ -4,7 +4,7 @@ import { registerPlugin, Capacitor } from '@capacitor/core';
 import {
     Map, List, Navigation, MapPin, Settings, Calendar, Filter, Ticket,
     ShoppingCart, UserCircle, Menu, X, Search, Smartphone, Sun, Moon,
-    LogOut, Newspaper, Tablet, Monitor, Star, Download, Upload, Layers, CloudDownload, FileText
+    LogOut, Newspaper, Tablet, Monitor, Star, Download, Upload, Layers, CloudDownload, FileText, Share2
 } from 'lucide-react';
 import { useAppContext, useBackHandler, EUROPEAN_CAPITALS, isPaidVersion } from '../context/AppContext';
 import { CATEGORY_ORDER } from '../constants/categoryOrder';
@@ -27,6 +27,8 @@ const NewsModal = lazy(() => import('./NewsModal'));
 const CalendarView = lazy(() => import('./CalendarView'));
 const ShoppingView = lazy(() => import('./ShoppingView'));
 const ServiceSheetsModal = lazy(() => import('./ServiceSheetsModal'));
+const preloadShareModal = () => import('./ShareModal');
+const ShareModal = lazy(preloadShareModal);
 
 // Register the custom native plugin we created in MainActivity.java
 const Review = registerPlugin('Review');
@@ -67,6 +69,7 @@ const Header = () => {
     // --- FIX: Ensure these local states are defined ---
     const [showSettings, setShowSettings] = useState(false);
     const [showNews, setShowNews] = useState(false);
+    const [showShare, setShowShare] = useState(false);
     const [showFilters, setShowFilters] = useState(false);
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [showDeleteConfirm, setShowDeleteConfirm] = useState(false);
@@ -357,6 +360,13 @@ const Header = () => {
                                     <span>Events</span>
                                 </div>
                             </button>
+
+                            <button className={`custom-select-trigger filter-select glass-panel ${showShare ? 'active' : ''}`} onMouseEnter={preloadShareModal} onFocus={preloadShareModal} onClick={() => setShowShare(true)} style={{ justifyContent: 'center', height: '40px', padding: '0 10px', minWidth: 'auto' }} title="Share nAPPo Trails">
+                                <div className="custom-select-value" style={{ gap: '4px' }}>
+                                    <Share2 size={16} />
+                                    <span>Share</span>
+                                </div>
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -490,6 +500,16 @@ const Header = () => {
                                 <div className="custom-select-value" style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
                                     <Ticket size={16} />
                                     <span>Events</span>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                    <div className="mobile-tag-filter">
+                        <div className="custom-select-container">
+                            <button className={`custom-select-trigger mobile-icon-btn glass-panel ${showShare ? 'active' : ''}`} onTouchStart={preloadShareModal} onMouseEnter={preloadShareModal} onClick={() => setShowShare(true)} style={{ justifyContent: 'center' }} title="Share nAPPo Trails">
+                                <div className="custom-select-value" style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                                    <Share2 size={16} />
+                                    <span>Share</span>
                                 </div>
                             </button>
                         </div>
@@ -924,6 +944,7 @@ const Header = () => {
                 {showShoppingView && <ShoppingView onClose={() => setShowShoppingView(false)} />}
                 {showCalendarView && <CalendarView onClose={() => setShowCalendarView(false)} />}
                 {showServiceSheetsModal && <ServiceSheetsModal onClose={() => setShowServiceSheetsModal(false)} />}
+                {showShare && <ShareModal onClose={() => setShowShare(false)} />}
             </Suspense>
         </header>
     );

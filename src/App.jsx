@@ -107,7 +107,7 @@ const MainApp = () => {
 
 function App() {
   // Define your Google Play Store URL here
-  const GOOGLE_PLAY_URL = "https://play.google.com/store/search?q=nAPPo+Trails&c=apps";
+  const GOOGLE_PLAY_URL = "https://play.google.com/store/apps/details?id=com.nappo.trails.app.free";
 
   return (
     <AppProvider storeUrl={GOOGLE_PLAY_URL}>
