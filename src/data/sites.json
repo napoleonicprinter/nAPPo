@@ -25654,7 +25654,7 @@
     "significance": 2,
     "location": "Louvre Fachade, Paris",
     "country": "France",
-    "description": "Standing in a niche on the Louvre's Rue de Rivoli facade, the stone statue of Marshal Michel Ney was designed by French sculptor Pierre Hébert in 1850 and in 1910 Coutalpas carved the final stone statue. It originated from Napoleon III’s 1850s Second Empire expansion project—for which Hébert created the original plaster model between 1855 and 1857—and was finally carved and placed on the exterior between 1910 and 1916.",
+    "description": "Standing in a niche on the Louvre's Rue de Rivoli facade, the stone statue of Marshal Michel Ney was designed by French sculptor Pierre Hébert in 1855, as stated in the statue itself, and in 1910 Coutalpas carved the final stone statue. It originated from Napoleon III’s 1850s Second Empire expansion project—for which Hébert created the original plaster model between 1855 and 1857—and was finally carved and placed on the exterior between 1910 and 1916.",
     "latitude": 48.862735,
     "longitude": 2.334964,
     "image": "Louvre_Ney.webp",
@@ -25700,6 +25700,34 @@
     "latitude": 49.315746,
     "longitude": 6.744524,
     "image": "Ney_plaque_saarlouis.webp",
+    "createDate": "2026-12-07"
+  },
+  {
+    "id": "1355",
+    "name": "Prussian Attack at Plancenoit ",
+    "category": "Artwork",
+    "year": "1864",
+    "significance": 3,
+    "location": "Hamburger Kunsthalle, Hamburg",
+    "country": "Germany",
+    "description": "Painted by German artist Adolph Northen between 1863 and 1864, Prussian Attack at Plancenoit (Sturm auf Plancenoit) depicts a pivotal moment during the Battle of Waterloo on June 18, 1815. The dramatic oil painting captures Prussian infantry storming the heavily defended, smoke-filled streets of the French-held village of Plancenoit, highlighting the chaotic close-quarters combat that helped seal Napoleon’s final defeat.",
+    "site_link": "https://www.hamburger-kunsthalle.de/en",
+    "latitude": 53.555511,
+    "longitude": 10.002546,
+    "image": "Placenoit_canvas.webp",
+    "createDate": "2026-12-07"
+  },
+  {
+    "id": "1356",
+    "name": "Marshal Blucher on the Battlefield",
+    "category": "Artwork",
+    "significance": 2,
+    "location": "Hermitage Museum, Saint Petersburg",
+    "country": "Russia",
+    "description": "Marshal Blücher on the Battlefield is an 1841 oil painting by the German artist Ludwig Elsholtz. The artwork portrays the Prussian Field Marshal Gebhard Leberecht von Blücher, a prominent military leader during the Napoleonic Wars, amidst the smoke and action of combat. Housed in the State Hermitage Museum in Saint Petersburg, the piece captures the dramatic atmosphere and historical intensity of early 19th-century European warfare.",
+    "latitude": 59.93983,
+    "longitude": 30.31456,
+    "image": "Blucher_canvas.webp",
     "createDate": "2026-12-07"
   }
 ]
