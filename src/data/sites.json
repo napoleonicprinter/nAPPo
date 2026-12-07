@@ -20072,27 +20072,16 @@
   },
   {
     "id": "1044",
-    "name": "Battlefield Wkra river crossing",
-    "category": "Battle site",
-    "significance": 1,
-    "year": "1806",
-    "date": "1806-12-23",
-    "location": "Czarnowo",
-    "country": "Poland",
-    "description": "On the night of December 23-24, 1806, Napoleon personally directed a night assault across the Wkra River mouth to seize a bridgehead from Russian forces amid treacherous, wild wetlands. While French troops back then battled unpredictable, muddy swamps, the terrain is completely altered today. The next they the battle of Czarnowo took place. Modern engineering and damming along the Vistula system have permanently drained and regulated these original floodplains, transforming the historic battlefield into stable, controlled agricultural land.",
-    "latitude": 53.099225,
-    "longitude": 18.221939,
-    "special": "4",
-    "victor": "France",
-    "defeated": "Russia",
-    "commander_Victor": [
-      "Napoleon",
-      "Louis Nicolas Davout"
-    ],
-    "commander_Loss": [
-      "Karl La Roche-Aymon"
-    ],
-    "image": "Wkra.webp",
+    "name": "Marshal Ney's arrest in Paris",
+    "category": "Landmark",
+    "significance": 2,
+    "date": "1815-11-21",
+    "location": "Luxembourg Palace, Paris",
+    "country": "France",
+    "description": "After his arrest in southern France on August 3, 1815, Marshal Michel Ney was brought to Paris and initially held at the Conciergerie before being transferred to the Luxembourg Palace on November 21, 1815. Serving as the seat of the Chamber of Peers, the palace became the site of his final imprisonment and treason trial (November 21 – December 6, 1815) until he was taken just outside its grounds to be executed on December 7, 1815.",
+    "latitude": 48.848271,
+    "longitude": 2.337293,
+    "image": "Luxemburg_palace.webp",
     "createDate": "2026-10-13"
   },
   {
@@ -25813,6 +25802,92 @@
     "latitude": 49.44,
     "longitude": 3.76471,
     "image": "Napoleon_chemin.webp",
+    "createDate": "2026-12-07"
+  },
+  {
+    "id": "1363",
+    "name": "Chateau de Bessonies - Ney's arrest site",
+    "year": "1815",
+    "category": "Landmark",
+    "significance": 2,
+    "location": "Bessonies",
+    "country": "France",
+    "description": "Following Napoleon’s defeat at Waterloo and the Bourbon Restoration, Ney fled Paris in disguise and took refuge at this secluded manor owned by a relative of his wife. Despite living quietly under an assumed name, his identity was betrayed by a distinctive, ornate Egyptian saber he had left sitting on a sofa—a weapon instantly recognized by local royalist guests and authorities. Surrounded by gendarmes from nearby Aurillac, Ney surrendered peacefully, ending his weeks on the run and setting in motion his transfer to Paris for trial and execution.",
+    "site_link": "https://www.chateaudebessonies-maisonsdempire.com/en",
+    "wikipedia_link": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Bessonies",
+    "latitude": 44.810404,
+    "longitude": 2.149528,
+    "image": "Bessonies.webp",
+    "createDate": "2026-12-07"
+  },
+  {
+    "id": "1364",
+    "name": "Plaque Ney's arrest",
+    "year": "1815",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Aurillac",
+    "country": "France",
+    "description": "The commemorative marble plaque is held in the collection of the Municipal Archives of Aurillac (Archives municipales d'Aurillac), located at the Aurillac City Hall (18 rue de la Coste, 15000 Aurillac, France). Because it is cataloged as an archival piece under reference number 2S87_4, it is kept in storage rather than on permanent public display; however, you can request an in-person viewing in the reading room by contacting the Service archives et documentation de la Commune d'Aurillac at +33 4 71 45 46 63 or visiting during public hours.",
+    "site_link": "https://archives.aurillac.fr/notices/item/2069-plaque-commemorative-sejour-marechal-ney-hotel-de-ville?offset=",
+    "latitude": 44.930891,
+    "longitude": 2.444734,
+    "image": "Ney_arrest_plaque.webp",
+    "relatedSites": [
+      {
+        "id": "1365",
+        "title": "Arrest location"
+      }
+    ],
+    "createDate": "2026-12-07"
+  },
+  {
+    "id": "1365",
+    "name": "Marshal Ney's arrest site",
+    "date": "1815-08-03",
+    "category": "Landmark",
+    "significance": 2,
+    "location": "Aurillac",
+    "country": "France",
+    "description": "Following his capture at Château de Bessonies on August 3, 1815, Marshal Michel Ney was brought to Aurillac and held under close guard inside the Hôtel de Ville until mid-August before being transferred to Paris for trial. Confined to a secured room within the Empire-style municipal building, he awaited his fate under the newly restored Bourbon monarchy. Today, his brief imprisonment at the site is remembered by a small engraved marble commemorative plaque cataloged in the Aurillac Municipal Archives. (Photo by Pline)",
+    "site_link": "https://archives.aurillac.fr/notices/item/2069-plaque-commemorative-sejour-marechal-ney-hotel-de-ville?offset=",
+    "latitude": 44.930052,
+    "longitude": 2.445312,
+    "image": "Aurillac.webp",
+    "relatedSites": [
+      {
+        "id": "1364",
+        "title": "Commemorative plaque"
+      }
+    ],
+    "createDate": "2026-12-07"
+  },
+  {
+    "id": "1366",
+    "name": "Statue of Napoleon Bonaparte",
+    "date": "1859-05-29",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Brienne-le-Château",
+    "country": "France",
+    "description": "Located at Place de l'Hôtel de ville, Brienne-le-Château, this monument honors Napoleon Bonaparte with a bronze Statue of Napoleon Bonaparte at the age of fifteen, in military school uniform by Louis Rochet, inaugurated on May 29, 1859. (Photo: aube-champagne.com)",
+    "latitude": 48.39309,
+    "longitude": 4.52653,
+    "image": "Napoleon_statue_Aube.webp",
+    "createDate": "2026-12-07"
+  },
+  {
+    "id": "1367",
+    "name": "Marshal Ney's arrest in Paris",
+    "date": "1815-08-19",
+    "category": "Landmark",
+    "significance": 2,
+    "location": "Paris",
+    "country": "France",
+    "description": "Upon arriving in Paris on August 19, 1815, Marshal Michel Ney was imprisoned at the Conciergerie, the historic former royal palace and prison on the Île de la Cité. Held under strict surveillance for three months while authorities prepared the legal case against him, Ney spent his days in a small, sparse cell, passing the time by playing the flute and receiving occasional visits from his wife, Aglaé. He remained confined there until November 21, 1815, when he was transferred to the Luxembourg Palace for the start of his treason trial before the Chamber of Peers.",
+    "latitude": 48.856011,
+    "longitude": 2.345495,
+    "image": "Concergerie.webp",
     "createDate": "2026-12-07"
   }
 ]

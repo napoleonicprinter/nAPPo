@@ -88,7 +88,7 @@ const isEsriPlaceholderTile = (img) => {
         // Center pixel (128, 128) hits the lighter "Map data not yet available" text (~237, 237, 237)
         const center = ctx.getImageData(128, 128, 1, 1).data;
         return center[0] >= 220 && center[1] >= 220 && center[2] >= 220;
-    } catch (e) {
+    } catch {
         return false;
     }
 };
@@ -216,7 +216,7 @@ const TodaysBattlePopupOpener = ({ todaysBattleSites, markerRefs, isTodaysBattle
                         if (!marker.isPopupOpen()) {
                             marker.openPopup();
                         }
-                    } catch (err) {
+                    } catch {
                         allOpened = false;
                     }
                 } else {
@@ -276,7 +276,7 @@ const PopupOpener = ({ markerRefs, isMobileLike, activePopupSiteIdRef, isNavigat
             if (idStr !== targetIdStr) {
                 try {
                     marker.closePopup();
-                } catch (e) { }
+                } catch { /* ignore */ }
             }
         });
 
@@ -321,14 +321,14 @@ const PopupOpener = ({ markerRefs, isMobileLike, activePopupSiteIdRef, isNavigat
                         if (idStr !== targetIdStr) {
                             try {
                                 otherMarker.closePopup();
-                            } catch (e) { }
+                            } catch { /* ignore */ }
                         }
                     });
                     const m = markerRefs.current.get(targetIdStr);
                     if (m) {
                         try {
                             m.openPopup();
-                        } catch (e) { }
+                        } catch { /* ignore */ }
                     }
                     isNavigatingRef.current = false;
                     setSiteToOpenPopup(null);
@@ -350,14 +350,14 @@ const PopupOpener = ({ markerRefs, isMobileLike, activePopupSiteIdRef, isNavigat
                         if (idStr !== targetIdStr) {
                             try {
                                 otherMarker.closePopup();
-                            } catch (e) { }
+                            } catch { /* ignore */ }
                         }
                     });
                     const m = markerRefs.current.get(targetIdStr);
                     if (m) {
                         try {
                             m.openPopup();
-                        } catch (e) { }
+                        } catch { /* ignore */ }
                     }
                     isNavigatingRef.current = false;
                     setSiteToOpenPopup(null);
@@ -378,15 +378,48 @@ const PopupOpener = ({ markerRefs, isMobileLike, activePopupSiteIdRef, isNavigat
     return null;
 };
 
+const getSelectedSiteLatLng = (activeId, markerRefs, allSites, selectedSite) => {
+    if (activeId) {
+        const idStr = String(activeId).trim();
+        if (Array.isArray(allSites)) {
+            const site = allSites.find(s => String(s.id).trim() === idStr);
+            if (site && typeof site.latitude === 'number' && typeof site.longitude === 'number' && !isNaN(site.latitude) && !isNaN(site.longitude)) {
+                return L.latLng(site.latitude, site.longitude);
+            }
+        }
+        const marker = markerRefs?.current?.get(idStr);
+        if (marker && typeof marker.getLatLng === 'function') {
+            return marker.getLatLng();
+        }
+    }
+    if (selectedSite && typeof selectedSite.latitude === 'number' && typeof selectedSite.longitude === 'number' && !isNaN(selectedSite.latitude) && !isNaN(selectedSite.longitude)) {
+        return L.latLng(selectedSite.latitude, selectedSite.longitude);
+    }
+    return null;
+};
+
 const ZoomPopupPreserver = ({ markerRefs, activePopupSiteIdRef, isNavigatingRef }) => {
     const map = useMap();
+    const { allSites, selectedSite } = useAppContext();
 
     useMapEvents({
         zoomend: () => {
             if (isNavigatingRef.current) return;
             const activeId = activePopupSiteIdRef.current;
-            if (!activeId) return;
+            const targetLatLng = getSelectedSiteLatLng(activeId, markerRefs, allSites, selectedSite);
 
+            if (targetLatLng) {
+                try {
+                    const currentZoom = map.getZoom();
+                    const currentPt = map.project(map.getCenter(), currentZoom);
+                    const targetPt = map.project(targetLatLng, currentZoom);
+                    if (currentPt.distanceTo(targetPt) > 2) {
+                        map.panTo(targetLatLng, { animate: true, duration: 0.25 });
+                    }
+                } catch { /* ignore */ }
+            }
+
+            if (!activeId) return;
             const marker = markerRefs.current.get(String(activeId).trim());
             if (!marker) return;
 
@@ -396,7 +429,7 @@ const ZoomPopupPreserver = ({ markerRefs, activePopupSiteIdRef, isNavigatingRef 
                     if (!marker.isPopupOpen()) {
                         marker.openPopup();
                     }
-                } catch (e) { }
+                } catch { /* ignore */ }
             }
         }
     });
@@ -428,7 +461,7 @@ const SinglePopupEnforcer = ({ markerRefs, activePopupSiteIdRef, isNavigatingRef
                     if (siteId !== openedSiteId) {
                         try {
                             marker.closePopup();
-                        } catch (err) { }
+                        } catch { /* ignore */ }
                     }
                 });
             }
@@ -652,28 +685,46 @@ const CenterControl = ({ userCoords, isMobileLike }) => {
     );
 };
 
-const CustomZoomControl = ({ isMobileLike }) => {
+const CustomZoomControl = ({ isMobileLike, markerRefs, activePopupSiteIdRef }) => {
     const map = useMap();
-    const { userCoords } = useAppContext();
+    const { userCoords, allSites, selectedSite } = useAppContext();
+
+    const zoomToLevel = (nextZoom) => {
+        const targetLatLng = getSelectedSiteLatLng(
+            activePopupSiteIdRef?.current,
+            markerRefs,
+            allSites,
+            selectedSite
+        );
+        if (targetLatLng) {
+            map.setView(targetLatLng, nextZoom, { animate: true });
+        } else {
+            map.setZoom(nextZoom, { animate: true });
+        }
+    };
 
     const handleFastZoomIn = (e) => {
         e.preventDefault();
         e.stopPropagation();
         const currentZoom = map.getZoom();
         const maxZoom = map.getMaxZoom() ?? 18;
-        map.setZoom(Math.min(maxZoom, currentZoom + 2), { animate: true });
+        zoomToLevel(Math.min(maxZoom, currentZoom + 2));
     };
 
     const handleZoomIn = (e) => {
         e.preventDefault();
         e.stopPropagation();
-        map.zoomIn(0.5);
+        const currentZoom = map.getZoom();
+        const maxZoom = map.getMaxZoom() ?? 18;
+        zoomToLevel(Math.min(maxZoom, currentZoom + 0.5));
     };
 
     const handleZoomOut = (e) => {
         e.preventDefault();
         e.stopPropagation();
-        map.zoomOut(0.5);
+        const currentZoom = map.getZoom();
+        const minZoom = map.getMinZoom() ?? 2.5;
+        zoomToLevel(Math.max(minZoom, currentZoom - 0.5));
     };
 
     const handleFastZoomOut = (e) => {
@@ -681,7 +732,7 @@ const CustomZoomControl = ({ isMobileLike }) => {
         e.stopPropagation();
         const currentZoom = map.getZoom();
         const minZoom = map.getMinZoom() ?? 2.5;
-        map.setZoom(Math.max(minZoom, currentZoom - 2), { animate: true });
+        zoomToLevel(Math.max(minZoom, currentZoom - 2));
     };
 
     const handleCenterLocate = (e) => {
@@ -1062,12 +1113,14 @@ const ClusteredSiteMarkers = ({
     const map = useMap();
     const [currentZoom, setCurrentZoom] = useState(map.getZoom());
     const [expandedSiteIds, setExpandedSiteIds] = useState(() => new Set());
+    const [activeSiteId, setActiveSiteId] = useState(null);
 
     useMapEvents({
         zoomend: () => {
             setCurrentZoom(map.getZoom());
             if (!isNavigatingRef?.current && !activePopupSiteIdRef?.current) {
                 setExpandedSiteIds(new Set());
+                setActiveSiteId(null);
             }
         },
         moveend: () => setCurrentZoom(map.getZoom()),
@@ -1076,6 +1129,7 @@ const ClusteredSiteMarkers = ({
             setSelectedSite(null);
             if (setCallerSite) setCallerSite(null);
             setExpandedSiteIds(new Set());
+            setActiveSiteId(null);
         }
     });
 
@@ -1179,13 +1233,31 @@ const ClusteredSiteMarkers = ({
         }));
     }, [sites, effectiveRadius, currentZoom, map]);
 
-    // Automatically expand cluster if a site inside it is targeted for popup opening
+    // Keep activeSiteId in sync with Leaflet popupopen/popupclose events (external system subscription)
     useEffect(() => {
-        if (siteToOpenPopup) {
-            const targetIdStr = String(siteToOpenPopup.id).trim();
-            setExpandedSiteIds(new Set([targetIdStr]));
-        }
-    }, [siteToOpenPopup]);
+        const handlePopupOpen = (e) => {
+            const openedPopup = e.popup;
+            if (!openedPopup) return;
+            markerRefs.current.forEach((marker, siteId) => {
+                if (marker.getPopup && marker.getPopup() === openedPopup) {
+                    setActiveSiteId(String(siteId).trim());
+                }
+            });
+        };
+        const handlePopupClose = () => {
+            if (!activePopupSiteIdRef?.current) {
+                setActiveSiteId(null);
+            }
+        };
+        map.on('popupopen', handlePopupOpen);
+        map.on('popupclose', handlePopupClose);
+        return () => {
+            map.off('popupopen', handlePopupOpen);
+            map.off('popupclose', handlePopupClose);
+        };
+    }, [map, markerRefs, activePopupSiteIdRef]);
+
+    const targetPopupId = siteToOpenPopup ? String(siteToOpenPopup.id).trim() : null;
 
     const renderSiteMarker = (site, position, isSpiderfied = false) => {
         const rate = Number(site.significance) || 1;
@@ -1204,6 +1276,7 @@ const ClusteredSiteMarkers = ({
                         window.history.pushState({ siteId: site.id }, "");
                         const clickedIdStr = String(site.id).trim();
                         activePopupSiteIdRef.current = clickedIdStr;
+                        setActiveSiteId(clickedIdStr);
                         setSelectedSite(null);
                         if (setCallerSite) setCallerSite(null);
 
@@ -1211,7 +1284,7 @@ const ClusteredSiteMarkers = ({
                             if (idStr !== clickedIdStr) {
                                 try {
                                     marker.closePopup();
-                                } catch (err) { }
+                                } catch { /* ignore */ }
                             }
                         });
 
@@ -1247,6 +1320,7 @@ const ClusteredSiteMarkers = ({
                             hideMapLink={true}
                             onClose={() => {
                                 activePopupSiteIdRef.current = null;
+                                setActiveSiteId(null);
                                 const marker = markerRefs.current.get(String(site.id).trim());
                                 if (marker) marker.closePopup();
                                 if (setCallerSite) setCallerSite(null);
@@ -1271,16 +1345,21 @@ const ClusteredSiteMarkers = ({
 
                 const centerLat = group.lat;
                 const centerLng = group.lng;
-                const matchedExpandedSites = groupSites.filter(s => expandedSiteIds.has(String(s.id).trim()));
+                const matchedExpandedSites = groupSites.filter(s => {
+                    const sid = String(s.id).trim();
+                    return expandedSiteIds.has(sid) || (activeSiteId && sid === activeSiteId) || (targetPopupId && sid === targetPopupId);
+                });
                 const isExpanded = matchedExpandedSites.length > 0;
-                const shouldSpiderfyWholeGroup = isExpanded && (group.isSingleCoord || currentZoom >= 18);
+                const isExplicitSpiderfy = groupSites.some(s => expandedSiteIds.has(String(s.id).trim()));
+                const shouldSpiderfyWholeGroup = isExplicitSpiderfy && (group.isSingleCoord || currentZoom >= 18);
 
                 // If not spiderfying the whole group, render cluster badge
-                // (and if a specific site inside a multi-location cluster is targeted for popup opening,
+                // (and if a specific site inside a cluster is targeted/active for popup,
                 // pull out only that site's pin at its real location instead of exploding all cluster pins)
                 if (!shouldSpiderfyWholeGroup) {
+                    const matchedIdSet = new Set(matchedExpandedSites.map(s => String(s.id).trim()));
                     const remainingSites = isExpanded
-                        ? groupSites.filter(s => !expandedSiteIds.has(String(s.id).trim()))
+                        ? groupSites.filter(s => !matchedIdSet.has(String(s.id).trim()))
                         : groupSites;
 
                     return (
@@ -1560,7 +1639,7 @@ const ServiceSheetPopupOpener = ({ markerRefs, isMobileLike, activePopupSiteIdRe
             if (idStr !== primaryKey && idStr !== fallbackKey) {
                 try {
                     marker.closePopup();
-                } catch (e) { }
+                } catch { /* ignore */ }
             }
         });
 
@@ -1603,14 +1682,14 @@ const ServiceSheetPopupOpener = ({ markerRefs, isMobileLike, activePopupSiteIdRe
                     if (idStr !== resolvedKey) {
                         try {
                             otherMarker.closePopup();
-                        } catch (e) { }
+                        } catch { /* ignore */ }
                     }
                 });
                 const m = markerRefs.current.get(resolvedKey);
                 if (m) {
                     try {
                         m.openPopup();
-                    } catch (e) { }
+                    } catch { /* ignore */ }
                 }
                 isNavigatingRef.current = false;
                 setServiceSheetMarkerToOpen(null);
@@ -1644,7 +1723,6 @@ const ServiceSheetMarkers = ({
     setSelectedServiceSheet,
     setCallerSite,
     setCallerServiceSheet,
-    isMobileLike,
     highlightServiceSheets
 }) => {
     const activeOverlaySet = useMemo(() => new Set(activeMapOverlays || []), [activeMapOverlays]);
@@ -1705,7 +1783,7 @@ const ServiceSheetMarkers = ({
             if (idStr !== refKey) {
                 try {
                     otherMarker.closePopup();
-                } catch (err) { }
+                } catch { /* ignore */ }
             }
         });
 
@@ -1762,10 +1840,10 @@ const ServiceSheetMarkers = ({
 const MapView = () => {
     const {
         sites, allSites, theme, mapStyle, clusterRadius,
-        selectedSite, setSelectedSite, siteToOpenPopup, setSiteToOpenPopup,
-        userCoords, isFiltered, previewDevice, clearAllFilters,
+        selectedSite, setSelectedSite, siteToOpenPopup,
+        userCoords, isFiltered, previewDevice,
         filterCategory, activeMapOverlays, setCallerSite,
-        serviceSheets, filteredServiceSheets, selectedServiceSheet, setSelectedServiceSheet, setCallerServiceSheet
+        serviceSheets, selectedServiceSheet, setSelectedServiceSheet, setCallerServiceSheet
     } = useAppContext();
 
     const hasActiveOverlays = useMemo(() => {
@@ -1935,7 +2013,7 @@ const MapView = () => {
                 />
                 <MapOverlaysLayer />
                 <MapResizeHandler />
-                <CustomZoomControl isMobileLike={isMobileLike} />
+                <CustomZoomControl isMobileLike={isMobileLike} markerRefs={markerRefs} activePopupSiteIdRef={activePopupSiteIdRef} />
                 <LocationMarker isFiltered={isFiltered} />
                 <LocationCenteringHandler />
                 <CenterControl userCoords={userCoords} isMobileLike={isMobileLike} />

@@ -5259,5 +5259,20 @@
     "date": "1815-12-07",
     "location": "Paris, France",
     "description": "After Napoleon’s fall at Waterloo, the restored Bourbon monarchy convicted Marshal Michel Ney of treason for rejoining the Emperor. Sentenced to die, he faced a Parisian firing squad on December 7, 1815, where he famously declined a blindfold and commanded the soldiers to fire himself. The map link will show you the site where he was executed."
+  },
+  {
+    "id": "618",
+    "title": "First Marshal Promotions",
+    "date": "1804-05-19",
+    "location": "Paris, France",
+    "description": "On May 19, 1804, Napoleon I promoted 18 generals to the newly created title of Marshal of the Empire. The initial group consisted of 14 active field commanders—Berthier, Murat, Moncey, Jourdan, Masséna, Augereau, Bernadotte, Soult, Brune, Lannes, Mortier, Ney, Davout, and Bessières—alongside 4 older generals appointed as honorary marshals: Kellermann, Lefebvre, Pérignon, and Sérurier."
+  },
+  {
+    "id": "619",
+    "siteId": 1365,
+    "title": "Marshal Ney's arrest",
+    "date": "1815-08-03",
+    "location": "Aurillac, France",
+    "description": "Following his capture at Château de Bessonies on August 3, 1815, Marshal Michel Ney was brought to Aurillac and held under close guard inside the Hôtel de Ville until mid-August before being transferred on August 15th  to Paris for trial."
   }
 ]

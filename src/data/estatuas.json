@@ -1,20 +1,6 @@
 [
   {
-    "id": "1363",
-    "name": "Statue of Napoleon Bonaparte",
-    "date": "1859-05-29",
-    "category": "Monument",
-    "significance": 2,
-    "location": "Brienne-le-Château",
-    "country": "France",
-    "description": "Located at Place de l'Hôtel de ville, Brienne-le-Château, this monument honors Napoleon Bonaparte with a bronze Statue of Napoleon Bonaparte at the age of fifteen, in military school uniform by Louis Rochet, inaugurated on May 29, 1859.",
-    "latitude": 48.39309,
-    "longitude": 4.52653,
-    "image": ".webp",
-    "createDate": "2026-12-07"
-  },
-  {
-    "id": "1364",
+    "id": "1368",
     "name": "Equestrian Statue of Napoleon Bonaparte",
     "date": "1858-08-08",
     "category": "Monument",
@@ -28,7 +14,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1365",
+    "id": "1369",
     "name": "Statue of Napoleon Bonaparte",
     "year": "2002",
     "category": "Monument",
@@ -42,7 +28,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1366",
+    "id": "1370",
     "name": "Equestrian Statue of Napoleon Bonaparte",
     "date": "1868-08-17",
     "category": "Monument",
@@ -56,7 +42,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1367",
+    "id": "1371",
     "name": "Statue of Napoleon Bonaparte",
     "date": "2022-12-02",
     "category": "Monument",
@@ -70,7 +56,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1368",
+    "id": "1372",
     "name": "Equestrian Statue of Napoleon Bonaparte",
     "date": "1867-08-18",
     "category": "Monument",
@@ -84,7 +70,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1369",
+    "id": "1373",
     "name": "Statue of Napoleon Bonaparte",
     "date": "1833-07-28",
     "category": "Monument",
@@ -98,7 +84,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1370",
+    "id": "1374",
     "name": "Statue of Napoleon Bonaparte",
     "date": "1863-11-04",
     "category": "Monument",
@@ -112,7 +98,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1371",
+    "id": "1375",
     "name": "Equestrian Statue of Napoleon Bonaparte",
     "date": "1865-08-15",
     "category": "Monument",
@@ -126,7 +112,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1372",
+    "id": "1376",
     "name": "Statue of Napoleon Bonaparte",
     "year": "1847",
     "category": "Monument",
@@ -140,7 +126,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1373",
+    "id": "1377",
     "name": "Bust of Napoleon Bonaparte",
     "year": "1951",
     "category": "Monument",
@@ -154,7 +140,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1374",
+    "id": "1378",
     "name": "Statue of Napoleon Bonaparte",
     "date": "2010-09-11",
     "category": "Monument",
@@ -168,7 +154,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1375",
+    "id": "1379",
     "name": "Bust of Napoleon Bonaparte",
     "date": "1932-07-01",
     "category": "Monument",
@@ -182,7 +168,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1376",
+    "id": "1380",
     "name": "Bust of Napoleon Bonaparte",
     "date": "2011-05-05",
     "category": "Monument",
@@ -196,7 +182,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1377",
+    "id": "1381",
     "name": "Statue of Jean-Thomas Arrighi de Casanova",
     "date": "1868-05-17",
     "category": "Monument",
@@ -210,7 +196,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1378",
+    "id": "1382",
     "name": "Bust of Charles-Philippe, Count of Artois (King Charles X)",
     "year": "1825",
     "category": "Monument",
@@ -224,7 +210,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1379",
+    "id": "1383",
     "name": "Equestrian Statue of Archduke Charles of Austria",
     "year": "1860",
     "category": "Monument",
@@ -238,7 +224,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1380",
+    "id": "1384",
     "name": "Bust of Félix Pascal Baciocchi",
     "year": "1809",
     "category": "Monument",
@@ -252,7 +238,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1381",
+    "id": "1385",
     "name": "Bust of Prince Pyotr Bagration",
     "date": "1954-05-09",
     "category": "Monument",
@@ -266,7 +252,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1382",
+    "id": "1386",
     "name": "Equestrian Statue of Prince Michael Andreas Barclay de Tolly",
     "year": "2007",
     "category": "Monument",
@@ -280,7 +266,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1383",
+    "id": "1387",
     "name": "Statue of Prince Michael Andreas Barclay de Tolly",
     "date": "1913-10-13",
     "category": "Monument",
@@ -294,7 +280,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1384",
+    "id": "1388",
     "name": "Statue of Empress Joséphine de Beauharnais",
     "year": "1865",
     "category": "Monument",
@@ -308,7 +294,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1385",
+    "id": "1389",
     "name": "Equestrian Statue of Jean-Baptiste Bernadotte (King Charles XIV John)",
     "date": "1875-09-07",
     "category": "Monument",
@@ -322,7 +308,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1386",
+    "id": "1390",
     "name": "Equestrian Statue of Jean-Baptiste Bernadotte (King Charles XIV John)",
     "date": "1854-11-04",
     "category": "Monument",
@@ -336,7 +322,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1387",
+    "id": "1391",
     "name": "Statue of Claude-Louis Berthollet",
     "year": "1843",
     "category": "Monument",
@@ -350,7 +336,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1388",
+    "id": "1392",
     "name": "Statue of Claude-Louis Berthollet",
     "year": "1943",
     "category": "Monument",
@@ -364,7 +350,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1389",
+    "id": "1393",
     "name": "Statue of General Henri Gatien Bertrand",
     "year": "1848",
     "category": "Monument",
@@ -378,7 +364,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1390",
+    "id": "1394",
     "name": "Statue of General Henri Gatien Bertrand",
     "date": "1854-07-02",
     "category": "Monument",
@@ -392,7 +378,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1391",
+    "id": "1395",
     "name": "Statue of General Henri Gatien Bertrand",
     "year": "2007",
     "category": "Monument",
@@ -406,7 +392,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1392",
+    "id": "1396",
     "name": "Statue of Marshal Jean-Baptiste Bessières",
     "year": "1844",
     "category": "Monument",
@@ -420,7 +406,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1393",
+    "id": "1397",
     "name": "Statue of Marshal Jean-Baptiste Bessières",
     "year": "1928",
     "category": "Monument",
@@ -434,7 +420,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1394",
+    "id": "1398",
     "name": "Statue of Marshal Jean-Baptiste Bessières",
     "year": "1845",
     "category": "Monument",
@@ -448,7 +434,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1395",
+    "id": "1399",
     "name": "Statue of Field Marshal Gebhard Leberecht von Blücher",
     "year": "1826",
     "category": "Monument",
@@ -462,7 +448,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1396",
+    "id": "1400",
     "name": "Statue of François-Adrien Boieldieu",
     "year": "1839",
     "category": "Monument",
@@ -476,7 +462,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1397",
+    "id": "1401",
     "name": "Statue of François-Antoine de Boissy d'Anglas",
     "date": "1862-10-05",
     "category": "Monument",
@@ -490,7 +476,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1398",
+    "id": "1402",
     "name": "Bust of Élisa Bonaparte",
     "year": "1809",
     "category": "Monument",
@@ -504,7 +490,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1399",
+    "id": "1403",
     "name": "Statue of Jérôme Bonaparte",
     "year": "1812",
     "category": "Monument",
@@ -518,7 +504,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1400",
+    "id": "1404",
     "name": "Bust of Jérôme Bonaparte",
     "year": "1827",
     "category": "Monument",
@@ -532,7 +518,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1401",
+    "id": "1405",
     "name": "Statue of Jérôme Bonaparte",
     "date": "1865-05-15",
     "category": "Monument",
@@ -546,7 +532,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1402",
+    "id": "1406",
     "name": "Statue of Joseph Bonaparte",
     "date": "1865-05-15",
     "category": "Monument",
@@ -560,7 +546,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1403",
+    "id": "1407",
     "name": "Statue of Louis Bonaparte",
     "date": "1865-05-15",
     "category": "Monument",
@@ -574,7 +560,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1404",
+    "id": "1408",
     "name": "Statue of Lucien Bonaparte",
     "date": "1865-05-15",
     "category": "Monument",
@@ -588,7 +574,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1405",
+    "id": "1409",
     "name": "Statue of Lucien Bonaparte",
     "date": "2004-09-12",
     "category": "Monument",
@@ -602,7 +588,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1406",
+    "id": "1410",
     "name": "Statue of Pauline Bonaparte",
     "year": "1808",
     "category": "Monument",
@@ -616,7 +602,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1407",
+    "id": "1411",
     "name": "Bust of Jean-Anthelme Brillat-Savarin",
     "date": "1927-09-11",
     "category": "Monument",
@@ -630,7 +616,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1408",
+    "id": "1412",
     "name": "Statue of Marshal Guillaume Brune",
     "date": "1841-10-03",
     "category": "Monument",
@@ -644,7 +630,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1409",
+    "id": "1413",
     "name": "Bust of Carlo Maria Buonaparte",
     "year": "1810",
     "category": "Monument",
@@ -658,7 +644,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1410",
+    "id": "1414",
     "name": "Bust of Letizia Bonaparte (Madame Mère)",
     "year": "1818",
     "category": "Monument",
@@ -672,7 +658,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1411",
+    "id": "1415",
     "name": "Statue of Lazare Carnot",
     "year": "1882",
     "category": "Monument",
@@ -686,7 +672,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1412",
+    "id": "1416",
     "name": "Statue of Lazare Carnot",
     "date": "1969-11-11",
     "category": "Monument",
@@ -700,7 +686,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1413",
+    "id": "1417",
     "name": "Statue of Lazare Carnot",
     "year": "1916",
     "category": "Monument",
@@ -714,7 +700,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1414",
+    "id": "1418",
     "name": "Bust of General Francisco Javier Castaños",
     "year": "1999",
     "category": "Monument",
@@ -728,7 +714,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1415",
+    "id": "1419",
     "name": "Statue of General Jean-Étienne Championnet",
     "date": "1845-09-24",
     "category": "Monument",
@@ -742,7 +728,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1416",
+    "id": "1420",
     "name": "Statue of François-René de Chateaubriand",
     "date": "1930-10-12",
     "category": "Monument",
@@ -756,7 +742,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1417",
+    "id": "1421",
     "name": "Statue of François-René de Chateaubriand",
     "year": "1948",
     "category": "Monument",
@@ -770,7 +756,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1418",
+    "id": "1422",
     "name": "Statue of Georges Cuvier",
     "date": "1835-08-23",
     "category": "Monument",
@@ -784,7 +770,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1419",
+    "id": "1423",
     "name": "Statue of General Pierre Daumesnil",
     "date": "1873-05-26",
     "category": "Monument",
@@ -798,7 +784,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1420",
+    "id": "1424",
     "name": "Statue of Marshal Louis-Nicolas Davout",
     "date": "1867-07-28",
     "category": "Monument",
@@ -812,7 +798,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1421",
+    "id": "1425",
     "name": "Bust of General Antoine Guillaume Delmas",
     "date": "1906-08-14",
     "category": "Monument",
@@ -826,7 +812,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1422",
+    "id": "1426",
     "name": "Statue of General Louis Charles Antoine Desaix",
     "date": "1848-08-13",
     "category": "Monument",
@@ -840,7 +826,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1423",
+    "id": "1427",
     "name": "Statue of General Louis Charles Antoine Desaix",
     "year": "1856",
     "category": "Monument",
@@ -854,7 +840,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1424",
+    "id": "1428",
     "name": "Statue of General Joseph-Marie Dessaix",
     "date": "1910-09-06",
     "category": "Monument",
@@ -868,7 +854,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1425",
+    "id": "1429",
     "name": "Statue of Marshal Jean-Baptiste Drouet d'Erlon",
     "date": "1849-10-28",
     "category": "Monument",
@@ -882,7 +868,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1426",
+    "id": "1430",
     "name": "Statue of General Antoine Drouot",
     "date": "1855-06-17",
     "category": "Monument",
@@ -896,7 +882,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1427",
+    "id": "1431",
     "name": "Statue of General Antoine Drouot",
     "year": "1921",
     "category": "Monument",
@@ -910,7 +896,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1428",
+    "id": "1432",
     "name": "Statue of General Pierre Louis Dupas",
     "date": "1901-09-01",
     "category": "Monument",
@@ -924,7 +910,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1429",
+    "id": "1433",
     "name": "Statue of General Géraud Christophe Michel Duroc",
     "year": "1921",
     "category": "Monument",
@@ -938,7 +924,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1430",
+    "id": "1434",
     "name": "Statue of General Jean-Baptiste Éblé",
     "year": "1926",
     "category": "Monument",
@@ -952,7 +938,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1431",
+    "id": "1435",
     "name": "Bust of General Jean-Baptiste Éblé",
     "date": "1930-04-21",
     "category": "Monument",
@@ -966,7 +952,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1432",
+    "id": "1436",
     "name": "Statue of Juan Martín Díez (El Empecinado)",
     "date": "2003-08-31",
     "category": "Monument",
@@ -980,7 +966,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1433",
+    "id": "1437",
     "name": "Statue of Juan Martín Díez (El Empecinado)",
     "date": "2008-08-28",
     "category": "Monument",
@@ -994,7 +980,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1434",
+    "id": "1438",
     "name": "Statue of Cardinal Joseph Fesch",
     "date": "1856-08-15",
     "category": "Monument",
@@ -1008,7 +994,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1435",
+    "id": "1439",
     "name": "Bust of Cardinal Joseph Fesch",
     "year": "1808",
     "category": "Monument",
@@ -1022,7 +1008,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1436",
+    "id": "1440",
     "name": "Bust of Louis Joseph Gay-Lussac",
     "year": "1896",
     "category": "Monument",
@@ -1036,7 +1022,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1437",
+    "id": "1441",
     "name": "Statue of Marshal Étienne Maurice Gérard",
     "date": "1959-06-25",
     "category": "Monument",
@@ -1050,7 +1036,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1438",
+    "id": "1442",
     "name": "Statue of Field Marshal August Neidhardt von Gneisenau",
     "year": "1855",
     "category": "Monument",
@@ -1064,7 +1050,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1439",
+    "id": "1443",
     "name": "Statue of Francisco de Goya",
     "date": "1960-10-08",
     "category": "Monument",
@@ -1078,7 +1064,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1440",
+    "id": "1444",
     "name": "Statue of Antoine-Jean Gros",
     "year": "1882",
     "category": "Monument",
@@ -1092,7 +1078,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1441",
+    "id": "1445",
     "name": "Statue of Marshal Jean-Baptiste Jourdan",
     "date": "1860-09-30",
     "category": "Monument",
@@ -1106,7 +1092,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1442",
+    "id": "1446",
     "name": "Statue of Marshal Jean-Baptiste Jourdan",
     "year": "1921",
     "category": "Monument",
@@ -1120,7 +1106,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1443",
+    "id": "1447",
     "name": "Statue of General Jean-Andoche Junot",
     "year": "1916",
     "category": "Monument",
@@ -1134,7 +1120,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1444",
+    "id": "1448",
     "name": "Statue of Marshal François Christophe Kellermann",
     "year": "1912",
     "category": "Monument",
@@ -1148,7 +1134,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1445",
+    "id": "1449",
     "name": "Statue of Marshal François Christophe Kellermann",
     "date": "1935-12-01",
     "category": "Monument",
@@ -1162,7 +1148,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1446",
+    "id": "1450",
     "name": "Statue of General Jean-Baptiste Kléber",
     "year": "1855",
     "category": "Monument",
@@ -1176,7 +1162,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1447",
+    "id": "1451",
     "name": "Statue of General Jean-Baptiste Kléber",
     "date": "1840-06-14",
     "category": "Monument",
@@ -1190,7 +1176,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1448",
+    "id": "1452",
     "name": "Statue of Field Marshal Mikhail Kutuzov",
     "year": "1995",
     "category": "Monument",
@@ -1204,7 +1190,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1449",
+    "id": "1453",
     "name": "Statue of Field Marshal Mikhail Kutuzov",
     "date": "2005-12-04",
     "category": "Monument",
@@ -1218,7 +1204,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1450",
+    "id": "1454",
     "name": "Bust of Field Marshal Mikhail Kutuzov",
     "year": "1953",
     "category": "Monument",
@@ -1232,7 +1218,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1451",
+    "id": "1455",
     "name": "Statue of Marshal Jean Lannes",
     "date": "1834-05-25",
     "category": "Monument",
@@ -1246,7 +1232,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1452",
+    "id": "1456",
     "name": "Statue of Marshal Jean Lannes",
     "year": "1857",
     "category": "Monument",
@@ -1260,7 +1246,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1453",
+    "id": "1457",
     "name": "Statue of Pierre-Simon Laplace",
     "date": "1932-07-03",
     "category": "Monument",
@@ -1274,7 +1260,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1454",
+    "id": "1458",
     "name": "Equestrian Statue of General Jean Ambroise Baston de Lariboisière",
     "date": "1999-11-27",
     "category": "Monument",
@@ -1288,7 +1274,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1455",
+    "id": "1459",
     "name": "Statue of General Jean Ambroise Baston de Lariboisière",
     "year": "1921",
     "category": "Monument",
@@ -1302,7 +1288,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1456",
+    "id": "1460",
     "name": "Equestrian Statue of General Antoine Charles Louis de Lasalle",
     "date": "1893-10-29",
     "category": "Monument",
@@ -1316,7 +1302,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1457",
+    "id": "1461",
     "name": "Statue of General Antoine Charles Louis de Lasalle",
     "year": "1917",
     "category": "Monument",
@@ -1330,7 +1316,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1458",
+    "id": "1462",
     "name": "Statue of General Charles Leclerc",
     "date": "1869-10-10",
     "category": "Monument",
@@ -1344,7 +1330,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1459",
+    "id": "1463",
     "name": "Statue of Marshal François Joseph Lefebvre",
     "year": "1917",
     "category": "Monument",
@@ -1358,7 +1344,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1460",
+    "id": "1464",
     "name": "Bust of Marshal François Joseph Lefebvre",
     "year": "1922",
     "category": "Monument",
@@ -1372,7 +1358,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1461",
+    "id": "1465",
     "name": "Bust of King Louis XVIII",
     "date": "1845-11-18",
     "category": "Monument",
@@ -1386,7 +1372,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1462",
+    "id": "1466",
     "name": "Bust of King Louis XVIII",
     "year": "1814",
     "category": "Monument",
@@ -1400,7 +1386,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1463",
+    "id": "1467",
     "name": "Statue of Marshal Étienne Macdonald",
     "year": "1921",
     "category": "Monument",
@@ -1414,7 +1400,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1464",
+    "id": "1468",
     "name": "Statue of General Marcellin Marbot",
     "date": "1895-10-27",
     "category": "Monument",
@@ -1428,7 +1414,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1465",
+    "id": "1469",
     "name": "Statue of Marshal André Masséna",
     "date": "1869-08-15",
     "category": "Monument",
@@ -1442,7 +1428,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1466",
+    "id": "1470",
     "name": "Statue of Marshal André Masséna",
     "year": "1865",
     "category": "Monument",
@@ -1456,7 +1442,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1467",
+    "id": "1471",
     "name": "Statue of Marshal Bon-Adrien Jeannot de Moncey",
     "date": "2024-06-08",
     "category": "Monument",
@@ -1470,7 +1456,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1468",
+    "id": "1472",
     "name": "Statue of Marshal Bon-Adrien Jeannot de Moncey",
     "year": "1918",
     "category": "Monument",
@@ -1484,7 +1470,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1469",
+    "id": "1473",
     "name": "Statue of Gaspard Monge",
     "date": "1849-09-02",
     "category": "Monument",
@@ -1498,7 +1484,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1470",
+    "id": "1474",
     "name": "Statue of Lieutenant-General Sir John Moore",
     "year": "1819",
     "category": "Monument",
@@ -1512,7 +1498,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1471",
+    "id": "1475",
     "name": "Statue of Marshal Georges Mouton, Count of Lobau",
     "date": "1859-06-25",
     "category": "Monument",
@@ -1526,7 +1512,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1472",
+    "id": "1476",
     "name": "Statue of Joachim Murat",
     "year": "1844",
     "category": "Monument",
@@ -1540,7 +1526,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1473",
+    "id": "1477",
     "name": "Statue of Joachim Murat",
     "year": "1880",
     "category": "Monument",
@@ -1554,7 +1540,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1474",
+    "id": "1478",
     "name": "Statue of Joachim Murat",
     "year": "1915",
     "category": "Monument",
@@ -1568,7 +1554,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1475",
+    "id": "1479",
     "name": "Bust of Napoleon II",
     "date": "1936-02-02",
     "category": "Monument",
@@ -1582,7 +1568,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1476",
+    "id": "1480",
     "name": "Statue of Vice-Admiral Horatio Nelson",
     "year": "1843",
     "category": "Monument",
@@ -1596,7 +1582,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1477",
+    "id": "1481",
     "name": "Statue of Marshal Michel Ney",
     "date": "1860-08-15",
     "category": "Monument",
@@ -1610,7 +1596,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1478",
+    "id": "1482",
     "name": "Statue of Marshal Michel Ney",
     "year": "1869",
     "category": "Monument",
@@ -1624,7 +1610,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1479",
+    "id": "1483",
     "name": "Statue of Marshal Michel Ney",
     "date": "1853-12-07",
     "category": "Monument",
@@ -1638,7 +1624,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1480",
+    "id": "1484",
     "name": "Statue of Marshal Michel Ney",
     "year": "1946",
     "category": "Monument",
@@ -1652,7 +1638,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1481",
+    "id": "1485",
     "name": "Statue of Marshal Nicolas Charles Oudinot",
     "date": "1850-09-29",
     "category": "Monument",
@@ -1666,7 +1652,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1482",
+    "id": "1486",
     "name": "Statue of Marshal Nicolas Charles Oudinot",
     "year": "1927",
     "category": "Monument",
@@ -1680,7 +1666,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1483",
+    "id": "1487",
     "name": "Equestrian Statue of General José de Palafox",
     "date": "2000-12-22",
     "category": "Monument",
@@ -1694,7 +1680,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1484",
+    "id": "1488",
     "name": "Statue of Pasquale Paoli",
     "date": "1854-06-11",
     "category": "Monument",
@@ -1708,7 +1694,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1485",
+    "id": "1489",
     "name": "Bust of Pasquale Paoli",
     "year": "1807",
     "category": "Monument",
@@ -1722,7 +1708,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1486",
+    "id": "1490",
     "name": "Statue of Pasquale Paoli",
     "year": "1953",
     "category": "Monument",
@@ -1736,7 +1722,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1487",
+    "id": "1491",
     "name": "Bust of General Louis Pelletier",
     "year": "1886",
     "category": "Monument",
@@ -1750,7 +1736,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1488",
+    "id": "1492",
     "name": "Statue of Marshal Prince Józef Poniatowski",
     "year": "1925",
     "category": "Monument",
@@ -1764,7 +1750,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1489",
+    "id": "1493",
     "name": "Equestrian Statue of Marshal Prince Józef Poniatowski",
     "year": "1832",
     "category": "Monument",
@@ -1778,7 +1764,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1490",
+    "id": "1494",
     "name": "Statue of Jean-Étienne-Marie Portalis",
     "year": "1847",
     "category": "Monument",
@@ -1792,7 +1778,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1491",
+    "id": "1495",
     "name": "Statue of General Antoine Guillaume Rampon",
     "year": "1854",
     "category": "Monument",
@@ -1806,7 +1792,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1492",
+    "id": "1496",
     "name": "Equestrian Statue of General Antoine Guillaume Rampon",
     "year": "1967",
     "category": "Monument",
@@ -1820,7 +1806,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1493",
+    "id": "1497",
     "name": "Statue of General Jean Rapp",
     "date": "1856-08-31",
     "category": "Monument",
@@ -1834,7 +1820,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1494",
+    "id": "1498",
     "name": "Statue of General Teodoro Reding",
     "date": "2008-07-19",
     "category": "Monument",
@@ -1848,7 +1834,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1495",
+    "id": "1499",
     "name": "Equestrian Statue of Field Marshal Prince Karl Philipp zu Schwarzenberg",
     "year": "1867",
     "category": "Monument",
@@ -1862,7 +1848,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1496",
+    "id": "1500",
     "name": "Statue of Marshal Jean-de-Dieu Soult",
     "year": "1855",
     "category": "Monument",
@@ -1876,7 +1862,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1497",
+    "id": "1501",
     "name": "Statue of Robert Surcouf",
     "date": "1903-07-05",
     "category": "Monument",
@@ -1890,7 +1876,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1498",
+    "id": "1502",
     "name": "Bust of Charles Maurice de Talleyrand-Périgord",
     "year": "1839",
     "category": "Monument",
@@ -1904,7 +1890,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1499",
+    "id": "1503",
     "name": "Statue of François-Joseph Talma",
     "year": "1882",
     "category": "Monument",
@@ -1918,7 +1904,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1500",
+    "id": "1504",
     "name": "Statue of Marshal Sylvain Charles Valée",
     "date": "1866-10-28",
     "category": "Monument",
@@ -1932,7 +1918,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1501",
+    "id": "1505",
     "name": "Bust of Marshal Claude-Victor Perrin (Victor)",
     "date": "1846-09-27",
     "category": "Monument",
@@ -1946,7 +1932,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1502",
+    "id": "1506",
     "name": "Statue of Vice-Admiral Louis Thomas Villaret de Joyeuse",
     "year": "1916",
     "category": "Monument",
@@ -1960,7 +1946,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1503",
+    "id": "1507",
     "name": "Statue of Alessandro Volta",
     "year": "1838",
     "category": "Monument",
@@ -1974,7 +1960,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1504",
+    "id": "1508",
     "name": "Equestrian Statue of Arthur Wellesley, Duke of Wellington",
     "date": "1852-06-18",
     "category": "Monument",
@@ -1988,7 +1974,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1505",
+    "id": "1509",
     "name": "Equestrian Statue of Arthur Wellesley, Duke of Wellington",
     "year": "1844",
     "category": "Monument",
@@ -2002,7 +1988,7 @@
     "createDate": "2026-12-07"
   },
   {
-    "id": "1506",
+    "id": "1510",
     "name": "Statue of Field Marshal Ludwig Yorck von Wartenburg",
     "year": "1855",
     "category": "Monument",
