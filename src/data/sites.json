@@ -7993,6 +7993,23 @@
       "Alexander Ostermann-Tolstoy",
       "Karl La Roche-Aymon",
       "Anton von L'Estocq"
+    ],
+    "maps": [
+      {
+        "id": "czarnovo-terrain",
+        "name": "Terrain",
+        "url": "Czarnowo_terrain.svg",
+        "bounds": [
+          [
+            52.402868,
+            20.658337
+          ],
+          [
+            52.503267,
+            20.796594
+          ]
+        ]
+      }
     ]
   },
   {
