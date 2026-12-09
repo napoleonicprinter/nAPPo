@@ -7996,21 +7996,6 @@
     ],
     "maps": [
       {
-        "id": "czarnovo-terrain",
-        "name": "Terrain",
-        "url": "Czarnowo_terrain.svg",
-        "bounds": [
-          [
-            52.402868,
-            20.658337
-          ],
-          [
-            52.503267,
-            20.796594
-          ]
-        ]
-      },
-      {
         "id": "czarnovo-1",
         "name": "Phase 1",
         "url": "Czarnowo_1.svg",
