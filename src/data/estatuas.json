@@ -1,19 +1,5 @@
 [
   {
-    "id": "1371",
-    "name": "Statue of Napoleon Bonaparte",
-    "date": "2022-12-02",
-    "category": "Monument",
-    "significance": 2,
-    "location": "Maisons-Laffitte",
-    "country": "France",
-    "description": "Located at Place Napoléon, Maisons-Laffitte, this monument honors Napoleon Bonaparte with a painted terracotta statue of the Emperor, by unknown author, earlier than 1863, the year it was erected. Vandalized, broken and lost in 1973, it was found in 2019, restored by Claire Dard-Ternisien and finally inaugurated in its original location on December 2, 2022.",
-    "latitude": 48.96027,
-    "longitude": 2.15455,
-    "image": ".webp",
-    "createDate": "2026-12-07"
-  },
-  {
     "id": "1372",
     "name": "Equestrian Statue of Napoleon Bonaparte",
     "date": "1867-08-18",
