@@ -7994,7 +7994,7 @@
       "Karl La Roche-Aymon",
       "Anton von L'Estocq"
     ],
-    "maps_off": [
+    "maps": [
       {
         "id": "czarnovo-terrain",
         "name": "Terrain",
