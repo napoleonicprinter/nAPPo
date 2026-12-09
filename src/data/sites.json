@@ -25976,5 +25976,47 @@
     "longitude": 4.56246,
     "image": "Blucher_presbitery.webp",
     "createDate": "2026-12-07"
+  },
+  {
+    "id": "1373",
+    "name": "Equestrian Statue of Napoleon Bonaparte",
+    "date": "1858-08-08",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Cherbourg-en-Cotentin",
+    "country": "France",
+    "description": "Located at Place Napoléon, Cherbourg-en-Cotentin, this monument honors Napoleon Bonaparte with a bronze equestrian statue of Napoleon by Armand Le Véel, inaugurated on August 8, 1858.",
+    "latitude": 49.64307,
+    "longitude": -1.62414,
+    "image": "Cherbourg_statue.webp",
+    "createDate": "2026-12-09"
+  },
+  {
+    "id": "1374",
+    "name": "Statue of Napoleon",
+    "year": "2002",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Genappe",
+    "country": "Belgium",
+    "description": "Located at Ferme du Caillou, Chaussée de Bruxelles, Genappe, this monument honors Napoleon Bonaparte with a bronze statue by Luigi di Quintana Bellini Trinchi, erected in 2002.",
+    "latitude": 50.64591,
+    "longitude": 4.42117,
+    "image": "Genappe_statue.webp",
+    "createDate": "2026-12-07"
+  },
+  {
+    "id": "1375",
+    "name": "Equestrian Statue of Napoleon Bonaparte",
+    "date": "1868-08-17",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Laffrey",
+    "country": "France",
+    "description": "Located at Prairie de la Rencontre (\"Meadow of the Meeting\"), Laffrey, this monument honors Napoleon Bonaparte with a bronze equestrian statue by Emmanuel Frémiet, inaugurated on August 17, 1868 on the Place de la Constitution [nowadays Place de Verdun] in downtown Grenoble. Mutilated during the fall of the Second Empire, it was restored in Paris and then installed in 1929 in its current location on the edge of the Route Napoleon.",
+    "latitude": 45.01837,
+    "longitude": 5.77612,
+    "image": "Laffrey_statue.webp",
+    "createDate": "2026-12-07"
   }
 ]
