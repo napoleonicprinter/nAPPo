@@ -25919,6 +25919,16 @@
     "latitude": 50.248452,
     "longitude": 4.601125,
     "image": "Treason_tree.webp",
+    "relatedSites": [
+      {
+        "id": "1369",
+        "title": "1-Count Bourmont HQ"
+      },
+      {
+        "id": "1370",
+        "title": "2-Prussian command post"
+      }
+    ],
     "createDate": "2026-12-07"
   },
   {
@@ -25933,6 +25943,12 @@
     "latitude": 50.249732,
     "longitude": 4.604880,
     "image": "Bourmont_HQ.webp",
+    "relatedSites": [
+      {
+        "id": "1368",
+        "title": "Treason Tree"
+      }
+    ],
     "createDate": "2026-12-07"
   },
   {
@@ -25947,6 +25963,16 @@
     "latitude": 50.396137,
     "longitude": 4.68849,
     "image": "Schutter_HQ.webp",
+    "relatedSites": [
+      {
+        "id": "1368",
+        "title": "1-Treason Tree"
+      },
+      {
+        "id": "1371",
+        "title": "2-Blücher HQ"
+      }
+    ],
     "createDate": "2026-12-07"
   },
   {
@@ -25961,6 +25987,12 @@
     "latitude": 50.522669,
     "longitude": 4.599713,
     "image": "Blucher_presbitery.webp",
+    "relatedSites": [
+      {
+        "id": "1370",
+        "title": "Prussian command post"
+      }
+    ],
     "createDate": "2026-12-07"
   },
   {
@@ -26013,7 +26045,7 @@
     "significance": 2,
     "location": "Laffrey",
     "country": "France",
-    "description": "Located at Prairie de la Rencontre (\"Meadow of the Meeting\"), Laffrey, this monument honors Napoleon Bonaparte with a bronze equestrian statue by Emmanuel Frémiet, inaugurated on August 17, 1868 on the Place de la Constitution [nowadays Place de Verdun] in downtown Grenoble. Mutilated during the fall of the Second Empire, it was restored in Paris and then installed in 1929 in its current location on the edge of the Route Napoleon.",
+    "description": "Located at Prairie de la Rencontre ('Meadow of the Meeting'), Laffrey, this monument honors Napoleon Bonaparte with a bronze equestrian statue by Emmanuel Frémiet, inaugurated on August 17, 1868 on the Place de la Constitution [nowadays Place de Verdun] in downtown Grenoble. Mutilated during the fall of the Second Empire, it was restored in Paris and then installed in 1929 in its current location on the edge of the Route Napoleon.",
     "latitude": 45.01837,
     "longitude": 5.77612,
     "image": "Laffrey_statue.webp",
@@ -26027,10 +26059,50 @@
     "significance": 2,
     "location": "Maisons-Laffitte",
     "country": "France",
-    "description": "Located at Place Napoléon, Maisons-Laffitte, this monument honors Napoleon Bonaparte with a painted terracotta statue of the Emperor, by unknown author, earlier than 1863, the year it was erected. Vandalized, broken and lost in 1973, it was found in 2019, restored by Claire Dard-Ternisien and finally inaugurated in its original location on December 2, 2022.",
+    "description": "Located at Place Napoléon, Maisons-Laffitte, this monument honors Napoleon Bonaparte with a painted terracotta statue of the Emperor, an exact replica of the one places at Les Invalides in Paris by unknown author, earlier than 1863, the year it was erected. Vandalized, broken and lost in 1973, it was found in 2019, restored by Claire Dard-Ternisien and finally inaugurated in its original location on December 2, 2022.",
     "latitude": 48.96027,
     "longitude": 2.15455,
     "image": "Statue_Laffitte.webp",
+    "relatedSites": [
+      {
+        "id": "1378",
+        "title": "Statue at Les Invalides"
+      }
+    ],
+    "createDate": "2026-12-10"
+  },
+  {
+    "id": "1377",
+    "name": "Equestrian Statue of Napoleon",
+    "date": "1867-08-18",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Montereau-Fault-Yonne",
+    "country": "France",
+    "description": "Located at Place de la Légion-d'Honneur, Montereau-Fault-Yonne, this monument honors Napoleon Bonaparte with a bronze equestrian statue of the Emperor by Charles-Pierre-Victor Pajol (eldest son of General Claude-Pierre Pajol who led a decisive charge in the Battle of Montereau), inaugurated on August 18, 1867.",
+    "latitude": 48.38836,
+    "longitude": 2.95951,
+    "image": "Statue_Yonne.webp",
+    "createDate": "2026-12-10"
+  },
+  {
+    "id": "1378",
+    "name": "Statue of Napoleon Bonaparte",
+    "date": "1833-07-28",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Paris",
+    "country": "France",
+    "description": "Located at Courtyard of Honor of the Hôtel des Invalides, Paris, this monument honors Napoleon Bonaparte with a bronze statue by Charles Émile Seurre, inaugurated on July 28, 1833, at the top of the Vendôme Column. Moved in 1863 to the Courbevoie roundabout, then overturned and submerged in the Seine near the Neuilly bridge in September 1870, it was finally installed on March 11, 1911 in its current location. Additionally, a terracotta replica—authorized by Napoleon III and financed by banker Édouard Naud—was erected in 1863–1864 at Place Napoléon in the park of Maisons-Laffitte.",
+    "latitude": 48.85606,
+    "longitude": 2.31265,
+    "image": "Invalides_statue.webp",
+    "relatedSites": [
+      {
+        "id": "1376",
+        "title": "Statue at Maisons-Laffitte"
+      }
+    ],
     "createDate": "2026-12-10"
   }
 ]

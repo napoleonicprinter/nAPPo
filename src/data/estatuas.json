@@ -1,33 +1,5 @@
 [
   {
-    "id": "1372",
-    "name": "Equestrian Statue of Napoleon Bonaparte",
-    "date": "1867-08-18",
-    "category": "Monument",
-    "significance": 2,
-    "location": "Montereau-Fault-Yonne",
-    "country": "France",
-    "description": "Located at Place de la Légion-d'Honneur, Montereau-Fault-Yonne, this monument honors Napoleon Bonaparte with a bronze equestrian statue of the Emperor by Charles-Pierre-Victor Pajol (eldest son of General Claude-Pierre Pajol who led a decisive charge in the Battle of Montereau), inaugurated on August 18, 1867.",
-    "latitude": 48.38836,
-    "longitude": 2.95951,
-    "image": ".webp",
-    "createDate": "2026-12-07"
-  },
-  {
-    "id": "1373",
-    "name": "Statue of Napoleon Bonaparte",
-    "date": "1833-07-28",
-    "category": "Monument",
-    "significance": 2,
-    "location": "Paris",
-    "country": "France",
-    "description": "Located at Courtyard of Honor of the Hôtel des Invalides, Paris (7th arrondissement), this monument honors Napoleon Bonaparte with a bronze statue by Charles Émile Seurre, inaugurated on July 28, 1833, at the top of the Vendôme Column. Moved in 1863 to the Courbevoie roundabout, then overturned and submerged in the Seine near the Neuilly bridge in September 1870, it was finally installed on March 11, 1911 in its current location.",
-    "latitude": 48.85606,
-    "longitude": 2.31265,
-    "image": ".webp",
-    "createDate": "2026-12-07"
-  },
-  {
     "id": "1374",
     "name": "Statue of Napoleon Bonaparte",
     "date": "1863-11-04",
