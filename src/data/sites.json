@@ -26104,5 +26104,34 @@
       }
     ],
     "createDate": "2026-12-10"
+  },
+  {
+    "id": "1379",
+    "name": "Statue of Napoleon Bonaparte",
+    "date": "1863-11-04",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Paris",
+    "country": "France",
+    "description": "Located at Place Vendôme, this monument honors Napoleon Bonaparte with a bronze statue by Auguste Dumont, inaugurated on November 4, 1863 at the top of the Vendôme Column, then again on December 28, 1875 after the reconstruction of the column.",
+    "latitude": 48.86748,
+    "longitude": 2.32944,
+    "image": "Napoleon_Vendomme.webp",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Place_Vend%C3%B4me#The_Vend%C3%B4me_Column",
+    "createDate": "2026-12-10"
+  },
+  {
+    "id": "1380",
+    "name": "Equestrian Statue of Napoleon Bonaparte",
+    "date": "1865-08-15",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Rouen",
+    "country": "France",
+    "description": "Located at Place du Général de Gaulle, Rouen, this monument honors Napoleon Bonaparte with a bronze equestrian statue of Napoleon by Vital Gabriel Dubray, inaugurated on August 15, 1865, birthday of Napoleon I.",
+    "latitude": 49.44344,
+    "longitude": 1.09892,
+    "image": "Napoleon_Rouen.webp",
+    "createDate": "2026-12-07"
   }
 ]
