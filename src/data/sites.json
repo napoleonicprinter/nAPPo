@@ -9834,7 +9834,7 @@
   {
     "id": "445",
     "name": "Napoleon Monument",
-    "category": "Landmark",
+    "category": "Monument",
     "significance": 1,
     "location": "Warsaw",
     "country": "Poland",
@@ -25517,7 +25517,7 @@
   {
     "id": "1342",
     "name": "Budapest's only statue of Napoleon I",
-    "category": "Landmark",
+    "category": "Monument",
     "year": "1906",
     "significance": 2,
     "location": "Budapest",
@@ -26133,5 +26133,47 @@
     "longitude": 1.09892,
     "image": "Napoleon_Rouen.webp",
     "createDate": "2026-12-07"
+  },
+  {
+    "id": "1381",
+    "name": "Statue of Napoleon Bonaparte",
+    "year": "1847",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Spinetta Marengo",
+    "country": "Italy",
+    "description": "Located at Villa Delavo, Via Genova, Spinetta Marengo, this monument honors Napoleon Bonaparte with a statue of the First Consul in pink granite from the Alps by Benito Cacciatori, inaugurated in 1847.",
+    "latitude": 44.89462,
+    "longitude": 8.66968,
+    "image": "Napoleon_Marengo.webp",
+    "createDate": "2026-12-10"
+  },
+  {
+    "id": "1382",
+    "name": "Bust of Napoleon Bonaparte",
+    "year": "1951",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Thionville",
+    "country": "France",
+    "description": "Located at Parc Napoléon, Thionville, this monument honors Napoleon Bonaparte with a Carrara marble bust of the Second Empire school, erected in 1951, removed in 1992 for restoration, and reinstalled in 2016.",
+    "latitude": 49.35977,
+    "longitude": 6.17245,
+    "image": "Napoleon_bust.webp",
+    "createDate": "2026-12-10"
+  },
+  {
+    "id": "1383",
+    "name": "Statue of Napoleon Bonaparte",
+    "date": "2010-09-11",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Valence",
+    "country": "France",
+    "description": "Located at 1010 Boulevard Bancel, Valence, this monument honors Napoleon Bonaparte with a bronze statue of the young Bonaparte, work of Jean-Paul Ravit, inaugurated on September 11, 2010.",
+    "latitude": 44.93068,
+    "longitude": 4.89146,
+    "image": "Napoleon_valence.webp",
+    "createDate": "2026-12-10"
   }
 ]
