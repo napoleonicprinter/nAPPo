@@ -26303,5 +26303,20 @@
     "longitude": 37.524260,
     "image": "Kutuzov_equestrian.webp",
     "createDate": "2026-12-12"
+  },
+  {
+    "id": "1392",
+    "name": "Borodino Panorama Museum",
+    "date": "1912-09-11",
+    "category": "Museum",
+    "significance": 3,
+    "location": "Moscow",
+    "country": "Russia",
+    "description": "The Borodino Panorama Museum is dedicated to the Patriotic War of 1812 and centers around Franz Roubaud’s monumental 360-degree painting of the Battle of Borodino. Originally inaugurated on September 11, 1912, to mark the battle's centenary, the permanent museum building on Kutuzovsky Prospekt was later inaugurated on October 18, 1962, for the 150th anniversary.",
+    "site_link": "https://1812panorama.ru/",
+    "latitude": 55.738708,
+    "longitude": 37.5231,
+    "image": "Borodino_Panorama.webp",
+    "createDate": "2026-12-12"
   }
 ]
