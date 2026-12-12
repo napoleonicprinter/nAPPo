@@ -11469,7 +11469,7 @@
   },
   {
     "id": "549",
-    "name": "Equestrian statue of Napoleon",
+    "name": "Equestrian statue of Napoleon ",
     "category": "Monument",
     "significance": 2,
     "location": "Rouen, Normandy",
@@ -25596,7 +25596,7 @@
   },
   {
     "id": "1347",
-    "name": "Column Napoleon",
+    "name": "Column Napoleon ",
     "category": "Monument",
     "year": "1815",
     "significance": 2,
@@ -26025,7 +26025,7 @@
   },
   {
     "id": "1374",
-    "name": "Statue of Napoleon",
+    "name": "Statue of Napoleon ",
     "year": "2002",
     "category": "Monument",
     "significance": 2,
@@ -26073,7 +26073,7 @@
   },
   {
     "id": "1377",
-    "name": "Equestrian Statue of Napoleon",
+    "name": "Equestrian Statue of Napoleon ",
     "date": "1867-08-18",
     "category": "Monument",
     "significance": 2,
@@ -26175,5 +26175,133 @@
     "longitude": 4.89146,
     "image": "Napoleon_valence.webp",
     "createDate": "2026-12-10"
+  },
+  {
+    "id": "1384",
+    "name": "Statue of Napoleon as Mars",
+    "year": "1811",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Milano",
+    "country": "Italy",
+    "description": "Napoleon as Mars the Peacemaker is a monumental bronze sculpture designed by the Italian Neoclassical artist Antonio Canova. Cast in 1811 by Francesco and Luigi Righetti after Canova's 1806 marble original, the statue was officially placed in the courtyard in 1859. The colossal heroic nude depicts the French Emperor as the Roman god of war, holding a staff and a globe topped by a winged Victory to symbolize peace achieved through military triumph.",
+    "latitude": 45.471967,
+    "longitude": 9.188126,
+    "image": "Napoleon_marte.webp",
+    "createDate": "2026-12-10"
+  },
+  {
+    "id": "1385",
+    "name": "Statue of Jean-Thomas Arrighi de Casanova",
+    "date": "1868-05-17",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Corte",
+    "country": "France",
+    "description": "Located at Place du Duc de Padoue, Corte [Corti], this monument honors Jean-Thomas Arrighi de Casanova with a bronze statue by Auguste Bartholdi, inaugurated on May 17, 1868.",
+    "latitude": 42.30828,
+    "longitude": 9.15056,
+    "image": "Arrighi_statue.webp",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Jean-Toussaint_Arrighi_de_Casanova",
+    "createDate": "2026-12-12"
+  },
+  {
+    "id": "1386",
+    "name": "Jean-Thomas Arrighi de Casanova's grave",
+    "category": "Grave site",
+    "date": "1853-03-22",
+    "significance": 2,
+    "location": "Saint-Louis des Invalides Cathedral, Paris",
+    "country": "France",
+    "description": "Following his death in Paris on March 22, 1853, General Jean-Thomas Arrighi de Casanova, Duke of Padua, was laid to rest at Les Invalides. Appointed Governor of the institution in late 1852, he was interred in the Caveau des Gouverneurs (Governors' Crypt), the underground gallery located beneath the Cathédrale Saint-Louis-des-Invalides. There, the distinguished Napoleonic cavalry commander and cousin of Emperor Napoleon I rests alongside other prominent military leaders who oversaw the historic complex.",
+    "latitude": 48.855363,
+    "longitude": 2.312584,
+    "image": "Arrighi_cripta.webp",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Jean-Toussaint_Arrighi_de_Casanova",
+    "flower_link": "https://es.findagrave.com/memorial/22061/jean_toussaint_arrighi-de_casanova/flower",
+    "relatedSites": [
+      {
+        "id": "1387",
+        "title": "Birthplace"
+      }
+    ],
+    "createDate": "2026-12-12"
+  },
+  {
+    "id": "1387",
+    "name": "Jean-Thomas Arrighi de Casanova's birthplace",
+    "date": "1778-03-08",
+    "category": "Birthplace",
+    "significance": 2,
+    "location": "Corte",
+    "country": "France",
+    "description": "Jean-Thomas Arrighi de Casanova was born on March 8, 1778, in Corte, a historic town in the mountainous heart of Corsica. Born into an influential local family, he was closely related to Napoleon Bonaparte through his mother, a cousin of Letizia Ramolino. Although he left the island as a child for military school on the French mainland, his hometown of Corte still honors its native son with a prominent bronze statue. (Photo by robinvanmourik)",
+    "latitude": 42.305250,
+    "longitude": 9.149354,
+    "image": "Arrighi_house.webp",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Jean-Toussaint_Arrighi_de_Casanova",
+    "relatedSites": [
+      {
+        "id": "1386",
+        "title": "Grave at Les Invalides- Paris"
+      }
+    ],
+    "createDate": "2026-12-12"
+  },
+  {
+    "id": "1388",
+    "name": "Equestrian Statue of Archduke Charles of Austria",
+    "year": "1860",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Vienna",
+    "country": "Austria",
+    "description": "Located at Heldenplatz, Vienna [Wien], this monument honors Archduke Charles of Austria with a bronze equestrian statue by Anton Dominik Fernkorn, erected in 1860.",
+    "latitude": 48.2067,
+    "longitude": 16.36322,
+    "image": "Arch_Charles_statue.webp",
+    "createDate": "2026-12-12"
+  },
+  {
+    "id": "1389",
+    "name": "Bust of Prince Pyotr Bagration",
+    "date": "1954-05-09",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Bagrationovsk",
+    "country": "Russia",
+    "description": "Located on Ulitsa Bagrationa in Bagrationovsk, this monument honors Prince Pyotr Bagration with a bust sculpted by O. N. Avramchenko and unveiled on May 9, 1954, in the former town of Preußisch Eylau.",
+    "latitude": 54.38648,
+    "longitude": 20.64019,
+    "image": "Bagration_bust.webp",
+    "createDate": "2026-12-12"
+  },
+  {
+    "id": "1390",
+    "name": "Equestrian Statue of Pyotr Bagration",
+    "date": "1999-09-05",
+    "category": "Monument",
+    "significance": 3,
+    "location": "Moscow",
+    "country": "Russia",
+    "description": "Unveiled on September 5, 1999, the bronze equestrian statue of General Pyotr Bagration was created by the prominent Georgian sculptor Merab Merabishvili. The monument captures the legendary Napoleonic Wars commander—known as the 'Lion of the Russian Army' holding back a spirited stallion while raising a blade in his right hand to lead his regiments into battle. The sculpture vividly portrays Bagration's impetuous spirit as he appeared on the fatal day of the Battle of Borodino.",
+    "latitude": 55.745281,
+    "longitude": 37.547609,
+    "image": "Bagration_equestrian.webp",
+    "createDate": "2026-12-12"
+  },
+  {
+    "id": "1391",
+    "name": "Equestrian Statue of Kutuzov",
+    "date": "1973-07-16",
+    "category": "Monument",
+    "significance": 3,
+    "location": "Moscow",
+    "country": "Russia",
+    "description": "Unveiled on July 16, 1973, outside Moscow's Battle of Borodino Panorama Museum, the bronze equestrian statue of Field Marshal Mikhail Kutuzov was created by Soviet sculptor Nikolay Tomsky. The monument depicts the celebrated commander on horseback holding a spyglass, set atop a granite pedestal adorned with 26 high-relief figures of generals and soldiers from the Patriotic War of 1812.",
+    "latitude": 55.738564,
+    "longitude": 37.524260,
+    "image": "Kutuzov_equestrian.webp",
+    "createDate": "2026-12-12"
   }
 ]

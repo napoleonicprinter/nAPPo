@@ -1,18 +1,5 @@
 [
 },
-{
-"id": "1381",
-"name": "Statue of Jean-Thomas Arrighi de Casanova",
-"date": "1868-05-17",
-"category": "Monument",
-"significance": 2,
-"location": "Corte",
-"country": "France",
-"description": "Located at Place du Duc de Padoue, Corte [Corti], this monument honors Jean-Thomas Arrighi de Casanova with a bronze statue by Auguste Bartholdi, inaugurated on May 17, 1868.",
-"latitude": 42.30828,
-"longitude": 9.15056,
-"image": ".webp",
-"createDate": "2026-12-07"
 },
 {
 "id": "1382",
@@ -29,20 +16,6 @@
 "createDate": "2026-12-07"
 },
 {
-"id": "1383",
-"name": "Equestrian Statue of Archduke Charles of Austria",
-"year": "1860",
-"category": "Monument",
-"significance": 2,
-"location": "Vienna",
-"country": "Austria",
-"description": "Located at Heldenplatz, Vienna [Wien], this monument honors Archduke Charles of Austria with a bronze equestrian statue by Anton Dominik Fernkorn, erected in 1860.",
-"latitude": 48.2067,
-"longitude": 16.36322,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
 "id": "1384",
 "name": "Bust of Félix Pascal Baciocchi",
 "year": "1809",
@@ -53,20 +26,6 @@
 "description": "Located at Fesch Museum, Rue Cardinal Fesch [U Borgu], Ajaccio, this monument honors Félix Pascal Baciocchi with a Carrara marble bust by Lorenzo Bartolini, made towards 1809.",
 "latitude": 41.92195,
 "longitude": 8.73864,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
-"id": "1385",
-"name": "Bust of Prince Pyotr Bagration",
-"date": "1954-05-09",
-"category": "Monument",
-"significance": 2,
-"location": "Bagrationovsk",
-"country": "Russia",
-"description": "Located on Ulitsa Bagrationa in Bagrationovsk, this monument honors Prince Pyotr Bagration with a bust sculpted by O. N. Avramchenko and unveiled on May 9, 1954, in the former town of Preußisch Eylau.",
-"latitude": 54.38648,
-"longitude": 20.64019,
 "image": ".webp",
 "createDate": "2026-12-07"
 },
