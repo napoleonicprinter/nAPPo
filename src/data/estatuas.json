@@ -28,36 +28,8 @@
 "longitude": 8.73864,
 "image": ".webp",
 "createDate": "2026-12-07"
-},
-,
-{
-"id": "1389",
-"name": "Equestrian Statue of Jean-Baptiste Bernadotte (King Charles XIV John)",
-"date": "1875-09-07",
-"category": "Monument",
-"significance": 2,
-"location": "Oslo",
-"country": "Norway",
-"description": "Located at Slottsplassen, Oslo, this monument honors Jean-Baptiste Bernadotte (King Charles XIV John) with a bronze equestrian statue of Jean-Baptiste Bernadotte as King of Norway, by Brynjulf Larsen Bergslien, inaugurated on September 7, 1875.",
-"latitude": 59.916697,
-"longitude": 10.72898,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
-"id": "1390",
-"name": "Equestrian Statue of Jean-Baptiste Bernadotte (King Charles XIV John)",
-"date": "1854-11-04",
-"category": "Monument",
-"significance": 2,
-"location": "Stockholm",
-"country": "Sweden",
-"description": "Located at Slottsbacken, Stockholm, this monument honors Jean-Baptiste Bernadotte (King Charles XIV John) with a bronze equestrian statue of Jean-Baptiste Bernadotte as King of Sweden, by Bengt Erland Fogelberg, inaugurated on November 4, 1854, forty years to the day after the union of Sweden and Norway.",
-"latitude": 59.32612,
-"longitude": 18.07255,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
+}
+
 {
 "id": "1391",
 "name": "Statue of Claude-Louis Berthollet",
@@ -83,20 +55,6 @@
 "description": "Located at Square Astier, Talloires, this monument honors Claude-Louis Berthollet with a reinforced concrete statue, copy of that of Annecy signed Marochetti, inaugurated in 1943.",
 "latitude": 45.83942,
 "longitude": 6.2143,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
-"id": "1393",
-"name": "Statue of General Henri Gatien Bertrand",
-"year": "1848",
-"category": "Monument",
-"significance": 2,
-"location": "Châteauroux",
-"country": "France",
-"description": "Located at Musée Bertrand, Châteauroux, this monument honors General Henri Gatien Bertrand with a bronze statue created in 1845 by sculptor Charles Marochetti and cast the following year. Rejected for a \"lack of likeness\" (in reality, because the trousers clung too tightly to the general's anatomy), it was purchased by his younger brother Louis and erected in 1848 in the park of his castle at Touvent, before finally being installed in the center of the Musée Bertrand's main courtyard in 1921.",
-"latitude": 46.81347,
-"longitude": 1.69428,
 "image": ".webp",
 "createDate": "2026-12-07"
 },
