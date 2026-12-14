@@ -7118,6 +7118,12 @@
     "image": "Genappe.webp",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Waterloo_campaign:_Quatre_Bras_to_Waterloo#Action_at_Genappe",
     "createDate": "2025-03-22",
+    "relatedSites": [
+      {
+        "id": "1393",
+        "title": "Watercolour by Richard Simkin"
+      }
+    ],
     "special": "Waterloo Campaign",
     "commander_Loss": [
       "William Ponsonby",
@@ -7140,6 +7146,12 @@
     "wikipedia_link": "https://en.wikipedia.org/wiki/Waterloo_campaign:_Waterloo_to_Paris_(18%E2%80%9324_June)#Action_at_Genappe",
     "createDate": "2025-03-22",
     "special": "Waterloo Campaign",
+    "relatedSites": [
+      {
+        "id": "1394",
+        "title": "Canvas 'On the evening of Waterloo'"
+      }
+    ],
     "commander_Loss": [
       "Marshal Lobau"
     ]
@@ -26318,5 +26330,167 @@
     "longitude": 37.5231,
     "image": "Borodino_Panorama.webp",
     "createDate": "2026-12-12"
+  },
+  {
+    "id": "1393",
+    "name": "Charge of the 1st Life Guards at Genappe",
+    "year": "1890",
+    "category": "Artwork",
+    "significance": 2,
+    "location": "National Army Museum, Study Collection, London",
+    "country": "England",
+    "description": "Charge of the 1st Life Guards at Genape, 1815 is a watercolor painting created around 1890 by British military artist Richard Simkin. Depicting a fierce Napoleonic Wars skirmish on June 17, 1815, the piece captures the British 1st Life Guards executing a dramatic rearguard charge at Genappe to halt pursuing French cavalry during the Allied retreat toward Waterloo.",
+    "site_link": "https://collection.nam.ac.uk/detail.php?acc=1959-09-73-1",
+    "latitude": 51.48641,
+    "longitude": -0.16044,
+    "image": "Genappe_charge.webp",
+    "relatedSites": [
+      {
+        "id": "321",
+        "title": "Battle site"
+      }
+    ],
+    "createDate": "2026-12-13"
+  },
+  {
+    "id": "1394",
+    "name": "On the Evening of the Battle of Waterloo",
+    "year": "1879",
+    "category": "Artwork",
+    "significance": 2,
+    "location": "Walker Art Gallery, Liverpool",
+    "country": "England",
+    "description": "Painted in 1879 by British military artist Ernest Crofts (1847–1911), On the Evening of the Battle of Waterloo depicts the chaotic aftermath of Napoleon Bonaparte’s final defeat on June 18, 1815. Known for his meticulous historical accuracy, Crofts portrays a bareheaded and defeated Napoleon escaping his carriage just before Prussian forces capture it, while his routed French troops retreat in disarray.",
+    "site_link": "https://www.liverpoolmuseums.org.uk/walker-art-gallery",
+    "latitude": 53.410068,
+    "longitude": -2.97966,
+    "image": "Evening_waterloo.webp",
+    "relatedSites": [
+      {
+        "id": "322",
+        "title": "Action at Genappe after Waterloo"
+      }
+    ],
+    "createDate": "2026-12-13"
+  },
+  {
+    "id": "1395",
+    "name": "Imperial Hall",
+    "date": "1808-09-28",
+    "category": "Landmark",
+    "significance": 2,
+    "location": "Erfurt",
+    "country": "Germany",
+    "description": "On September 28th 1808, during the Congress of Erfurt, Napoleon and Tsar Alexander I attended a theater performance at the local university ballroom in Erfurt, an occasion that earned the venue its lasting name, the Kaisersaal ('Imperial Hall'). To impress the assembled European monarchs, Napoleon brought the prestigious Comédie-Française from Paris to perform before an elite audience that included the celebrated German writer Johann Wolfgang von Goethe, whom Napoleon famously met in person during the summit.",
+    "site_link": "https://www.liverpoolmuseums.org.uk/walker-art-gallery",
+    "latitude": 50.97916,
+    "longitude": 11.033499,
+    "image": "Kaisersaal.webp",
+    "createDate": "2026-12-13"
+  },
+  {
+    "id": "1396",
+    "name": "Governor’s Palace at Erfurt",
+    "date": "1808-09-27",
+    "category": "Landmark",
+    "significance": 2,
+    "location": "Erfurt",
+    "country": "Germany",
+    "description": "During the Congress of Erfurt from September 27 to October 14, 1808, Napoleon used the Electoral Mainz Governor’s Palace, now the Thuringian State Chancellery, as his imperial residence and headquarters. From this Baroque palace, Napoleon hosted morning receptions and held high-level political negotiations with Russian Tsar Alexander I, culminating in the signing of the Erfurt Convention on October 12, 1808. The building also became the site of one of the summit's most famous cultural moments on October 2, 1808, when Napoleon granted a private audience to the renowned German writer Johann Wolfgang von Goethe, discussing literature and drama before later awarding him the Cross of the Legion of Honor.",
+    "site_link": "https://www.liverpoolmuseums.org.uk/walker-art-gallery",
+    "latitude": 50.97916,
+    "longitude": 11.033499,
+    "image": "Kaisersaal.webp",
+    "createDate": "2026-12-13"
+  },
+  {
+    "id": "1397",
+    "name": "Colonna Illirica",
+    "year": "1929",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Ljubljana",
+    "country": "Slovenia",
+    "description": "Standing prominently in Ljubljana's French Revolution Square, the Illyrian Column (Ilirski steber) is a striking stone obelisk dedicated to Napoleon Bonaparte and the short-lived Illyrian Provinces. Unveiled in 1929 to mark the 120th anniversary of the provinces' establishment, the monument was designed by renowned Slovenian architect Jože Plečnik in collaboration with sculptor Lojze Dolinar. Crafted from blocks of Brač limestone, the column features gilded bronze reliefs of Napoleon and a symbolic female figure representing Illyria, alongside poetic verses by Valentin Vodnik and Oton Župančič celebrating the era's role in Slovenia's national awakening.",
+    "wikipedia_link": "https://it.wikipedia.org/wiki/Monumento_alle_province_illiriche",
+    "latitude": 46.047108,
+    "longitude": 14.50299,
+    "contributor": "bnwa13",
+    "image": "colonna_Illirica.webp",
+    "createDate": "2026-12-13"
+  },
+  {
+    "id": "1398",
+    "name": "Statue Saint Napoleon",
+    "year": "1811",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Duomo, Milano",
+    "country": "Italy",
+    "description": "Perched atop one of the spires along the south side of the central terrace at the Duomo di Milano in Milan, Italy, stands the marble statue of Saint Napoleon, sculpted in 1811 by Italian artist Giuseppe Fabbris (also spelled Giuseppe De Fabris). Commissioned during the Napoleonic era—after Napoleon Bonaparte ordered the completion of the cathedral's façade for his 1805 coronation as King of Italy—the figure depicts the politically invented martyr bare-chested and partially draped in classical attire, honoring the French emperor's patron saint.",
+    "site_link": "https://www.duomomilano.it/spire/s-napoleone/",
+    "latitude": 45.464170,
+    "longitude": 9.191284,
+    "contributor": "chalimacos",
+    "image": "St_Napoleon.webp",
+    "createDate": "2026-12-13"
+  },
+  {
+    "id": "1399",
+    "name": "Statue Saint Napoleon",
+    "year": "1811",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Duomo, Milano",
+    "country": "Italy",
+    "description": "Perched atop one of the spires along the south side of the central terrace at the Duomo di Milano in Milan, Italy, stands the marble statue of Saint Napoleon, sculpted in 1811 by Italian artist Giuseppe Fabbris (also spelled Giuseppe De Fabris). Commissioned during the Napoleonic era—after Napoleon Bonaparte ordered the completion of the cathedral's façade for his 1805 coronation as King of Italy—the figure depicts the politically invented martyr bare-chested and partially draped in classical attire, honoring the French emperor's patron saint.",
+    "site_link": "https://www.duomomilano.it/spire/s-napoleone/",
+    "latitude": 45.464170,
+    "longitude": 9.191284,
+    "contributor": "chalimacos",
+    "image": "St_Napoleon.webp",
+    "createDate": "2026-12-13"
+  },
+  {
+    "id": "1400",
+    "name": "Equestrian Statue of Prince Barclay de Tolly",
+    "year": "2007",
+    "category": "Monument",
+    "significance": 3,
+    "location": "Chernyakhovsk",
+    "country": "Russia",
+    "description": "Located at Ulitsa Lenina, 1, Chernyakhovsk, this monument honors Prince Michael Andreas Barclay de Tolly with a bronze equestrian statue by Vladimir Surovtsev, topping a monument by Viktor Pasenko, inaugurated in 2007.",
+    "latitude": 54.63708,
+    "longitude": 21.80965,
+    "image": "Barclay_statue.webp",
+    "createDate": "2026-12-14"
+  },
+  {
+    "id": "1401",
+    "name": "Statue of Prince Barclay de Tolly",
+    "date": "1913-10-13",
+    "category": "Monument",
+    "significance": 3,
+    "location": "Riga",
+    "country": "Latvia",
+    "description": "Located at Esplanade Park, Riga, this monument honors Prince Michael Andreas Barclay de Tolly. A first bronze statue, made by Wilhelm Wandschneider, was inaugurated on October 13, 1913, but melted down during the First World War. A copy by sculptors Alexei Murzin and Ivan Korņejev was reinstalled in 2001, then removed on October 31, 2024.",
+    "latitude": 56.95459,
+    "longitude": 24.11636,
+    "image": "Barclay_statue2.webp",
+    "createDate": "2026-12-14"
+  },
+  {
+    "id": "1402",
+    "name": "Statue of Empress Joséphine de Beauharnais",
+    "year": "1865",
+    "category": "Monument",
+    "significance": 1,
+    "location": "Rueil-Malmaison",
+    "country": "France",
+    "description": "Located at Bois-Préau Château Park, Rueil-Malmaison, this monument honors Empress Joséphine de Beauharnais with a statue sculpted by Gabriel Vital Dubray in 1865, removed on May 18, 2021, for restoration and replaced by a copy made of resin and marble powder.",
+    "latitude": 48.87455,
+    "longitude": 2.17587,
+    "image": "Josephine.webp",
+    "createDate": "2026-12-14"
   }
 ]

@@ -5281,5 +5281,14 @@
     "date": "1807-12-07",
     "location": "Kassel, Germany",
     "description": "Napoleon’s youngest brother, Jérôme Bonaparte, arrived in Kassel, the capital of the newly formed Kingdom of Westphalia, to take the throne. Setting up his court at Wilhelmshöhe Palace, he introduced French-style reforms like the Napoleonic Code while gaining a reputation among locals for his lavish lifestyle during his six-year reign."
+  },
+  {
+    "id": "621",
+    "title": "Erfurt Treaty Signing",
+    "date": "1808-10-12",
+    "location": "Erfurt, Germany",
+    "description": "Signed on October 12, 1808, the Erfurt Convention was a treaty between French Emperor Napoleon Bonaparte and Russian Tsar Alexander I to renew their 1807 alliance and keep peace in Central Europe. In the agreement, both rulers urged Britain to make peace with France, Napoleon backed Russia's territorial claims in Finland and the Danubian Principalities, and Alexander pledged to support France against Austria. Secretly undermined by Napoleon's foreign minister, Talleyrand, the pact soon collapsed.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Congress_of_Erfurt",
+    "siteId": 1396
   }
 ]
