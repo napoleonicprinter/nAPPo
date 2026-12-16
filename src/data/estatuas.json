@@ -367,20 +367,6 @@
 "createDate": "2026-12-07"
 },
 {
-"id": "1423",
-"name": "Statue of General Pierre Daumesnil",
-"date": "1873-05-26",
-"category": "Monument",
-"significance": 2,
-"location": "Vincennes",
-"country": "France",
-"description": "Located at Cours Marigny, Vincennes, this monument honors General Pierre Daumesnil with a bronze statue by Louis Rochet, inaugurated on May 26, 1873.",
-"latitude": 48.84673,
-"longitude": 2.43956,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
 "id": "1424",
 "name": "Statue of Marshal Louis-Nicolas Davout",
 "date": "1867-07-28",

@@ -26661,7 +26661,7 @@
     "latitude": 38.09206,
     "longitude": -3.78034,
     "image": "Castano_bust.webp",
-    "createDate": "2026-12-07"
+    "createDate": "2026-12-15"
   },
   {
     "id": "1415",
@@ -26674,7 +26674,111 @@
     "description": "Located in Parque María Cristina in Algeciras, the bronze bust of General Francisco Javier Castaños honors the military commander who led Spanish forces to victory against Napoleon's army at the Battle of Bailén. The sculpture is a 1948 reproduction of an original 1853 work by Spanish sculptor Josep Piquer y Duart, which was inspired by a portrait painted by Vicente López Portaña. Originally unveiled in 1948 during the city's fair along what is now Avenida Blas Infante, the monument was later relocated to stand beside the park's central promenade.",
     "latitude": 36.134120,
     "longitude": -5.448544,
-    "image": "Castano_bust.webp",
-    "createDate": "2026-12-07"
+    "image": "Castano_bust2.webp",
+    "createDate": "2026-12-15"
+  },
+  {
+    "id": "1416",
+    "name": "Statue of General Pierre Daumesnil",
+    "date": "1873-05-26",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Vincennes",
+    "country": "France",
+    "description": "Located at Cours Marigny, Vincennes, this monument honors General Pierre Daumesnil with a bronze statue by Louis Rochet, inaugurated on May 26, 1873.",
+    "latitude": 48.84673,
+    "longitude": 2.43956,
+    "image": "Daumesnil_statue_V.webp",
+    "createDate": "2026-12-15"
+  },
+  {
+    "id": "1417",
+    "name": "Statue of General Pierre Daumesnil",
+    "date": "1873-05-26",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Périgueux",
+    "country": "France",
+    "description": "Situated in his hometown of Périgueux in southwestern France (along the Allées de Tourny), this second bronze statue also pays tribute to the celebrated military commander. Created by the same sculptor, Louis Rochet, and erected in 1873, the monument is a replica cast from the original model made for Vincennes. Standing prominently on a stone pedestal, the figure clearly displays Daumesnil's famous wooden prosthetic leg as a symbol of his courage and loyalty to France.",
+    "latitude": 45.185129,
+    "longitude": 0.719577,
+    "image": "Daumesnil_statue_P.webp",
+    "createDate": "2026-12-15"
+  },
+  {
+    "id": "1418",
+    "name": "General Pierre Daumesnil birthplace",
+    "date": "1776-07-14",
+    "category": "Birthplace",
+    "significance": 2,
+    "location": "Périgueux",
+    "country": "France",
+    "description": "General Pierre Yrieix Daumesnil was born on July 14, 1776, at 7 Rue de la Clarté in the historic center of Périgueux, France. This three-story, 18th-century stone building originally housed the linen and drapery shop operated by his father on the ground floor. Today, the residence stands near Périgueux Cathedral and features a carved stone inscription alongside an 1835 municipal marble plaque on its facade commemorating the birthplace of the celebrated Napoleonic general.",
+    "wikipedia_link": "https://fr.wikipedia.org/wiki/Pierre_Daumesnil",
+    "latitude": 45.184234,
+    "longitude": 0.722362,
+    "image": "Daumesnil_birth.webp",
+    "relatedSites": [
+      {
+        "id": "1419",
+        "title": "1-Grave at Cimetière Ancien of Vincennes"
+      },
+      {
+        "id": "1420",
+        "title": "2-Canvas by Gaston Mélingue"
+      }
+    ],
+    "createDate": "2026-12-15"
+  },
+  {
+    "id": "1419",
+    "name": "General Pierre Daumesnil's grave",
+    "date": "1832-08-17",
+    "category": "Grave site",
+    "significance": 2,
+    "location": "Vincennes",
+    "country": "France",
+    "description": "Located in the Cimetière Ancien of Vincennes, this obelisk marks the resting place of General Pierre Daumesnil (1776–1832). Nicknamed the 'Wooden Leg' after the Battle of Wagram, he became a local hero as governor of the Château de Vincennes by famously refusing to surrender the fortress in 1814 and 1815. The grateful town erected this monument in 1834, featuring a carving of the castle keep he steadfastly protected.",
+    "wikipedia_link": "https://fr.wikipedia.org/wiki/Pierre_Daumesnil",
+    "flower_link": "https://es.findagrave.com/memorial/305686903/yrieix-pierre-daumesnil/flower",
+    "latitude": 48.847478,
+    "longitude": 2.444010,
+    "image": "Daumesnil_grave.webp",
+    "relatedSites": [
+      {
+        "id": "1418",
+        "title": "1-General Daumesnil's birthplace"
+      },
+      {
+        "id": "1420",
+        "title": "2-Canvas by Gaston Mélingue"
+      }
+    ],
+    "createDate": "2026-12-15"
+  },
+  {
+    "id": "1420",
+    "name": "General Daumesnil Refuses to Surrender Vincennes",
+    "year": "1882",
+    "category": "Artwork",
+    "significance": 2,
+    "location": "Vincennes",
+    "country": "France",
+    "description": "Painted by French artist Gaston Mélingue in 1882, General Daumesnil Refuses to Surrender Vincennes (Le général Daumesnil refuse de livrer Vincennes) depicts a famous moment of Napoleonic defiance. Standing beneath the archway of the Château de Vincennes with the fortress keep in the background, the one-legged General Pierre Daumesnil confronts a Coalition envoy demanding the castle's capitulation in 1814. Leaning on his wooden leg and cane, Daumesnil famously refused to yield, declaring he would only surrender the fortress when the Allies returned the leg he lost at the Battle of Wagram.",
+    "wikipedia_link": "https://fr.wikipedia.org/wiki/Pierre_Daumesnil",
+    "latitude": 48.847687,
+    "longitude": 2.439748,
+    "image": "Daumesnil_canvas.webp",
+    "relatedSites": [
+      {
+        "id": "1418",
+        "title": "1-General Daumesnil's birthplace"
+      },
+      {
+        "id": "1419",
+        "title": "2-Grave at Cimetière Ancien of Vincennes"
+      }
+    ],
+    "createDate": "2026-12-15"
   }
 ]
