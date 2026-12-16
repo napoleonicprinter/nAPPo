@@ -59,20 +59,6 @@
 "createDate": "2026-12-07"
 },
 {
-"id": "1399",
-"name": "Statue of Field Marshal Gebhard Leberecht von Blücher",
-"year": "1826",
-"category": "Monument",
-"significance": 2,
-"location": "Berlin",
-"country": "Germany",
-"description": "Located at Bebelplatz, Mitte, Berlin, this monument honors Field Marshal Gebhard Leberecht von Blücher with a bronze statue made between 1819 and 1826 by Christian Daniel Rauch, initially erected in front of Unter den Linden Avenue, then installed in 1963 on its current site.",
-"latitude": 52.51658,
-"longitude": 13.39574,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
 "id": "1400",
 "name": "Statue of François-Adrien Boieldieu",
 "year": "1839",
@@ -321,20 +307,6 @@
 "description": "Located at North facade of the Louvre Palace, Rue de Rivoli, Paris (1st arrondissement), this monument honors Lazare Carnot with a stone statue made in 1916 by Eugène Désiré Piron and installed in its niche before 1928.",
 "latitude": 48.86266,
 "longitude": 2.33522,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
-"id": "1418",
-"name": "Bust of General Francisco Javier Castaños",
-"year": "1999",
-"category": "Monument",
-"significance": 2,
-"location": "Bailén",
-"country": "Spain",
-"description": "Located at Paseo de las Palmeras, Bailén, this monument honors General Francisco Javier Castaños with a bronze bust after José Piquer y Duart, erected around 1999 within a 1987 memorial monument.",
-"latitude": 38.09206,
-"longitude": -3.78034,
 "image": ".webp",
 "createDate": "2026-12-07"
 },
