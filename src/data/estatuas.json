@@ -367,20 +367,6 @@
 "createDate": "2026-12-07"
 },
 {
-"id": "1424",
-"name": "Statue of Marshal Louis-Nicolas Davout",
-"date": "1867-07-28",
-"category": "Monument",
-"significance": 2,
-"location": "Auxerre",
-"country": "France",
-"description": "Located at Esplanade de l'Ordre National du Mérite, Auxerre, this monument honors Marshal Louis-Nicolas Davout with a bronze statue by Augustin Dumont, inaugurated on July 28, 1867.",
-"latitude": 47.79179,
-"longitude": 3.56947,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
 "id": "1425",
 "name": "Bust of General Antoine Guillaume Delmas",
 "date": "1906-08-14",

@@ -26400,7 +26400,7 @@
     "site_link": "https://www.liverpoolmuseums.org.uk/walker-art-gallery",
     "latitude": 50.97916,
     "longitude": 11.033499,
-    "image": "Kaisersaal.webp",
+    "image": "Kurmainzische.webp",
     "createDate": "2026-12-13"
   },
   {
@@ -26437,19 +26437,17 @@
   },
   {
     "id": "1399",
-    "name": "Statue Saint Napoleon",
-    "year": "1811",
+    "name": "Statue of Marshal Louis-Nicolas Davout",
+    "date": "1867-07-28",
     "category": "Monument",
     "significance": 2,
-    "location": "Duomo, Milano",
-    "country": "Italy",
-    "description": "Perched atop one of the spires along the south side of the central terrace at the Duomo di Milano in Milan, Italy, stands the marble statue of Saint Napoleon, sculpted in 1811 by Italian artist Giuseppe Fabbris (also spelled Giuseppe De Fabris). Commissioned during the Napoleonic era—after Napoleon Bonaparte ordered the completion of the cathedral's façade for his 1805 coronation as King of Italy—the figure depicts the politically invented martyr bare-chested and partially draped in classical attire, honoring the French emperor's patron saint.",
-    "site_link": "https://www.duomomilano.it/spire/s-napoleone/",
-    "latitude": 45.464170,
-    "longitude": 9.191284,
-    "contributor": "chalimacos",
-    "image": "St_Napoleon.webp",
-    "createDate": "2026-12-13"
+    "location": "Auxerre",
+    "country": "France",
+    "description": "Located at Esplanade de l'Ordre National du Mérite, Auxerre, this monument honors Marshal Louis-Nicolas Davout with a bronze statue by Augustin Dumont, inaugurated on July 28, 1867.",
+    "latitude": 47.79179,
+    "longitude": 3.56947,
+    "image": "Davout_statue.webp",
+    "createDate": "2026-12-07"
   },
   {
     "id": "1400",
