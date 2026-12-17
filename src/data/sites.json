@@ -26807,7 +26807,7 @@
     "latitude": 45.77588,
     "longitude": 3.08229,
     "image": "Desaix_statue.webp",
-    "createDate": "2026-12-07"
+    "createDate": "2026-12-17"
   },
   {
     "id": "1423",
@@ -26821,7 +26821,7 @@
     "latitude": 48.86266,
     "longitude": 2.33522,
     "image": "Louvre_Desaix.webp",
-    "createDate": "2026-12-07"
+    "createDate": "2026-12-17"
   },
   {
     "id": "1424",
@@ -26832,10 +26832,11 @@
     "location": "Reims",
     "country": "France",
     "description": "Located at Corner of Boulevard Victor Hugo and Boulevard Henry Vasnier, Reims, this monument honors Marshal Jean-Baptiste Drouet d'Erlon with a bronze statue after Louis Rochet, inaugurated on October 28, 1849 on Place de la Couture and moved in September 1903 to its current location.",
+    "wikipedia_link": "https://es.wikipedia.org/wiki/Jean-Baptiste_Drouet_d%27Erlon",
     "latitude": 49.24772,
     "longitude": 4.04399,
     "image": "Drouet_statue.webp",
-    "createDate": "2026-12-07"
+    "createDate": "2026-12-17"
   },
   {
     "id": "1425",
@@ -26846,9 +26847,26 @@
     "location": "Thonon-les-Bains",
     "country": "France",
     "description": "Located at Parc du Belvédère, Rue des Ursules, Thonon-les-Bains, this monument honors General Joseph-Marie Dessaix with a bronze statue by Louis-Noël Hubert, inaugurated on September 6, 1910.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Joseph_Marie_Dessaix",
     "latitude": 46.37383,
     "longitude": 6.47966,
     "image": "Dessaix_statue.webp",
-    "createDate": "2026-12-07"
+    "createDate": "2026-12-17"
+  },
+  {
+    "id": "1426",
+    "name": "Marshal Drouet d'Erlon's grave",
+    "date": "1844-01-25",
+    "category": "Grave site",
+    "significance": 2,
+    "location": "Cimetière du Nord, Reims",
+    "country": "France",
+    "description": "Jean-Baptiste Drouet, Comte d’Erlon (1765–1844), Marshal of France and distinguished commander of the Napoleonic Wars. Born in Reims, he rose from a private soldier to lead French forces across Europe, including the I Corps at the Battle of Waterloo, before later serving as Governor-General of Algeria. Elevated to Marshal of France in 1843, he passed away in Paris on January 25, 1844, and returned to his native city for his final rest.",
+    "wikipedia_link": "https://es.wikipedia.org/wiki/Jean-Baptiste_Drouet_d%27Erlon",
+    "flower_link": "https://es.findagrave.com/memorial/26669381/jean-baptiste-drouet_d'erlon/flower",
+    "latitude": 49.262907,
+    "longitude": 4.031848,
+    "image": "Drouet_grave.webp",
+    "createDate": "2026-12-17"
   }
 ]
