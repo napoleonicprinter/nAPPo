@@ -26200,6 +26200,12 @@
     "latitude": 45.471967,
     "longitude": 9.188126,
     "image": "Napoleon_marte.webp",
+    "relatedSites": [
+      {
+        "id": "1433",
+        "title": "Marble study of Napoleon's head"
+      }
+    ],
     "createDate": "2026-12-10"
   },
   {
@@ -26864,9 +26870,109 @@
     "description": "Jean-Baptiste Drouet, Comte d’Erlon (1765–1844), Marshal of France and distinguished commander of the Napoleonic Wars. Born in Reims, he rose from a private soldier to lead French forces across Europe, including the I Corps at the Battle of Waterloo, before later serving as Governor-General of Algeria. Elevated to Marshal of France in 1843, he passed away in Paris on January 25, 1844, and returned to his native city for his final rest.",
     "wikipedia_link": "https://es.wikipedia.org/wiki/Jean-Baptiste_Drouet_d%27Erlon",
     "flower_link": "https://es.findagrave.com/memorial/26669381/jean-baptiste-drouet_d'erlon/flower",
-    "latitude": 49.262907,
+    "latitude": 49.262857,
     "longitude": 4.031848,
     "image": "Drouet_grave.webp",
     "createDate": "2026-12-17"
+  },
+  {
+    "id": "1427",
+    "name": "Poniatowski's plaque at Dworek Pod",
+    "date": "1913-05-23",
+    "category": "Landmark",
+    "significance": 2,
+    "location": "Kraków",
+    "country": "Poland",
+    "description": "Unveiled on May 23, 1913, this bronze plaque on the historic Dworek Pod Lipkami manor (Under the Linden Trees Manor) in Kraków honors Prince Józef Poniatowski, Commander-in-Chief of the Polish forces. Installed to mark the centenary of his departure for Saxony, it commemorates his final farewell to Poland at the estate on May 8, 1813, just months before his death at the Battle of Leipzig. (Photo by Januszk57)",
+    "wikipedia_link": "https://es.wikipedia.org/wiki/Jean-Baptiste_Drouet_d%27Erlon",
+    "latitude": 50.050702,
+    "longitude": 19.907057,
+    "image": "Dworek_Pod.webp",
+    "contributor": "Adrian Martynowicz",
+    "createDate": "2026-12-18"
+  },
+  {
+    "id": "1428",
+    "name": "Czartoryski Museum",
+    "year": "1878",
+    "category": "Museum",
+    "significance": 2,
+    "location": "Kraków",
+    "country": "Poland",
+    "description": "The Czartoryski Museum in Kraków preserves a rich collection dedicated to Polish national hero Prince Józef Poniatowski, originally gathered by Princess Izabela Czartoryska for her 'Temple of Memory' in Puławy. Housed across the museum's Palace, Monastery, and Arsenal buildings, the holdings celebrate his legacy as a military leader and Marshal of France through prominent oil portraits—including works by Antoni Brodowski and after Józef Grassi—alongside historical weapons, militaria, personal keepsakes, and commemorative decorative arts like medals and painted porcelain. Together, these authentic relics serve as a poignant tribute to his patriotism and his heroic death at the Battle of Leipzig.",
+    "site_link": "https://mnk.pl/wystawy/muzeum-ksiazat-czartoryskich-klasztorek/",
+    "latitude": 50.064692,
+    "longitude": 19.940099,
+    "image": "Museo_Czartoryski.webp",
+    "contributor": "Adrian Martynowicz",
+    "createDate": "2026-12-18"
+  },
+  {
+    "id": "1429",
+    "name": "Bust of Napoleon",
+    "year": "1803",
+    "category": "Artwork",
+    "significance": 1,
+    "location": "National Museum, Kraków",
+    "country": "Poland",
+    "description": "Created by Antonio Canova in Rome after 1803, this white marble Bust of Napoleon Bonaparte depicts the thirty-year-old First Consul with the idealized features of a mythological god. Likely executed as a workshop piece, the sculpture is a replica of the bust created as the first stage for Canova’s famous full-figure statue, Napoleon as Mars the Peacemaker.",
+    "site_link": "https://mnk.pl/en/article/antonio-canova-bust-of-napoleon-bonaparte-1769-1821-replica-of-the-head-from-the-statue-napoleon-as-mars-the-peacemaker-pacificator/",
+    "latitude": 50.060332,
+    "longitude": 19.923809,
+    "image": "Napoleon_bust2.webp",
+    "relatedSites": [
+      {
+        "id": "1384",
+        "title": "Statue of Napoleon as Mars"
+      }
+    ],
+    "contributor": "Adrian Martynowicz",
+    "createDate": "2026-12-18"
+  },
+  {
+    "id": "1430",
+    "name": "Portrait of Prince Józef Poniatowski",
+    "year": "1820",
+    "category": "Artwork",
+    "significance": 2,
+    "location": "Czartoryski Museum, Kraków",
+    "country": "Poland",
+    "description": "Housed in the Princes Czartoryski collection in Kraków, Portrait of Prince Józef Poniatowski is an 85 × 65 cm oil-on-canvas work painted by Polish neoclassical artist Antoni Stanisław Brodowski in the first half of the 19th century (circa 1814–1820). The painting portrays the late Polish general and Marshal of France in formal military uniform adorned with chivalric orders, capturing him with the restrained dignity and crisp modeling characteristic of Brodowski's academic style.",
+    "site_link": "https://mnk.pl/wystawy/muzeum-ksiazat-czartoryskich-klasztorek/",
+    "latitude": 50.064692,
+    "longitude": 19.940099,
+    "image": "Poniatowski_canvas.webp",
+    "contributor": "Adrian Martynowicz",
+    "createDate": "2026-12-18"
+  },
+  {
+    "id": "1431",
+    "name": "Prince Józef Poniatowski",
+    "year": "1813",
+    "category": "Artwork",
+    "significance": 2,
+    "location": "Czartoryski Museum, Kraków",
+    "country": "Poland",
+    "description": "This early 19th-century oil painting by an anonymous artist of the Polish School depicts Polish general and Marshal of France Prince Józef Antoni Poniatowski standing confidently beside his white horse. Wearing a dark blue uniform, bright red trousers, a crimson sash, and a plumed czapka hat, he leans casually against his mount beneath a tree, capturing his aristocratic poise and status as a Napoleonic-era hero.",
+    "site_link": "https://mnk.pl/wystawy/muzeum-ksiazat-czartoryskich-klasztorek/",
+    "latitude": 50.064692,
+    "longitude": 19.940099,
+    "image": "Poniatowski_canvas2.webp",
+    "createDate": "2026-12-18"
+  },
+  {
+    "id": "1432",
+    "name": "Prince Józef Poniatowski",
+    "year": "1820",
+    "category": "Artwork",
+    "significance": 1,
+    "location": "Royal Castle, Warsaw",
+    "country": "Poland",
+    "description": "Książę Józef Poniatowski is an oil-on-canvas portrait painted circa 1820 by the Polish artist Antoni Brodowski. Measuring 33 by 26.8 centimeters, the work depicts the Polish military leader Józef Poniatowski at half-length dressed in a military uniform adorned with chivalric order sashes, including the Virtuti Militari.",
+    "site_link": "https://www.zamek-krolewski.pl/en",
+    "latitude": 52.247800,
+    "longitude": 21.0142,
+    "image": "Poniatowski_portrait.webp",
+    "createDate": "2026-12-18"
   }
 ]
