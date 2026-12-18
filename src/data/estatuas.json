@@ -367,48 +367,6 @@
 "createDate": "2026-12-07"
 },
 {
-"id": "1430",
-"name": "Statue of General Antoine Drouot",
-"date": "1855-06-17",
-"category": "Monument",
-"significance": 2,
-"location": "Nancy",
-"country": "France",
-"description": "Located at Allée Arlette Gruss (Cours Léopold), Nancy, this monument honors General Antoine Drouot with a bronze statue by David Pierre-Jean, inaugurated on June 17, 1855.",
-"latitude": 48.69549,
-"longitude": 6.17596,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
-"id": "1431",
-"name": "Statue of General Antoine Drouot",
-"year": "1921",
-"category": "Monument",
-"significance": 2,
-"location": "Paris",
-"country": "France",
-"description": "Located at North facade of the Louvre Palace, Rue de Rivoli, Paris (1st arrondissement), this monument honors General Antoine Drouot with a stone statue completed in 1921 by Jean-Louis Bozzi and installed in its niche before 1928.",
-"latitude": 48.86266,
-"longitude": 2.33522,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
-"id": "1432",
-"name": "Statue of General Pierre Louis Dupas",
-"date": "1901-09-01",
-"category": "Monument",
-"significance": 2,
-"location": "Évian-les-Bains",
-"country": "France",
-"description": "Located at 9 Avenue du Général Louis Dupas, Évian-les-Bains, this monument honors General Pierre Louis Dupas with a bronze statue by Louis-Noël, inaugurated on September 1, 1901.",
-"latitude": 46.40101,
-"longitude": 6.58426,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
 "id": "1433",
 "name": "Statue of General Géraud Christophe Michel Duroc",
 "year": "1921",
