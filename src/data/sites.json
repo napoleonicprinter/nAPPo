@@ -560,7 +560,7 @@
     "description": "Negotiations after the battle took place here. The capitulation was finally signed on the 22nd, after many discussions.",
     "latitude": 38.04992,
     "longitude": -3.90609,
-    "image": "Casa_de_postas.webp",
+    "image": "Casa_Postas.webp",
     "site_link": "https://casadepostas.net/",
     "createDate": "2025-02-26"
   },
@@ -3382,7 +3382,7 @@
             12.5595
           ]
         ],
-        "free": true
+        "free": false
       },
       {
         "id": "leipzig-phase1",
@@ -27214,7 +27214,7 @@
     "significance": 1,
     "location": "Laguna de Duero, Valladolid",
     "country": "Spain",
-    "description": "On January 7th 1809, while riding ahead alone to arrange billeting for his regiment between Valladolid and Laguna de Duero, Piotr Bogucki stopped to ask two locals from Boecillo—Mateo Sanz and Vicente \"el Crudo\"—for directions. During the conversation, the men fatally stabbed him in the back and continued attacking him after he fell from his horse, fleeing only when other French troops approached. On January 8, 1809, Bogucki was buried with full military honors in the main chapel of the parish church of Nuestra Señora de la Asunción in Laguna de Duero. There is no known gravestone for his burial, and after the church was remodeled and reoriented between 1956 and 1958, the site of the original main chapel became the area of the current main entrance, with no record of whether his remains were exhumed or reburied elsewhere. (Research by Miguel Ángel García García)",
+    "description": "On January 7th 1809, while riding ahead alone to arrange billeting for his regiment between Valladolid and Laguna de Duero, Piotr Bogucki stopped to ask two locals from Boecillo—Mateo Sanz and Vicente —for directions. During the conversation, the men fatally stabbed him in the back and continued attacking him after he fell from his horse, fleeing only when other French troops approached. On January 8, 1809, Bogucki was buried with full military honors in the main chapel of the parish church of Nuestra Señora de la Asunción in Laguna de Duero. There is no known gravestone for his burial, and after the church was remodeled and reoriented between 1956 and 1958, the site of the original main chapel became the area of the current main entrance, with no record of whether his remains were exhumed or reburied elsewhere. (Research by Miguel Ángel García García)",
     "more_info_link": "https://www.batalladetrafalgar.com/2026/12/el-oficial-polaco-de-los-chevau-legers.html?lr=1797719657542",
     "latitude": 41.583283,
     "longitude": -4.722,
