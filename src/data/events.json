@@ -5290,5 +5290,23 @@
     "description": "Signed on October 12, 1808, the Erfurt Convention was a treaty between French Emperor Napoleon Bonaparte and Russian Tsar Alexander I to renew their 1807 alliance and keep peace in Central Europe. In the agreement, both rulers urged Britain to make peace with France, Napoleon backed Russia's territorial claims in Finland and the Danubian Principalities, and Alexander pledged to support France against Austria. Secretly undermined by Napoleon's foreign minister, Talleyrand, the pact soon collapsed.",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Congress_of_Erfurt",
     "siteId": 1396
+  },
+  {
+    "id": "622",
+    "title": "Birth of General Jean Le Marois",
+    "date": "1776-03-17",
+    "location": "Bricquebec, Normandy, France",
+    "description": "Born in Bricquebec, Normandy, on March 17, 1776, Jean Léonor François Le Marois rose rapidly through the French military ranks to become one of Napoleon Bonaparte’s most trusted aides-de-camp. Appointed to the role in 1795 after catching Bonaparte’s eye during the 13 Vendémiaire uprising in Paris, Le Marois quickly earned his commander's deep personal confidence—even serving as a witness at Napoleon’s civil marriage to Joséphine de Beauharnais in 1796.",
+    "wikipedia_link": "https://fr.wikipedia.org/wiki/Jean_Le_Marois",
+    "siteId": 1439
+  },
+  {
+    "id": "623",
+    "title": "Death of General Jean Le Marois",
+    "date": "1836-10-14",
+    "location": "Paris, France",
+    "description": "General Jean Léonor François Le Marois, a prominent French cavalry general, Count of the Empire, and longtime aide-de-camp to Napoleon Bonaparte, died in Paris on October 14th 1836, he was laid to rest in this historic Parisian Montmartre Cemetery.",
+    "flower_link": "https://es.findagrave.com/memorial/192615032/jean-le_marois/flower",
+    "siteId": 1441
   }
 ]

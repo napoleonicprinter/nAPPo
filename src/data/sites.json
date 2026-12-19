@@ -27062,5 +27062,104 @@
     "longitude": 6.58426,
     "image": "Dupas_statue.webp",
     "createDate": "2026-12-07"
+  },
+  {
+    "id": "1439",
+    "name": "General Jean Le Marois's birthplace",
+    "date": "1776-03-17",
+    "category": "Birthplace",
+    "significance": 2,
+    "location": "Bricquebec, Normandy",
+    "country": "France",
+    "description": "The birthplace of General Jean Léonor François Le Marois marks the humble beginnings of one of Napoleon Bonaparte’s most loyal aides-de-camp and decorated Empire generals. The original residence, once noted for its distinctive carriage entrance (porte cochère), was later demolished to make way for the town's modern post office. Today, Bricquebec honors its famous native son nearby on Place Le Marois, where a monumental bronze statue erected in 1837 commemorates his distinguished military and political career.",
+    "wikipedia_link": "https://fr.wikipedia.org/wiki/Jean_Le_Marois",
+    "latitude": 49.470610,
+    "longitude": -1.635259,
+    "image": "Marois_birthplace.webp",
+    "relatedSites": [
+      {
+        "id": "1441",
+        "title": "Grave at Montmartre Cemetery"
+      },
+      {
+        "id": "1442",
+        "title": "Portrait at Musée de l'Armée"
+      }
+    ],
+    "createDate": "2026-12-19"
+  },
+  {
+    "id": "1440",
+    "name": "General Jean Le Marois's statue",
+    "date": "1776-03-17",
+    "category": "Birthplace",
+    "significance": 2,
+    "location": "Bricquebec, Normandy",
+    "country": "France",
+    "description": "Standing proudly on Place Le Marois in the center of Bricquebec, the monumental bronze statue of General Jean Léonor François Le Marois was officially unveiled on October 22, 1837, just over a year after his death. Commissioned by his family and gifted to his hometown, the two-meter-tall sculpture was created by the artist Picchi Jeune—inspired by an earlier marble bust by Louis Dupaty—and cast by the foundryman Dumoulin atop a granite pedestal designed by local architect Aillet.",
+    "wikipedia_link": "https://fr.wikipedia.org/wiki/Jean_Le_Marois",
+    "latitude": 49.470238,
+    "longitude": -1.633506,
+    "image": "Marois_statue.webp",
+    "relatedSites": [
+      {
+        "id": "1441",
+        "title": "Grave at Montmartre Cemetery"
+      },
+      {
+        "id": "1442",
+        "title": "Portrait at Musée de l'Armée"
+      }
+    ],
+    "createDate": "2026-12-19"
+  },
+  {
+    "id": "1441",
+    "name": "General Jean Le Marois's grave",
+    "date": "1836-10-14",
+    "category": "Grave site",
+    "significance": 2,
+    "location": "Cimetière de Montmartre, Paris",
+    "country": "France",
+    "description": "General Jean Léonor François Le Marois , a prominent French cavalry general, Count of the Empire, and longtime aide-de-camp to Napoleon Bonaparte, is buried in Division 19 of the Montmartre Cemetery (Cimetière de Montmartre) in Paris, France. Following his death in Paris in October 14th 1836, he was laid to rest in this historic Parisian necropolis, where his family tomb stands as a lasting memorial alongside many other notable figures of the First French Empire. (Picture by Androom)",
+    "flower_link": "https://es.findagrave.com/memorial/192615032/jean-le_marois/flower",
+    "latitude": 48.886512,
+    "longitude": 2.331737,
+    "image": "Marois_grave.webp",
+    "relatedSites": [
+      {
+        "id": "1439",
+        "title": "Birthplace"
+      }
+    ],
+    "createDate": "2026-12-19"
+  },
+  {
+    "id": "1442",
+    "name": "General Jean Le Marois - Portrait",
+    "date": "1836-10-14",
+    "category": "Artwork",
+    "significance": 2,
+    "location": "Musée de l'Armée, Paris",
+    "country": "France",
+    "description": "General Jean Léonor François Le Marois , a prominent French cavalry general, Count of the Empire, and longtime aide-de-camp to Napoleon Bonaparte, is buried in Division 19 of the Montmartre Cemetery (Cimetière de Montmartre) in Paris, France. Following his death in Paris in October 14th 1836, he was laid to rest in this historic Parisian necropolis, where his family tomb stands as a lasting memorial alongside many other notable figures of the First French Empire.",
+    "latitude": 48.85642,
+    "longitude": 2.31326,
+    "image": "Marois_canvas.webp",
+    "relatedSites": [
+      {
+        "id": "1439",
+        "title": "Birthplace"
+      },
+      {
+        "id": "1440",
+        "title": "Statue"
+      },
+      {
+        "id": "1441",
+        "title": "Grave at Montmartre Cemetery"
+      }
+    ],
+    "createDate": "2026-12-19"
   }
 ]
