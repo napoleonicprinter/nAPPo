@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Animated SVG Demo for Battle of Maida (4 July 1806) — 12-second loop, pure SMIL (works inside Leaflet ImageOverlay) -->
+<svg
+   width="127mm"
+   height="76mm"
+   viewBox="0 0 127 76"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   xmlns="http://www.w3.org/2000/svg">
+
+  <!-- ===================================================================== -->
+  <!-- ARMY COMMANDER LABELS (Static)                                        -->
+  <!-- ===================================================================== -->
+  <g id="commander-labels">
+    <text
+       style="font-weight:bold;font-size:5.29167px;line-height:1;font-family:Arial,sans-serif;text-anchor:middle;fill:#ff0000"
+       x="58.512596"
+       y="26.283857">STUART</text>
+    <text
+       style="font-weight:bold;font-size:5.29167px;line-height:1;font-family:Arial,sans-serif;text-anchor:middle;fill:#0000ff"
+       x="104.0811"
+       y="26.947311">REGNIER</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- ANIMATED TACTICAL MOVEMENT ARROWS (Draw themselves along the path)    -->
+  <!-- ===================================================================== -->
+  <g id="tactical-arrows" fill="none" stroke-linecap="round">
+    <!-- Ross's famous flanking march from the beach to Cole's left flank -->
+    <path
+       d="M 49,33.5 Q 62,31.5 75.5,34.5"
+       stroke="#ff0000"
+       stroke-width="0.65"
+       stroke-dasharray="28"
+       stroke-dashoffset="28"
+       opacity="0.85">
+      <animate
+         attributeName="stroke-dashoffset"
+         values="28;28;0;0;28"
+         keyTimes="0;0.38;0.68;0.92;1"
+         dur="12s"
+         repeatCount="indefinite" />
+      <animate
+         attributeName="opacity"
+         values="0;0;0.85;0.85;0"
+         keyTimes="0;0.37;0.42;0.92;1"
+         dur="12s"
+         repeatCount="indefinite" />
+    </path>
+    <!-- Compere's initial charge then rout -->
+    <path
+       d="M 93.5,45.5 L 87.5,45.8"
+       stroke="#0000ff"
+       stroke-width="0.6"
+       stroke-dasharray="8"
+       stroke-dashoffset="8"
+       opacity="0">
+      <animate
+         attributeName="stroke-dashoffset"
+         values="8;0;0;8"
+         keyTimes="0;0.18;0.30;0.35"
+         dur="12s"
+         repeatCount="indefinite" />
+      <animate
+         attributeName="opacity"
+         values="0;0.8;0.8;0;0"
+         keyTimes="0;0.04;0.28;0.35;1"
+         dur="12s"
+         repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- MUSKET VOLLEY FLASHES (Appear during each clash phase)                -->
+  <!-- ===================================================================== -->
+  <g id="volley-flashes">
+    <!-- Phase 1: Kempt fires into Compere (2.0s - 3.6s) -->
+    <g opacity="0">
+      <circle cx="86.3" cy="45.8" r="1.2" fill="#ff9800" />
+      <circle cx="86.8" cy="45.0" r="0.8" fill="#ffeb3b" />
+      <circle cx="85.9" cy="46.7" r="0.9" fill="#ffeb3b" />
+      <animate
+         attributeName="opacity"
+         values="0;0;1;0;1;0;1;0;0"
+         keyTimes="0;0.16;0.18;0.21;0.23;0.26;0.28;0.32;1"
+         dur="12s"
+         repeatCount="indefinite" />
+    </g>
+
+    <!-- Phase 2: Acland fires into Peyri (4.0s - 5.4s) -->
+    <g opacity="0">
+      <circle cx="85.8" cy="41.8" r="1.2" fill="#ff9800" />
+      <circle cx="86.2" cy="41.0" r="0.8" fill="#ffeb3b" />
+      <circle cx="85.4" cy="42.6" r="0.8" fill="#ffeb3b" />
+      <animate
+         attributeName="opacity"
+         values="0;0;1;0;1;0;0"
+         keyTimes="0;0.33;0.36;0.40;0.43;0.48;1"
+         dur="12s"
+         repeatCount="indefinite" />
+    </g>
+
+    <!-- Phase 3: Ross & Cole fire flank volley into Digonet/Cavalry (7.5s - 9.0s) -->
+    <g opacity="0">
+      <circle cx="82.5" cy="37.2" r="1.3" fill="#ff9800" />
+      <circle cx="83.0" cy="36.2" r="0.9" fill="#ffeb3b" />
+      <circle cx="81.8" cy="38.2" r="0.9" fill="#ffeb3b" />
+      <animate
+         attributeName="opacity"
+         values="0;0;1;0;1;0;1;0;0"
+         keyTimes="0;0.63;0.66;0.69;0.71;0.74;0.76;0.80;1"
+         dur="12s"
+         repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BRITISH FORCES (STUART) — Each brigade animated with animateTransform -->
+  <!-- ===================================================================== -->
+
+  <!-- British Artillery (Static battery supporting line) -->
+  <g id="unit-british-artillery">
+    <g transform="rotate(83.709286,57.561639,19.75023)" style="fill:#ff0000">
+      <rect width="0.23987959" height="0.6779781" x="78.096947" y="19.541433" />
+      <rect width="0.23987959" height="0.6779781" x="77.469162" y="19.538805" />
+      <rect width="0.23987959" height="1.319955" x="77.787498" y="19.314583" />
+    </g>
+    <g transform="rotate(65.854861,49.475891,19.30086)" style="fill:#ff0000">
+      <rect width="0.23987959" height="0.6779781" x="80.605965" y="0.5411759" transform="rotate(13.694288)" />
+      <rect width="0.23987959" height="0.6779781" x="79.97818" y="0.53854758" transform="rotate(13.694288)" />
+      <rect width="0.23987959" height="1.319955" x="80.296516" y="0.31432539" transform="rotate(13.694288)" />
+    </g>
+  </g>
+
+  <!-- KEMPT (British right flank — holds, fires volleys, then advances after Compere breaks) -->
+  <g id="unit-kempt">
+    <animateTransform
+       attributeName="transform"
+       type="translate"
+       values="0,0; 1.2,-0.2; 1.2,-0.2; 6.5,-0.5; 6.5,-0.5; 0,0"
+       keyTimes="0; 0.15; 0.30; 0.55; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <g transform="rotate(62.608634,57.929787,41.654072)" style="fill:#ff0000">
+      <rect width="2.9763265" height="1.0122708" x="72.556519" y="19.662544" />
+      <rect width="0.18560112" height="0.58361536" x="73.945175" y="19.404949" />
+    </g>
+    <g transform="matrix(-0.25403291,0.50560822,-0.90405083,-0.42710127,123.68482,21.882158)" style="fill:#ff0000">
+      <rect width="2.9763265" height="1.0122708" x="72.556519" y="19.662544" />
+      <rect width="0.18560112" height="0.58361536" x="73.945175" y="19.404949" />
+    </g>
+    <text
+       style="font-weight:bold;font-size:3.70417px;font-family:Arial,sans-serif;text-anchor:middle;fill:#ff0000"
+       x="75.800591"
+       y="48.953178">KEMPT</text>
+  </g>
+
+  <!-- ACLAND (British center — advances to engage and drive back Peyri) -->
+  <g id="unit-acland">
+    <animateTransform
+       attributeName="transform"
+       type="translate"
+       values="0,0; 0,0; 3.5,-0.4; 3.5,-0.4; 7.0,-0.6; 7.0,-0.6; 0,0"
+       keyTimes="0; 0.20; 0.34; 0.48; 0.68; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <g transform="rotate(62.608634,59.073764,37.209036)" style="fill:#ff0000">
+      <rect width="2.9763265" height="1.0122708" x="72.556519" y="19.662544" />
+      <rect width="0.18560112" height="0.58361536" x="73.945175" y="19.404949" />
+    </g>
+    <text
+       style="font-weight:bold;font-size:3.70417px;font-family:Arial,sans-serif;text-anchor:middle;fill:#ff0000"
+       x="70.476166"
+       y="44.38961">ACLAND</text>
+  </g>
+
+  <!-- COLE (British left — holds against Digonet & cavalry, then advances with Ross) -->
+  <g id="unit-cole">
+    <animateTransform
+       attributeName="transform"
+       type="translate"
+       values="0,0; 0,0; 2.2,-0.3; 2.2,-0.3; 5.5,-0.5; 5.5,-0.5; 0,0"
+       keyTimes="0; 0.42; 0.56; 0.72; 0.85; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <g transform="rotate(62.608634,60.596029,32.588716)" style="fill:#ff0000">
+      <rect width="2.9763265" height="1.0122708" x="72.556519" y="19.662544" />
+      <rect width="0.18560112" height="0.58361536" x="73.945175" y="19.404949" />
+    </g>
+    <text
+       style="font-weight:bold;font-size:3.70417px;font-family:Arial,sans-serif;text-anchor:middle;fill:#ff0000"
+       x="70.353973"
+       y="39.932835">COLE</text>
+  </g>
+
+  <!-- ROSS (20th Foot — marches rapidly from the coast to strike Digonet's flank!) -->
+  <g id="unit-ross">
+    <animateTransform
+       attributeName="transform"
+       type="translate"
+       values="0,0; 0,0; 14,-1.2; 28.5,1.2; 31.5,1.2; 31.5,1.2; 0,0"
+       keyTimes="0; 0.35; 0.52; 0.65; 0.84; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <g transform="rotate(76.701732,52.698869,10.098124)" style="fill:#ff0000">
+      <rect width="2.9763265" height="1.0122708" x="72.556519" y="19.662544" />
+      <rect width="0.18560112" height="0.58361536" x="73.945175" y="19.404949" />
+    </g>
+    <text
+       style="font-weight:bold;font-size:3.70417px;font-family:Arial,sans-serif;text-anchor:middle;fill:#ff0000"
+       x="40.728374"
+       y="35.387375">ROSS</text>
+  </g>
+
+  <!-- OSWALD (British reserve — advances in support behind Acland & Cole) -->
+  <g id="unit-oswald">
+    <animateTransform
+       attributeName="transform"
+       type="translate"
+       values="0,0; 0,0; 13,-0.5; 13,-0.5; 0,0"
+       keyTimes="0; 0.45; 0.78; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <g transform="rotate(83.574238,54.119681,23.215798)" style="fill:#ff0000">
+      <rect width="2.9763265" height="1.0122708" x="72.556519" y="19.662544" />
+      <rect width="0.18560112" height="0.58361536" x="73.945175" y="19.404949" />
+    </g>
+    <text
+       style="font-weight:bold;font-size:3.70417px;font-family:Arial,sans-serif;text-anchor:middle;fill:#ff0000"
+       x="50.102509"
+       y="44.811535">OSWALD</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- FRENCH FORCES (REGNIER)                                               -->
+  <!-- ===================================================================== -->
+
+  <!-- French Artillery -->
+  <g id="unit-french-artillery">
+    <animateTransform
+       attributeName="transform"
+       type="translate"
+       values="0,0; 0,0; 10,1.5; 10,1.5; 0,0"
+       keyTimes="0; 0.72; 0.88; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <g transform="rotate(-108.86411,91.745515,25.907563)" style="fill:#0000ff">
+      <rect width="0.23987959" height="0.6779781" x="78.096947" y="19.541433" />
+      <rect width="0.23987959" height="0.6779781" x="77.469162" y="19.538805" />
+      <rect width="0.23987959" height="1.319955" x="77.787498" y="19.314583" />
+    </g>
+  </g>
+
+  <!-- COMPERE (French left — attacks Kempt, shattered by volleys, retreats east) -->
+  <g id="unit-compere">
+    <animateTransform
+       attributeName="transform"
+       type="translate"
+       values="0,0; -5.8,0.2; -5.8,0.2; 6.5,2.5; 12,4; 12,4; 0,0"
+       keyTimes="0; 0.16; 0.30; 0.50; 0.85; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <animate
+       attributeName="opacity"
+       values="1; 1; 0.45; 0.45; 1"
+       keyTimes="0; 0.32; 0.52; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <g transform="rotate(-98.576037,94.855914,24.362669)" style="fill:#0000ff">
+      <rect width="2.9763265" height="1.0122708" x="72.556519" y="19.662544" />
+      <rect width="0.18560112" height="0.58361536" x="73.945175" y="19.404949" />
+    </g>
+    <g transform="matrix(7.6834622e-4,-0.59393233,0.9999997,4.563458e-4,70.744423,96.468397)" style="fill:#0000ff">
+      <rect width="2.9763265" height="1.0122708" x="72.556519" y="19.662544" />
+      <rect width="0.18560112" height="0.58361536" x="73.945175" y="19.404949" />
+    </g>
+    <text
+       style="font-weight:bold;font-size:3.70417px;font-family:Arial,sans-serif;text-anchor:middle;fill:#0000ff"
+       x="103.8968"
+       y="46.878181">COMPERE</text>
+  </g>
+
+  <!-- PEYRI (French center — advances against Acland, then forced back) -->
+  <g id="unit-peyri">
+    <animateTransform
+       attributeName="transform"
+       type="translate"
+       values="0,0; 0,0; -5.0,0.4; -5.0,0.4; 5.0,1.5; 11.5,2.5; 11.5,2.5; 0,0"
+       keyTimes="0; 0.18; 0.34; 0.46; 0.65; 0.85; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <animate
+       attributeName="opacity"
+       values="1; 1; 0.55; 0.55; 1"
+       keyTimes="0; 0.48; 0.68; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <g transform="rotate(-98.576037,92.747399,22.177835)" style="fill:#0000ff">
+      <rect width="2.9763265" height="1.0122708" x="72.556519" y="19.662544" />
+      <rect width="0.18560112" height="0.58361536" x="73.945175" y="19.404949" />
+    </g>
+    <text
+       style="font-weight:bold;font-size:3.70417px;font-family:Arial,sans-serif;text-anchor:middle;fill:#0000ff"
+       x="101.28996"
+       y="41.725735">PEYRI</text>
+  </g>
+
+  <!-- DIGONET + FRENCH CAVALRY (French right — attacks Cole, stopped by Ross's arrival, retreats) -->
+  <g id="unit-digonet-cavalry">
+    <animateTransform
+       attributeName="transform"
+       type="translate"
+       values="0,0; 0,0; -6.8,1.2; -6.8,1.2; 11.0,1.8; 11.0,1.8; 0,0"
+       keyTimes="0; 0.38; 0.56; 0.72; 0.88; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <animate
+       attributeName="opacity"
+       values="1; 1; 0.55; 0.55; 1"
+       keyTimes="0; 0.74; 0.88; 0.93; 1"
+       dur="12s"
+       repeatCount="indefinite" />
+    <!-- Digonet infantry -->
+    <g transform="rotate(-98.576037,90.450335,20.150807)" style="fill:#0000ff">
+      <rect width="2.9763265" height="1.0122708" x="72.556519" y="19.662544" />
+      <rect width="0.18560112" height="0.58361536" x="73.945175" y="19.404949" />
+    </g>
+    <!-- French Cavalry (9th Chasseurs) -->
+    <g transform="rotate(-110.54795,89.396391,22.184269)" style="fill:#0000ff">
+      <g transform="translate(0.15084249,-3.4326615)" style="fill:#0000ff">
+        <rect width="2.9763265" height="1.0122708" x="72.556519" y="19.662544" />
+        <rect width="0.18560112" height="0.58361536" x="73.945175" y="19.404949" />
+      </g>
+      <path style="fill:#ffffff" d="m 72.703837,16.22596 2.978258,-0.0023 0.0075,1.029428 z" />
+    </g>
+    <text
+       style="font-weight:bold;font-size:3.70417px;font-family:Arial,sans-serif;text-anchor:middle;fill:#0000ff"
+       x="103.02737"
+       y="37.453934">DIGONET</text>
+  </g>
+</svg>

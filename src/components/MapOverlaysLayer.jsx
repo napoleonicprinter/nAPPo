@@ -1,6 +1,7 @@
-import React, { useMemo, useEffect, useRef } from 'react';
+import React, { useMemo, useEffect, useRef, useState } from 'react';
 import { ImageOverlay, useMap } from 'react-leaflet';
 import { useAppContext, getAvailableSiteMaps } from '../context/AppContext';
+import { getMapFallbackUrls } from '../utils/imageUtils';
 import L from 'leaflet';
 
 const OverlayFitter = ({ overlays, siteToOpenPopup, serviceSheetMarkerToOpen, isMobileLike }) => {
@@ -37,6 +38,37 @@ const OverlayFitter = ({ overlays, siteToOpenPopup, serviceSheetMarkerToOpen, is
     return null;
 };
 
+const FallbackImageOverlay = ({ mapData }) => {
+    const candidates = useMemo(() => getMapFallbackUrls(mapData.url), [mapData.url]);
+    const [urlIndex, setUrlIndex] = useState(0);
+
+    useEffect(() => {
+        setUrlIndex(0);
+    }, [mapData.url]);
+
+    const currentUrl = candidates[urlIndex] || mapData.url;
+
+    const eventHandlers = useMemo(() => ({
+        error: () => {
+            setUrlIndex(prev => (prev + 1 < candidates.length ? prev + 1 : prev));
+        }
+    }), [candidates.length]);
+
+    if (!currentUrl) return null;
+
+    return (
+        <ImageOverlay
+            url={currentUrl}
+            bounds={mapData.bounds}
+            opacity={mapData.opacity !== undefined ? mapData.opacity : 1.0}
+            interactive={false} // Prevent intercepting clicks
+            className="crisp-overlay"
+            pane="overlayPane"
+            eventHandlers={eventHandlers}
+        />
+    );
+};
+
 const MapOverlaysLayer = () => {
     const { activeMapOverlays, allSites, siteToOpenPopup, serviceSheetMarkerToOpen, previewDevice } = useAppContext();
     const isMobileLike = previewDevice === 'mobile' || previewDevice === 'tablet';
@@ -63,15 +95,7 @@ const MapOverlaysLayer = () => {
         <>
             <OverlayFitter overlays={overlaysToRender} siteToOpenPopup={siteToOpenPopup} serviceSheetMarkerToOpen={serviceSheetMarkerToOpen} isMobileLike={isMobileLike} />
             {overlaysToRender.map(map => (
-                <ImageOverlay
-                    key={map.id}
-                    url={map.url}
-                    bounds={map.bounds}
-                    opacity={map.opacity !== undefined ? map.opacity : 1.0}
-                    interactive={false} // Prevent intercepting clicks
-                    className="crisp-overlay"
-                    pane="overlayPane"
-                />
+                <FallbackImageOverlay key={map.id} mapData={map} />
             ))}
         </>
     );
