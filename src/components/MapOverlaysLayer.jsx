@@ -42,10 +42,6 @@ const FallbackImageOverlay = ({ mapData }) => {
     const candidates = useMemo(() => getMapFallbackUrls(mapData.url), [mapData.url]);
     const [urlIndex, setUrlIndex] = useState(0);
 
-    useEffect(() => {
-        setUrlIndex(0);
-    }, [mapData.url]);
-
     const currentUrl = candidates[urlIndex] || mapData.url;
 
     const eventHandlers = useMemo(() => ({
@@ -95,7 +91,7 @@ const MapOverlaysLayer = () => {
         <>
             <OverlayFitter overlays={overlaysToRender} siteToOpenPopup={siteToOpenPopup} serviceSheetMarkerToOpen={serviceSheetMarkerToOpen} isMobileLike={isMobileLike} />
             {overlaysToRender.map(map => (
-                <FallbackImageOverlay key={map.id} mapData={map} />
+                <FallbackImageOverlay key={`${map.id}-${map.url || ''}`} mapData={map} />
             ))}
         </>
     );

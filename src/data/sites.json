@@ -3382,7 +3382,7 @@
             12.5595
           ]
         ],
-        "free": false
+        "free": true
       },
       {
         "id": "leipzig-phase1",
@@ -27180,6 +27180,48 @@
     "relatedSites": [
       {
         "id": "1439",
+        "title": "Birthplace"
+      }
+    ],
+    "createDate": "2026-12-20"
+  },
+  {
+    "id": "1444",
+    "name": "Lieutenant Piotr Bogucki's birthplace",
+    "date": "1778-11-23",
+    "category": "Birthplace",
+    "significance": 1,
+    "location": "Zonia, Sobolów",
+    "country": "Poland",
+    "description": "Baptized as Petrus on November 30, 1778, Piotr Bogucki was born in house number 1 in the town of Zina to Polish noble parents Gabriel Bogucki and Magdalena Pieniążek of the Krzywda coat of arms. After fighting in Prussia, he joined Napoleon's 1st Polish Light Cavalry Regiment of the Imperial Guard in May 1807 and rose to second lieutenant within ten months. Deployed to Spain in 1808, he distinguished himself in actions at Medina de Pomar, Somosierra, and Santa Cruz de la Zarza before being murdered in Valladolid in January 1809. (Research by Miguel Ángel García García)",
+    "more_info_link": "https://www.batalladetrafalgar.com/2026/12/el-oficial-polaco-de-los-chevau-legers.html?lr=1797719657542",
+    "latitude": 49.889865,
+    "longitude": 20.360481,
+    "image": "Zonia.webp",
+    "relatedSites": [
+      {
+        "id": "1445",
+        "title": "Burrial site in Spain"
+      }
+    ],
+    "createDate": "2026-12-20"
+  },
+  {
+    "id": "1445",
+    "name": "Lieutenant Piotr Bogucki's grave",
+    "date": "1809-01-07",
+    "category": "Grave site",
+    "significance": 1,
+    "location": "Laguna de Duero, Valladolid",
+    "country": "Spain",
+    "description": "On January 7th 1809, while riding ahead alone to arrange billeting for his regiment between Valladolid and Laguna de Duero, Piotr Bogucki stopped to ask two locals from Boecillo—Mateo Sanz and Vicente \"el Crudo\"—for directions. During the conversation, the men fatally stabbed him in the back and continued attacking him after he fell from his horse, fleeing only when other French troops approached. On January 8, 1809, Bogucki was buried with full military honors in the main chapel of the parish church of Nuestra Señora de la Asunción in Laguna de Duero. There is no known gravestone for his burial, and after the church was remodeled and reoriented between 1956 and 1958, the site of the original main chapel became the area of the current main entrance, with no record of whether his remains were exhumed or reburied elsewhere. (Research by Miguel Ángel García García)",
+    "more_info_link": "https://www.batalladetrafalgar.com/2026/12/el-oficial-polaco-de-los-chevau-legers.html?lr=1797719657542",
+    "latitude": 41.583283,
+    "longitude": -4.722,
+    "image": "Laguna_Duero.webp",
+    "relatedSites": [
+      {
+        "id": "1444",
         "title": "Birthplace"
       }
     ],
