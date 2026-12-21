@@ -5308,5 +5308,23 @@
     "description": "General Jean Léonor François Le Marois, a prominent French cavalry general, Count of the Empire, and longtime aide-de-camp to Napoleon Bonaparte, died in Paris on October 14th 1836, he was laid to rest in this historic Parisian Montmartre Cemetery.",
     "flower_link": "https://es.findagrave.com/memorial/192615032/jean-le_marois/flower",
     "siteId": 1441
+  },
+  {
+    "id": "624",
+    "title": "Battle of Sahagún",
+    "date": "1808-12-21",
+    "location": "Sahagú, León,Spain",
+    "description": "Fought on December 21, 1808, during the Peninsular War, the Battle of Sahagún was a decisive cavalry clash in northwestern Spain. Despite being outnumbered nearly two to one, Major-General Lord Henry Paget led 400 British 15th Hussars in a surprise dawn charge across snowy ground against General César Alexandre Debelle's French brigade. The British swiftly broke the stationary French lines, capturing over a hundred prisoners with minimal losses in one of the most celebrated British cavalry victories of the Napoleonic Wars.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Sahag%C3%BAn",
+    "siteId": 1446
+  },
+  {
+    "id": "625",
+    "title": "Battle of Molins de Rei",
+    "date": "1808-12-21",
+    "location": "Molins de Rei, Catalonia, Spain",
+    "description": "Fought on December 21, 1808, the Battle of Molins de Rei was a decisive French victory during the Peninsular War near Barcelona, Spain. Commanding a Franco-Italian corps of roughly 18,000 men, General Laurent de Gouvion Saint-Cyr crossed the Llobregat River to assault the entrenched Spanish defensive line led by General Theodor von Reding and the Count of Caldagués. Saint-Cyr executed a flanking maneuver that shattered the Spanish right wing and forced a chaotic retreat, inflicting over 2,200 casualties and captures while seizing 25 artillery pieces to secure French control around Barcelona.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Molins_de_Rei",
+    "siteId": 1447
   }
 ]

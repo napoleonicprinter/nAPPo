@@ -27226,5 +27226,53 @@
       }
     ],
     "createDate": "2026-12-20"
+  },
+  {
+    "id": "1446",
+    "name": "Battlefield of Sahagún",
+    "date": "1808-12-21",
+    "category": "Battle site",
+    "significance": 1,
+    "location": "Sahagún, León",
+    "country": "Spain",
+    "description": "Fought on December 21, 1808, during the Peninsular War, the Battle of Sahagún was a decisive cavalry clash in northwestern Spain. Despite being outnumbered nearly two to one, Major-General Lord Henry Paget led 400 British 15th Hussars in a surprise dawn charge across snowy ground against General César Alexandre Debelle's French brigade. The British swiftly broke the stationary French lines, capturing over a hundred prisoners with minimal losses in one of the most celebrated British cavalry victories of the Napoleonic Wars.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Sahag%C3%BAn",
+    "latitude": 42.372135,
+    "longitude": -5.008158,
+    "image": "Sahagun.webp",
+    "victor": "Britain",
+    "defeated": "France",
+    "commander_Loss": "César Alexandre Debelle",
+    "commander_Victor": "Henry William Paget",
+    "special": "Peninsular War",
+    "createDate": "2026-12-01"
+  },
+  {
+    "id": "1447",
+    "name": "Battlefield of Molins de Rei",
+    "date": "1808-12-21",
+    "category": "Battle site",
+    "significance": 2,
+    "location": "Molins de Rei, Catalunia",
+    "country": "Spain",
+    "description": "Fought on December 21, 1808, the Battle of Molins de Rei was a decisive French victory during the Peninsular War near Barcelona, Spain. Commanding a Franco-Italian corps of roughly 18,000 men, General Laurent de Gouvion Saint-Cyr crossed the Llobregat River to assault the entrenched Spanish defensive line led by General Theodor von Reding and the Count of Caldagués. Saint-Cyr executed a flanking maneuver that shattered the Spanish right wing and forced a chaotic retreat, inflicting over 2,200 casualties and captures while seizing 25 artillery pieces to secure French control around Barcelona.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Molins_de_Rei",
+    "latitude": 41.380700,
+    "longitude": 2.014139,
+    "image": "Molino_del_rey.webp",
+    "victor": "France",
+    "defeated": "Spain",
+    "commander_Loss": [
+      "Juan de Vives",
+      "Theodor von Reding",
+      "Raimundo Caldagues "
+    ],
+    "commander_Victor": [
+      "Laurent Gouvion Saint-Cyr",
+      "Joseph Souham",
+      " Joseph Chabran"
+    ],
+    "special": "Guerra de Independencia",
+    "createDate": "2026-12-01"
   }
 ]
