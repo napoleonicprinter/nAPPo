@@ -27294,5 +27294,25 @@
     "commander_Victor": "Auguste Colbert",
     "special": "Peninsular War",
     "createDate": "2026-12-21"
+  },
+  {
+    "id": "1449",
+    "name": "Battlefield of Benavente",
+    "date": "1808-12-29",
+    "category": "Battle site",
+    "significance": 1,
+    "location": "Benavente, Zamora",
+    "country": "Spain",
+    "description": "Fought on December 29, 1808, during Sir John Moore's winter retreat to Corunna in the Peninsular War, the Battle of Benavente was a decisive rearguard cavalry victory in northwestern Spain. After General Charles Lefebvre-Desnouettes led an elite cavalry force of Napoleon's Imperial Guard across the swollen Esla River, British and King's German Legion hussars under Major-General Lord Henry Paget launched a fierce counterattack. The Allied horsemen shattered the French squadrons and drove them back across the river, capturing General Lefebvre-Desnouettes himself in a major boost to British morale.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Benavente",
+    "latitude": 41.985418,
+    "longitude": -5.655342,
+    "image": "Benavente.webp",
+    "victor": "Britain",
+    "defeated": "France",
+    "commander_Loss": "Charles Lefebvre-Desnouettes",
+    "commander_Victor": "Henry William Paget",
+    "special": "Peninsular War",
+    "createDate": "2026-12-21"
   }
 ]
