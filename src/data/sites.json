@@ -2212,7 +2212,7 @@
       "Guerra de Independencia",
       "Peninsular War"
     ],
-    "maps_OFF": [
+    "maps": [
       {
         "id": "somosierra",
         "name": "Phase 1",
