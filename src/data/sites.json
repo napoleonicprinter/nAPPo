@@ -9702,7 +9702,7 @@
     "name": "Battle of Friedland",
     "category": "Artwork",
     "significance": 2,
-    "location": "Chateau de Versailles, Versailles",
+    "location": "Chateau de Versailles, Aile du Midi-Salles du Consulat et de l'Empire, Versailles",
     "country": "France",
     "description": "This artwork by Horace Vernet, represents Napoleon at the Battle of Friedland giving instructions to general Nicolas Oudinot. It is exhibited in the Hall of Battles in the Palace of Versailles.",
     "latitude": 48.80489,
@@ -27332,5 +27332,171 @@
     "commander_Victor": "Henry William Paget",
     "special": "Peninsular War",
     "createDate": "2026-12-21"
+  },
+  {
+    "id": "1450",
+    "name": "Napoleon Crossing the Alps",
+    "year": "1803",
+    "category": "Artwork",
+    "significance": 3,
+    "location": "Belvedere Palace, Vienna",
+    "country": "Austria",
+    "description": "Painted between 1802 and 1803 for the Cisalpine Republic in Milan, this fourth version is the one shown in your image. It contrasts a bright red billowing cloak against a pale, nearly white horse. After Napoleon's defeat, Austrian forces confiscated the painting from Milan in 1816 and transported it to Vienna, where it entered the imperial collection and now hangs in the Belvedere.",
+    "site_link": "https://sammlung.belvedere.at/objects/7889/napoleon-am-groen-st-bernhard?ctx=678d0a538c724861019aaba6c33423036e54c2e3&idx=2",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps",
+    "latitude": 48.191475,
+    "longitude": 16.380932,
+    "image": "Napoleon_Alps_4.webp",
+    "relatedSites": [
+      {
+        "id": "1451",
+        "title": "Original version - Malmaison"
+      },
+      {
+        "id": "1452",
+        "title": "1st version - Charlottenburg"
+      },
+      {
+        "id": "1453",
+        "title": "2nd version - Versailles"
+      },
+      {
+        "id": "1454",
+        "title": "4th version - Versailles"
+      }
+    ],
+    "createDate": "2026-12-27"
+  },
+  {
+    "id": "1451",
+    "name": "Napoleon Crossing the Alps - Original",
+    "year": "1801",
+    "category": "Artwork",
+    "significance": 3,
+    "location": "Château de Malmaison, Rueil-Malmaison",
+    "country": "France",
+    "description": "Completed in January 1801, this original version was commissioned by King Charles IV of Spain to hang in the Royal Palace of Madrid. It portrays a youthful Napoleon wrapped in a sweeping golden-orange cloak atop a black-and-white piebald horse. In 1812, Napoleon's brother Joseph took the canvas when fleeing Spain, eventually bringing it to his estate in New Jersey before it was donated to the French state and installed at Malmaison in 1949.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps",
+    "latitude": 48.870554,
+    "longitude": 2.167084,
+    "image": "Napoleon_Alps_1.webp",
+    "relatedSites": [
+      {
+        "id": "1452",
+        "title": "1st version - Charlottenburg"
+      },
+      {
+        "id": "1453",
+        "title": "2nd version - Versailles"
+      },
+      {
+        "id": "1450",
+        "title": "3rd version - Belvedere"
+      },
+      {
+        "id": "1454",
+        "title": "4th version - Versailles"
+      }
+    ],
+    "createDate": "2026-12-27"
+  },
+  {
+    "id": "1452",
+    "name": "Napoleon Crossing the Alps",
+    "year": "1801",
+    "category": "Artwork",
+    "significance": 3,
+    "location": "Charlottenburg Palace, Berlin",
+    "country": "Germany",
+    "description": "Painted in 1801 for Napoleon’s own residence at the Château de Saint-Cloud, this second version features a dramatic red cloak paired with a rich chestnut horse and traces of snow on the rocky ground. During the fall of the First French Empire in 1814, Prussian soldiers under Field Marshal Blücher seized the canvas from Saint-Cloud and presented it to King Frederick William III of Prussia, bringing it to Berlin.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps",
+    "latitude": 52.520954,
+    "longitude": 13.295672,
+    "image": "Napoleon_Alps_2.webp",
+    "relatedSites": [
+      {
+        "id": "1451",
+        "title": "Original version - Malmaison"
+      },
+      {
+        "id": "1453",
+        "title": "2nd version - Versailles"
+      },
+      {
+        "id": "1450",
+        "title": "3rd version - Belvedere"
+      },
+      {
+        "id": "1454",
+        "title": "4th version - Versailles"
+      }
+    ],
+    "createDate": "2026-12-27"
+  },
+  {
+    "id": "1453",
+    "name": "Napoleon Crossing the Alps",
+    "year": "1802",
+    "category": "Artwork",
+    "significance": 3,
+    "location": "Chateau de Versailles, Aile du Midi-Salles du Consulat et de l'Empire, Versailles",
+    "country": "France",
+    "description": "Created in 1802, this third canvas was commissioned for the library of the Hôtel des Invalides in Paris, a historic complex for French war veterans. In this iteration, Napoleon wears a vibrant red cloak while riding a dapple-grey horse, and his facial features appear slightly more mature with shorter hair. Following the Bourbon Restoration in 1814, the painting was removed from display and eventually transferred to the national collection at the Palace of Versailles.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps",
+    "latitude": 48.80346,
+    "longitude": 2.12080,
+    "image": "Napoleon_Alps_3.webp",
+    "relatedSites": [
+      {
+        "id": "1451",
+        "title": "Original version - Malmaison"
+      },
+      {
+        "id": "1452",
+        "title": "1st version - Charlottenburg"
+      },
+      {
+        "id": "1450",
+        "title": "3rd version - Belvedere"
+      },
+      {
+        "id": "1454",
+        "title": "4th version - Versailles"
+      }
+    ],
+    "createDate": "2026-12-27"
+  },
+  {
+    "id": "1454",
+    "name": "Napoleon Crossing the Alps",
+    "year": "1805",
+    "category": "Artwork",
+    "significance": 3,
+    "location": "Chateau de Versailles, Aile du Midi-Salles du Consulat et de l'Empire, Versailles",
+    "country": "France",
+    "description": "Completed around 1803–1805, this final version was never commissioned by a patron; instead, David painted it to keep in his own studio. It returns to the golden-orange cloak of the original Malmaison canvas, paired with a piebald horse, a black collar, and a slightly more subdued sky. David's daughter later gifted the painting to Napoleon’s nephew, and the French state purchased it from Prince Napoléon in 1979 to join the third version at Versailles.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps",
+    "latitude": 48.80346,
+    "longitude": 2.12080,
+    "image": "Napoleon_Alps_3.webp",
+    "relatedSites": [
+      {
+        "id": "1451",
+        "title": "Original version - Malmaison"
+      },
+      {
+        "id": "1452",
+        "title": "1st version - Charlottenburg"
+      },
+      {
+        "id": "1453",
+        "title": "2nd version - Versailles"
+      },
+      {
+        "id": "1450",
+        "title": "3th version - Belvedere"
+      }
+    ],
+    "createDate": "2026-12-27"
   }
 ]
