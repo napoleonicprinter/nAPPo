@@ -424,24 +424,6 @@
         "title": "5-Canvas by H.Vernet"
       }
     ],
-    "maps": [
-      {
-        "id": "somosierra",
-        "name": "Phase 1",
-        "url": "Somosierra.svg",
-        "bounds": [
-          [
-            41.130733,
-            -3.623084
-          ],
-          [
-            41.189261,
-            -3.535554
-          ]
-        ],
-        "free": false
-      }
-    ],
     "createDate": "2025-02-26"
   },
   {
@@ -2229,6 +2211,24 @@
       "arc",
       "Guerra de Independencia",
       "Peninsular War"
+    ],
+    "maps": [
+      {
+        "id": "somosierra",
+        "name": "Phase 1",
+        "url": "Somosierra.svg",
+        "bounds": [
+          [
+            41.130733,
+            -3.623084
+          ],
+          [
+            41.189261,
+            -3.535554
+          ]
+        ],
+        "free": false
+      }
     ],
     "relatedSites": [
       {
