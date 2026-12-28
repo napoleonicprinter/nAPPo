@@ -1,6 +1,45 @@
 [
   {
-    "id": 38,
+    "id": 1,
+    "name": "Letizia Bonaparte, Mère de Napoléon",
+    "date": "2027-01-01",
+    "month": "January",
+    "country": "France",
+    "venue": "Château de Bois-Préau, Rueil-Malmaison",
+    "organizer": "Musée national des châteaux de Malmaison et Bois-Préau",
+    "description": "Until February 15th 2027. The first major exhibition dedicated to Napoleon's mother, featuring portraits, period furniture, and personal belongings tracing her life from Corsica to exile.",
+    "moreInfo": "https://musees-nationaux-malmaison.fr/chateau-malmaison/agenda/evenement/letizia-bonaparte",
+    "image": "https://raw.githubusercontent.com/napoleonicprinter/nAPPo/refs/heads/main/public/assets/images/Shows/Letizia.webp",
+    "category": "Exhibition"
+  },
+  {
+    "id": 2,
+    "name": "L’œuvre de paix de Napoléon 1er",
+    "date": "2027-01-08",
+    "month": "January",
+    "country": "France",
+    "venue": "Amphithéâtre Salle Municipale des Fêtes, Moulins",
+    "organizer": "Souvenir Napoléonien",
+    "description": "A talk by historian Alain Pigeard exploring Napoleon's administrative reforms, including the creation of the prefectural system.",
+    "moreInfo": "https://www.lesouvenirnapoleonien.fr/event/loeuvre-de-paix-de-napoleon-1er-par-alain-pigeard/",
+    "image": "https://raw.githubusercontent.com/napoleonicprinter/nAPPo/refs/heads/main/public/assets/images/Shows/Paix.webp",
+    "category": "Lecture"
+  },
+  {
+    "id": 3,
+    "name": "Journée Eugénie et Létizia à Rueil-Malmaison",
+    "date": "2027-01-11",
+    "month": "January",
+    "country": "France",
+    "venue": "Délégation Paris-IDF, Rueil-Malmaison",
+    "organizer": "Souvenir Napoléonien",
+    "description": "La journée débutera à l'ancienne mairie de Rueil par la visite de l'exposition sur l'impératrice Eugénie, guidée par l'historien David Chanteranne (RSN). Nous rejoindrons ensuite l'église Saint-Pierre-Saint-Paul pour voir la crypte de l'impératrice Joséphine et de la reine Hortense, avant de terminer au château de Bois-Préau avec l'exposition consacrée à Létizia Bonaparte, mère de Napoléon Ier.",
+    "moreInfo": "https://www.lesouvenirnapoleonien.fr/event/journee-eugenie-et-letizia-a-rueil-malmaison-le-11-janvier-2027/",
+    "image": "https://raw.githubusercontent.com/napoleonicprinter/nAPPo/refs/heads/main/public/assets/images/Shows/Letizia2.webp",
+    "category": "Exhibition"
+  }
+  {
+    "id": 4,
     "name": "IV JORNADAS SOBRE GUERRAS NAPOLEÓNICAS",
     "date": "2027-04-27",
     "month": "April",
