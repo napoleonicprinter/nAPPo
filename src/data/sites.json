@@ -27498,5 +27498,45 @@
       }
     ],
     "createDate": "2026-12-27"
+  },
+  {
+    "id": "1455",
+    "name": "María Walewska portrait",
+    "year": "1810",
+    "category": "Artwork",
+    "significance": 2,
+    "location": "Musée de l'Armée, Paris",
+    "country": "France",
+    "description": "Painted around 1810 by François Gérard, this full-length (2.41m x 1.62m) oil portrait depicts Marie Laczinska (Countess Walewska, later Countess d'Ornano) and is housed at the Musée de l'Armée in Paris. Likely commissioned by Napoleon I, the painting captures her in a graceful, modest pose inside a neoclassical setting overlooking a park and lake. Renowned for its psychological depth and delicate rendering of luxurious fabrics and pearly skin, the work was bequeathed to the museum in 1986 by the descendants of her second husband, Marshal Philippe-Antoine d’Ornano.",
+    "latitude": 48.85642,
+    "longitude": 2.31326,
+    "image": "Walewska_canvas2.webp",
+    "relatedSites": [
+      {
+        "id": "1456",
+        "title": "Small version"
+      }
+    ],
+    "createDate": "2026-12-29"
+  },
+  {
+    "id": "1456",
+    "name": "María Walewska portrait",
+    "year": "1810",
+    "category": "Artwork",
+    "significance": 2,
+    "location": "Château de Versailles, Versailles",
+    "country": "France",
+    "description": "This second version,  is a smaller studio replica or modello painted in oil on canvas in 1812, measuring just 32 by 23 centimeters. Housed in the collection of the Palace of Versailles (Inventory Number 4844), this reduced copy faithfully reproduces the composition of the original work—a common practice in Gérard's studio to keep a record of major commissions or provide intimate versions for royal and imperial collections.",
+    "latitude": 48.80489,
+    "longitude": 2.12042,
+    "image": "Walewska_canvas1.webp",
+    "relatedSites": [
+      {
+        "id": "1455",
+        "title": "Original version"
+      }
+    ],
+    "createDate": "2026-12-29"
   }
 ]
