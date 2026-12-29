@@ -14983,6 +14983,12 @@
     "latitude": 50.84616,
     "longitude": 17.27725,
     "image": "Rodziny.webp",
+    "relatedSites": [
+      {
+        "id": "1457",
+        "title": "Memorial"
+      }
+    ]
     "createDate": "2025-08-19"
   },
   {
@@ -18999,7 +19005,7 @@
     "significance": 1,
     "year": "1992",
     "date": "1992-10-07",
-    "location": "Lisbon",
+    "location": "Porto",
     "country": "Portugal",
     "description": "The Duke of Wellington bust was erected on October 7th 1992 in front of the British Hospital. It was sculpted by artist David Norris in 1967 and presented as a gift by the British Historical Society of Portugal.",
     "latitude": 41.147602,
@@ -27538,5 +27544,70 @@
       }
     ],
     "createDate": "2026-12-29"
+  },
+  {
+    "id": "1457",
+    "name": "Statue of Field Marshal Ludwig Yorck von Wartenburg",
+    "year": "1855",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Berlin",
+    "country": "Germany",
+    "description": "Located at Bebelplatz, Mitte, Berlin, this monument honors Field Marshal Ludwig Yorck von Wartenburg with a bronze statue made between 1840 and 1855 by Christian Daniel Rauch, initially erected in front of Unter den Linden Avenue, then installed in 1963 on its current site.",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Yorck_Memorial,_Berlin",
+    "latitude": 52.5166,
+    "longitude": 13.39591,
+    "image": "Yorck_Memorial.webp",
+    "relatedSites": [
+      {
+        "id": "754",
+        "title": "Mausoleum"
+      }
+    ],
+    "createDate": "2026-12-30"
+  },
+  {
+    "id": "1458",
+    "name": "Equestrian Statue of Arthur Wellesley, Duke of Wellington",
+    "year": "1844",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Glasgow",
+    "country": "Scotland",
+    "description": "Located at Queen Street, Glasgow, this monument honors Arthur Wellesley, Duke of Wellington with a bronze equestrian statue, work of Carlo Marochetti, erected in 1844, traditionally covered since the 1980s by a plastic traffic cone.",
+    "latitude": 55.86011,
+    "longitude": -4.25202,
+    "image": "Wellington_Glasgow.webp",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Equestrian_statue_of_the_Duke_of_Wellington,_Glasgow",
+    "createDate": "2026-12-30"
+  },
+  {
+    "id": "1459",
+    "name": "Equestrian Statue of Arthur Wellesley, Duke of Wellington",
+    "date": "1852-06-18",
+    "category": "Monument",
+    "significance": 2,
+    "location": "Edinburgh",
+    "country": "Scotland",
+    "description": "Located at Waterloo Square (Princes Street), Edinburgh, this monument honors Arthur Wellesley, Duke of Wellington with a bronze equestrian statue of the Duke on his horse Copenhagen, made by John Steell, inaugurated on June 18, 1852.",
+    "latitude": 55.95349,
+    "longitude": -3.18916,
+    "image": "Wellington_Edimburg.webp",
+    "createDate": "2026-12-30"
+  },
+  {
+    "id": "1460",
+    "name": "Equestrian Statue of Arthur Wellesley, Duke of Wellington",
+    "year": "1888",
+    "category": "Monument",
+    "significance": 2,
+    "location": "London",
+    "country": "England",
+    "description": "Sculpted by Sir Joseph Edgar Boehm and unveiled in 1888, the monument depicts Wellington astride his warhorse, Copenhagen, facing his former home at Apsley House.",
+    "latitude": 51.513494,
+    "longitude": -0.088412,
+    "image": "Wellington_London.webp",
+    "wikipedia_link": "https://en.wikipedia.org/wiki/Equestrian_statue_of_the_Duke_of_Wellington,_City_of_London",
+    "createDate": "2026-12-30"
   }
 ]

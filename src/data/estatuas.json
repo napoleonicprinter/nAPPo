@@ -1415,47 +1415,5 @@
 "longitude": 9.07935,
 "image": ".webp",
 "createDate": "2026-12-07"
-},
-{
-"id": "1508",
-"name": "Equestrian Statue of Arthur Wellesley, Duke of Wellington",
-"date": "1852-06-18",
-"category": "Monument",
-"significance": 2,
-"location": "Edinburgh",
-"country": "United Kingdom",
-"description": "Located at Waterloo Square (Princes Street), Edinburgh, this monument honors Arthur Wellesley, Duke of Wellington with a bronze equestrian statue of the Duke on his horse Copenhagen, made by John Steell, inaugurated on June 18, 1852.",
-"latitude": 55.95349,
-"longitude": -3.18916,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
-"id": "1509",
-"name": "Equestrian Statue of Arthur Wellesley, Duke of Wellington",
-"year": "1844",
-"category": "Monument",
-"significance": 2,
-"location": "Glasgow",
-"country": "United Kingdom",
-"description": "Located at Queen Street, Glasgow, this monument honors Arthur Wellesley, Duke of Wellington with a bronze equestrian statue, work of Carlo Marochetti, erected in 1844, traditionally covered since the 1980s by a plastic traffic cone.",
-"latitude": 55.86011,
-"longitude": -4.25202,
-"image": ".webp",
-"createDate": "2026-12-07"
-},
-{
-"id": "1510",
-"name": "Statue of Field Marshal Ludwig Yorck von Wartenburg",
-"year": "1855",
-"category": "Monument",
-"significance": 2,
-"location": "Berlin",
-"country": "Germany",
-"description": "Located at Bebelplatz, Mitte, Berlin, this monument honors Field Marshal Ludwig Yorck von Wartenburg with a bronze statue made between 1840 and 1855 by Christian Daniel Rauch, initially erected in front of Unter den Linden Avenue, then installed in 1963 on its current site.",
-"latitude": 52.5166,
-"longitude": 13.39591,
-"image": ".webp",
-"createDate": "2026-12-07"
 }
 ]
