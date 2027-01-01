@@ -27621,8 +27621,8 @@
     "location": "Amberg",
     "country": "Germany",
     "description": "On 13 April 1809, during the opening days of the War of the Fifth Coalition, a sharp rearguard action took place near Amberg in Bavaria between advancing Austrian forces and French troops. An Austrian vanguard from Feldmarschall-Leutnant Heinrich von Bellegarde’s I Armeekorps—including elements of the 8th Jäger Battalion—clashed with the rearguard of Marshal Louis-Nicolas Davout’s III Corps, primarily drawn from General Louis Friant’s division, as the French withdrew southward toward the Danube. The engagement ended in a minor Austrian tactical success, pushing the French rearguard back toward their main body, though Friant’s forces maintained cohesion and successfully continued their strategic withdrawal to Regensburg.",
-    "latitude": 49.416186,
-    "longitude": 11.791279,
+    "latitude": 49.411995,
+    "longitude": 11.778829,
     "image": "Amberg.webp",
     "createDate": "2027-01-01",
     "special": "5",
@@ -27637,7 +27637,7 @@
     "maps": [
       {
         "id": "amberg",
-        "name": "Amberg 1: 6:00",
+        "name": "Phase 1: 6:00",
         "url": "Amberg.svg",
         "bounds": [
           [
@@ -27652,5 +27652,20 @@
         "free": false
       }
     ]
+  },
+  {
+    "id": "1462",
+    "name": "Joaquín de Miranda y Gayoso's birthplace",
+    "year": "1756",
+    "category": "Birthplace",
+    "significance": 1,
+    "location": "Pontevedra",
+    "country": "Spain",
+    "description": "Born in Pontevedra, Spain, in 1756 (exact date unrecorded), Brigadier Joaquín Miranda Gayoso, the 5th Count of San Román, played a prominent role in the early stages of the Peninsular War. Initially stationed in Denmark with the Spanish Division of the North under the Marquis of La Romana as colonel of the Princesa Infantry Regiment, he took part in the 1808 evacuation that returned these veteran troops to Spain to fight against Napoleon. Upon landing in northern Spain, he was promoted to brigadier and given command of the vanguard/division attached to General Joaquín Blake’s Army of the Left. During the Battle of Espinosa de los Monteros (November 10–11, 1808), he led fierce bayonet counterattacks to hold the Spanish right flank against Marshal Victor's forces, where he was mortally wounded and died on November 12, 1808.",
+    "latitude": 42.432690,
+    "longitude": -8.645344,
+    "image": "Pazo_roman.webp",
+    "wikipedia_link": "https://es.wikipedia.org/wiki/Pazo_de_los_Condes_de_San_Rom%C3%A1n",
+    "createDate": "2027-01-01"
   }
 ]
