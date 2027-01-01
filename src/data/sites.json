@@ -5134,6 +5134,8 @@
     "wikipedia_link": "https://en.wikipedia.org/wiki/Battle_of_Abensberg",
     "createDate": "2025-03-22",
     "special": "5",
+    "victor": "France",
+    "defeated": "Austria",
     "commander_Victor": [
       "Napoleon"
     ],
@@ -27609,5 +27611,46 @@
     "image": "Wellington_London.webp",
     "wikipedia_link": "https://en.wikipedia.org/wiki/Equestrian_statue_of_the_Duke_of_Wellington,_City_of_London",
     "createDate": "2026-12-30"
+  },
+  {
+    "id": "1461",
+    "name": "Battlefield of Amberg",
+    "category": "Battle site",
+    "significance": 1,
+    "date": "1809-04-13",
+    "location": "Amberg",
+    "country": "Germany",
+    "description": "On 13 April 1809, during the opening days of the War of the Fifth Coalition, a sharp rearguard action took place near Amberg in Bavaria between advancing Austrian forces and French troops. An Austrian vanguard from Feldmarschall-Leutnant Heinrich von Bellegarde’s I Armeekorps—including elements of the 8th Jäger Battalion—clashed with the rearguard of Marshal Louis-Nicolas Davout’s III Corps, primarily drawn from General Louis Friant’s division, as the French withdrew southward toward the Danube. The engagement ended in a minor Austrian tactical success, pushing the French rearguard back toward their main body, though Friant’s forces maintained cohesion and successfully continued their strategic withdrawal to Regensburg.",
+    "latitude": 49.416186,
+    "longitude": 11.791279,
+    "image": "Amberg.webp",
+    "createDate": "2027-01-01",
+    "special": "5",
+    "victor": "Austria",
+    "defeated": "France",
+    "commander_Victor": [
+      "Johann Fresnel"
+    ],
+    "commander_Loss": [
+      "Louis Friant"
+    ],
+    "maps": [
+      {
+        "id": "amberg",
+        "name": "Amberg 1: 6:00",
+        "url": "Amberg.svg",
+        "bounds": [
+          [
+            49.379845,
+            11.736057
+          ],
+          [
+            49.473839,
+            11.895532
+          ]
+        ],
+        "free": false
+      }
+    ]
   }
 ]
