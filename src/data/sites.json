@@ -22944,6 +22944,7 @@
     "name": "Second Battle of Vitebsk",
     "category": "Battle site",
     "significance": 2,
+    "year": 1812,
     "date": "1812-11-07",
     "location": "Vitebsk",
     "country": "Belarus",
@@ -23361,6 +23362,7 @@
     "name": "Gridnevo Battlefield",
     "category": "Battle site",
     "significance": 2,
+    "year": 1812,
     "date": "1812-09-04",
     "location": "Gridnevo, Moscow Óblast",
     "country": "Russia",
@@ -24159,7 +24161,7 @@
     "id": "1268",
     "name": "Engagement of Reinhausen",
     "date": "1809-04-17",
-    "year": "1089",
+    "year": "1809",
     "category": "Battle site",
     "significance": 1,
     "location": "Regensburg, Bavaria",
@@ -27256,6 +27258,7 @@
   {
     "id": "1446",
     "name": "Battlefield of Sahagún",
+    "year": 1808,
     "date": "1808-12-21",
     "category": "Battle site",
     "significance": 1,
@@ -27276,6 +27279,7 @@
   {
     "id": "1447",
     "name": "Battlefield of Molins de Rei",
+    "year": 1808,
     "date": "1808-12-21",
     "category": "Battle site",
     "significance": 2,
@@ -27304,6 +27308,7 @@
   {
     "id": "1448",
     "name": "Battlefield of Cacabelos",
+    "year": 1809,
     "date": "1809-01-03",
     "category": "Battle site",
     "significance": 1,
@@ -27324,6 +27329,7 @@
   {
     "id": "1449",
     "name": "Battlefield of Benavente",
+    "year": 1808,
     "date": "1808-12-29",
     "category": "Battle site",
     "significance": 1,
@@ -27617,6 +27623,7 @@
     "name": "Battlefield of Amberg",
     "category": "Battle site",
     "significance": 1,
+    "year": 1809,
     "date": "1809-04-13",
     "location": "Amberg",
     "country": "Germany",
@@ -27667,5 +27674,89 @@
     "image": "Pazo_roman.webp",
     "wikipedia_link": "https://es.wikipedia.org/wiki/Pazo_de_los_Condes_de_San_Rom%C3%A1n",
     "createDate": "2027-01-01"
+  },
+  {
+    "id": "1463",
+    "name": "Battlefield of Hirschau",
+    "category": "Battle site",
+    "significance": 1,
+    "date": "1809-04-11",
+    "year": "1809",
+    "location": "Hirschau",
+    "country": "Germany",
+    "description": "The Action of Hirschau took place on April 11, 1809, during the opening days of the War of the Fifth Coalition. Advancing from Bohemia into the Upper Palatinate of Bavaria, Austrian forces from the I and II Armeekorps under the overall command of General of Cavalry Heinrich von Bellegarde clashed with French rearguard elements of Marshal Louis-Nicolas Davout's III Corps, led locally by General of Division Louis Friant. In a sharp skirmish, the numerically superior Austrians forced the French detachment to conduct a fighting withdrawal toward Amberg, resulting in a tactical Austrian victory that allowed Bellegarde to continue his advance toward the Danube.",
+    "latitude": 49.541882,
+    "longitude": 11.935892,
+    "image": "Hirscahu.webp",
+    "createDate": "2027-01-01",
+    "special": "5",
+    "victor": "Austria",
+    "defeated": "France",
+    "commander_Victor": [
+      "Josef Steffanini"
+    ],
+    "commander_Loss": [
+      "Louis Friant"
+    ],
+    "maps_off": [
+      {
+        "id": "hirschau",
+        "name": "Phase 1",
+        "url": "Hirschau.svg",
+        "bounds": [
+          [
+            49.516704,
+            11.863018
+          ],
+          [
+            49.552364,
+            11.966252
+          ]
+        ],
+        "free": false
+      }
+    ]
+  },
+  {
+    "id": "1464",
+    "name": "Battlefield of Ursensollen",
+    "category": "Battle site",
+    "significance": 1,
+    "date": "1809-04-14",
+    "year": "1809",
+    "location": "Kastl",
+    "country": "Germany",
+    "description": "The Action at Ursensollen took place on April 14, 1809, in the Upper Palatinate of Bavaria during the opening phase of the Danube Campaign. As Marshal Louis-Nicolas Davout’s French III Corps consolidated south toward Regensburg, General Louis Friant’s division (supported by elements of General Pierre-Antoine Pajol’s light cavalry) fought a sharp rearguard and screening engagement against the advancing Austrian vanguard of Count Heinrich von Bellegarde’s I Corps (with forward elements led by Generalmajor Josef von Fresnel). The action ended in a successful French delaying outcome: Friant’s troops checked the Austrian advance long enough to cover III Corps' withdrawal toward the Danube, allowing Davout to keep his forces intact and link up with Napoleon’s main army days later.",
+    "latitude": 49.38648,
+    "longitude": 11.710601,
+    "image": "Ursensollen.webp",
+    "createDate": "2027-01-02",
+    "special": "5",
+    "victor": "France",
+    "defeated": "Austria",
+    "commander_Loss": [
+      "Johann Fresnel"
+    ],
+    "commander_Victor": [
+      "Louis Friant"
+    ],
+    "maps_off": [
+      {
+        "id": "ursensollen",
+        "name": "Phase 1",
+        "url": "Ursensollen.svg",
+        "bounds": [
+          [
+            49.350181,
+            11.656524
+          ],
+          [
+            49.419733,
+            11.807171
+          ]
+        ],
+        "free": false
+      }
+    ]
   }
 ]

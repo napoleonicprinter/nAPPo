@@ -5352,5 +5352,21 @@
     "location": "Amberg, Germany",
     "description": "On 13 April 1809, during the opening days of the War of the Fifth Coalition, a sharp rearguard action took place near Amberg in Bavaria between advancing Austrian forces and French troops. An Austrian vanguard from Feldmarschall-Leutnant Heinrich von Bellegarde’s I Armeekorps—including elements of the 8th Jäger Battalion—clashed with the rearguard of Marshal Louis-Nicolas Davout’s III Corps, primarily drawn from General Louis Friant’s division, as the French withdrew southward toward the Danube. The engagement ended in a minor Austrian tactical success, pushing the French rearguard back toward their main body, though Friant’s forces maintained cohesion and successfully continued their strategic withdrawal to Regensburg.",
     "siteId": 1461
+  },
+  {
+    "id": "629",
+    "title": "Action of Hirschau",
+    "date": "1809-04-11",
+    "location": "Hirschau, Germany",
+    "description": "The Action of Hirschau took place on April 11, 1809, during the opening days of the War of the Fifth Coalition. Advancing from Bohemia into the Upper Palatinate of Bavaria, Austrian forces from the I and II Armeekorps under the overall command of General of Cavalry Heinrich von Bellegarde clashed with French rearguard elements of Marshal Louis-Nicolas Davout's III Corps, led locally by General of Division Louis Friant. In a sharp skirmish, the numerically superior Austrians forced the French detachment to conduct a fighting withdrawal toward Amberg, resulting in a tactical Austrian victory that allowed Bellegarde to continue his advance toward the Danube.",
+    "siteId": 1463
+  },
+  {
+    "id": "630",
+    "title": "Action of Ursensollen",
+    "date": "1809-04-14",
+    "location": "Kastl, Germany",
+    "description": "The Action at Ursensollen took place on April 14, 1809, in the Upper Palatinate of Bavaria during the opening phase of the Danube Campaign. As Marshal Louis-Nicolas Davout’s French III Corps consolidated south toward Regensburg, General Louis Friant’s division (supported by elements of General Pierre-Antoine Pajol’s light cavalry) fought a sharp rearguard and screening engagement against the advancing Austrian vanguard of Count Heinrich von Bellegarde’s I Corps (with forward elements led by Generalmajor Josef von Fresnel). The action ended in a successful French delaying outcome: Friant’s troops checked the Austrian advance long enough to cover III Corps' withdrawal toward the Danube, allowing Davout to keep his forces intact and link up with Napoleon’s main army days later.",
+    "siteId": 1464
   }
 ]
